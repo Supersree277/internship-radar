@@ -33,6 +33,14 @@ class Scoring(unittest.TestCase):
         self.assertEqual(judge("Cybersecurity Intern", terms=["Spring 2027"])[0], "skip")
         self.assertEqual(judge("Cybersecurity Intern (Summer 2027)")[0], "keep")
 
+    def test_month_ranges_and_old_dates(self):
+        self.assertEqual(judge("SOC Analyst, Full-time Internship (Jan - June 2027)")[0], "skip")
+        self.assertEqual(judge("Cyber Intern (May - August 2027)")[0], "keep")
+        info = judge("SOC Intern", posted="2022-08-03T00:00:00+00:00")[1]
+        self.assertNotEqual(info["tier"], "Strong")
+        self.assertTrue(any("old date" in f for f in info["flags"]))
+        self.assertEqual(judge("Summer 2027 CSOC Internship")[1]["category"], "SOC / detection")
+
     def test_clearance(self):
         self.assertEqual(judge("Cyber Intern", "Must have an active Secret clearance.")[0], "skip")
         self.assertEqual(judge("Cyber Intern", "Active clearance or ability to obtain a clearance.")[0], "keep")
@@ -40,6 +48,8 @@ class Scoring(unittest.TestCase):
     def test_places(self):
         self.assertEqual(judge("Cyber Intern", loc="Toronto, ON, Canada")[0], "skip")
         self.assertEqual(judge("Cyber Intern", loc="Kanata, ON")[0], "skip")
+        self.assertEqual(judge("Cyber Intern", loc="MYS - PETALING JAYA")[0], "skip")
+        self.assertEqual(judge("Cyber Intern", loc="USA - AUSTIN")[0], "keep")
         self.assertEqual(judge("Cyber Intern", loc="Indianapolis, IN")[0], "keep")
         self.assertEqual(judge("Cyber Intern", loc="Bengaluru, India")[1]["tier"], "Weak")
 

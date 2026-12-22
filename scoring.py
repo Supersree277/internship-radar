@@ -6,7 +6,7 @@ from datetime import datetime, timezone
 CATEGORIES = [
     ("Cloud security", 96, r"cloud.{0,25}\b(cyber|security)|\bsecurity\b.{0,25}cloud|infrastructure security|security infrastructure"),
     ("AI security", 82, r"\b(ai|ml|llm|agent|agentic|machine learning|genai)\b.{0,30}\b(cyber\w*|security|red team)|\b(cyber\w*|security|red team)\b.{0,30}\b(ai|ml|llm|agentic|machine learning)\b"),
-    ("SOC / detection", 92, r"(?-i:\bSOC\b)|security operations|detection|incident response|threat|cyber ?defen[sc]e|blue team|\bsiem\b|forensic|malware"),
+    ("SOC / detection", 92, r"(?-i:\bC?SOC\b)|security operations|detection|incident response|threat|cyber ?defen[sc]e|blue team|\bsiem\b|forensic|malware"),
     ("AppSec", 87, r"app(lication)? ?sec|application security|product security|devsecops|software security|secure software|vulnerabilit|penetration|pentest|offensive security|red team|supply chain security"),
     ("General security", 80, r"cyber|\binfo(rmation)? ?sec|\bsecurity\b|identity (and|&) access|\biam\b|\bgrc\b"),
     ("Cloud / DevOps", 60, r"\bcloud\b|devops|site reliability|\bsre\b|platform engineer|infrastructure|systems engineer.{0,12}\bit\b"),
@@ -47,6 +47,8 @@ def region(locations, country=None):
     """'us', 'india' or 'foreign'. Unknown counts as US so nothing is lost silently."""
     locs = [x for x in locations if x]
     locs = [x + ", Canada" if re.search(r", (ON|QC|BC|AB|NS|MB|SK)\b", x) else x for x in locs]
+    # Some companies write places as "MYS - PETALING JAYA"
+    locs = [("India, " if x[:3] == "IND" else "Canada, ") + x if re.match(r"(?!USA)[A-Z]{3} ?- ?[A-Z]", x) else x for x in locs]
     if country and not re.search(r"united states|india", country, re.I):
         return "foreign"
     if country and "united states" in country.lower():
@@ -62,6 +64,10 @@ def wrong_term(r):
     t = r["title"]
     if r["terms"]:
         return None if any(x == "Summer 2027" for x in r["terms"]) else "term: " + ", ".join(r["terms"])
+    # "Jan - June 2027" and similar: a spring role with no season word in it
+    m = re.search(r"\b(jan|feb|mar|aug|sep|oct|nov|dec)\w*\.?\s*(?:20\d\d)?\s*(?:-|–|—|to|through)\s*(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)", t, re.I)
+    if m and "summer" not in t.lower():
+        return "months in title"
     years = set(re.findall(r"\b20(2[4-9])\b", t))
     if years and "27" not in years:
         return "year in title"
@@ -131,7 +137,10 @@ def judge(r, now=None):
     age = None
     if r["posted"]:
         age = (now - datetime.fromisoformat(r["posted"])).total_seconds() / 86400
-        if age > 14:
+        if age > 180:
+            flags.append("reused posting with an old date, still open" if r["verified"] else "very old date, may be closed")
+            pts = min(pts, 70)
+        elif age > 14:
             flags.append("posted a while ago")
     if not r["verified"]:
         flags.append("date from a list, not confirmed")

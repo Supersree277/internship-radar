@@ -17,6 +17,7 @@ It runs on GitHub Actions four times an hour. It never logs in to anything and n
 | `sources.py` | Reads Greenhouse, Lever, Ashby and Workday boards, plus the lists. Opens each match to get its real posting date and confirm it's still open |
 | `scoring.py` | Sorts roles into types, scores them, skips wrong terms, grad-only roles and active-clearance roles, and drafts the recruiter note |
 | `radar.py` | Runs the steps in order and remembers what it has seen in `state/state.json` |
+| `workday_home.py` | Optional. Checks Workday slowly from your own computer, because Workday refuses most cloud servers |
 | `companies.json` | The boards to check. `priority` boards are checked every run, the rest about hourly. Workday is slower because it limits requests |
 | `google-sheet/Code.gs` | Runs inside the sheet and adds new rows. Never edits existing ones |
 | `.github/workflows/radar.yml` | The schedule |
@@ -42,6 +43,6 @@ To add a company, find the name in its job board link (`jobs.lever.co/NAME`) and
 
 ## Limits
 
-- GitHub can start scheduled runs late when it's busy.
-- Workday sometimes refuses requests. The radar backs off and tries again next run.
+- GitHub can start scheduled runs hours late, so a 15-minute timer in the Google Sheet's script starts them instead.
+- Workday refuses most requests from GitHub's servers. The radar backs off, and `workday_home.py` covers those companies from home.
 - Handshake and LinkedIn need a login, so they aren't covered here.

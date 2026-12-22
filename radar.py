@@ -63,7 +63,7 @@ def collect(state, boards, everything):
         except Exception as e:
             problems[f"list {type(e).__name__}"] += 1
 
-    n = state["run"]
+    n = int(os.environ.get("GITHUB_RUN_NUMBER", state["run"]))
     query = WD_QUERIES[(n // 16) % len(WD_QUERIES)]
 
     busy = Counter()
@@ -136,7 +136,7 @@ def notify(rows, first_run):
     if first_run:
         push("Internship radar is live", f"{len(rows)} open roles loaded into your sheet.")
         return
-    fresh = [r for r in rows if "posted a while ago" not in r["flags"]]
+    fresh = [r for r in rows if not any(f in r["flags"] for f in ("posted a while ago", "old date"))]
     strong = [r for r in fresh if r["tier"] == "Strong"]
     rest = [r for r in fresh if r not in strong[:10]]
     for r in strong[:10]:
@@ -154,6 +154,7 @@ def main():
     raw, checked, problems = collect(state, boards, everything or first)
 
     seen, today = state["seen"], now.date().isoformat()
+    known_before = len(seen), len(state["outbox"])
     todo, skipped, batch = [], Counter(), set()
     for r in raw:
         keys = {url_key(r), name_key(r["company"], r["title"])}
@@ -205,6 +206,8 @@ def main():
     notify(new, first)
     state["run"] += 1
     state["seen"] = {k: v for k, v in seen.items() if (now.date() - datetime.fromisoformat(v).date()).days < 270}
+    if (len(state["seen"]), len(state["outbox"])) == known_before:
+        return new  # nothing changed, so don't clutter the repo with a commit
     STATE.write_text(json.dumps(state, indent=0, sort_keys=True))
     old = list(csv.DictReader(ROLES.open(encoding="utf-8"))) if ROLES.exists() else []
     keep = [f for f in FIELDS if f not in ("connection_note", "message", "find_recruiter", "find_purdue_alum", "resume")]
