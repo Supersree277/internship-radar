@@ -1,11 +1,11 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"1062bba551fef5cccfc2f6deeb497215241a9d2f59df84521226e530415c117b\"",
-"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"7fe9a80698ed7c2e58d8773473ff973429cebfeda935eb9204742a455a5fc3a7\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"10905bb73e8eec7a5416f06cbfe43e74fc7906eb9e5a2d4fec71a2c5d3ec7a49\"",
+"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"68ab2bbfc28e05279c9770869a1e49991c77d44ea4449ea8a40cda28133c95d2\"",
 "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"3e3e6278e4014696cd4de82e3559c2622c972ac511f2fbddaaedff9f321764d5\""
 },
 "outbox": [],
-"run": 21,
+"run": 22,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abb|iscommoninfrastructureintern": "2026-12-22",
@@ -911,6 +911,7 @@
 "tevora|cybersecurityinternshipthreat": "2026-12-22",
 "tevora|cybersecurityinternsolutions": "2026-12-22",
 "tevora|cybersecurityinternthreat": "2026-12-22",
+"thorntontomasetti|electronicsecurityintern": "2026-12-22",
 "tiktok|aiagentproductmanagerinternproductinfrastructurecustomerserviceplatform": "2026-12-22",
 "tiktok|aiinfrastructureengineerinternrecommendationllm": "2026-12-22",
 "tiktok|aimlinfrastructureengineerinterndataarchtiktoklive": "2026-12-22",
@@ -1184,6 +1185,7 @@
 "workday:/job/WI-Madison/Cybersecurity-Intern_R39591": "2026-12-22",
 "workday:/job/WI-Milwaukee/Internship---IT-Data---Analytics--Year-Round-_R20261012-1": "2026-12-22",
 "workday:/job/WI-Milwaukee/Internship---IT-Operations-Automation---AI--Year-Round-_R2026986-1": "2026-12-22",
+"workday:/job/Washington-DC-USA/Electronic-Security-Intern_R7378": "2026-12-22",
 "workday:/job/Westford-Massachusetts-United-States-of-America/Networking---Cybersecurity-Intern_1214057": "2026-12-22",
 "workday:/job/Westwood-MA/XMLNAME-2027-Summer-Intern--IT-Security---Artificial-Intelligence_R-032197": "2026-12-22",
 "workday:/job/Wisconsin---Remote/Enterprise-Information---Technology-Internship--Hybrid-_R-012155": "2026-12-22",
