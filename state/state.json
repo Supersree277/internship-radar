@@ -1,11 +1,11 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"89105e195b32117203536fae6d4a514582482e7ce6d68f561702add6aaf5fabe\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"7c098de3f8aee927a958e190867bc019dcd1456ea841475a89ca6b956106980f\"",
 "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"094dd058d2268098640ca09581126d11d45ae03657f07e0715e9bc4d63e6fc1a\"",
 "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"4b0d8b86a61ee958cd727ce07e4ce9e3759daef651235c5a6b0e55249f3271a7\""
 },
 "outbox": [],
-"run": 17,
+"run": 18,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abb|iscommoninfrastructureintern": "2026-12-22",
@@ -880,6 +880,7 @@
 "tanium|securityengineeringintern": "2026-12-22",
 "tapestry|itdigitaldataanalyticsintern": "2026-12-22",
 "tarrantregionalwaterdistrict|cybersecuritystudentassistantintern": "2026-12-22",
+"tencent|itoperationsintern": "2026-12-22",
 "tencent|sitereliabilityengineerinternaiinfrastructure": "2026-12-22",
 "tenstorrent|aisoftwareinterncloudinfrastructuredatacentredeployment": "2026-12-22",
 "tesla|backendengineerinterninfrastructureengineering": "2026-12-22",
@@ -1140,6 +1141,7 @@
 "workday:/job/Topeka/Cyber-security-IAM-intern_R2026439": "2026-12-22",
 "workday:/job/US---Ashburn-VA/Associate-Cybersecurity-Engineer--Intern---2027-Ashburn-VA_REF091284W": "2026-12-22",
 "workday:/job/US---UPS-CORPORATE-OFFICES-GACOR/UPS-Information-Security-Summer-2027-Internship---GA_R26029762": "2026-12-22",
+"workday:/job/US-California-Palo-Alto/IT-Operations-Intern_R108176-1": "2026-12-22",
 "workday:/job/US-California-Palo-Alto/Site-Reliability-Engineer--SRE--Intern---AI-Infrastructure_R108158": "2026-12-22",
 "workday:/job/US-GA-Atlanta-Suwanee-1-DC1/Summer-2027-Internship--Information-Security-Operations-Analyst_R2026-2273": "2026-12-22",
 "workday:/job/US-IA-CEDAR-RAPIDS-166--855-35Th-St-NE--BLDG-166/Cyber-Research-Internship--Summer-2027----Onsite_01872177": "2026-12-22",
