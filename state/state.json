@@ -1,11 +1,11 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"77453606ed1d30dd6e92b10ee84c6a703aaa4e215d6acc0f914dd39a43d91710\"",
-"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"14fe09005ab993f183b399ebcb3709bd8b7f6b7200ab3d6ee3600031e6369fba\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"d68ea84c9bdd47c7f050db8afe359070a28d9f30d897bffae89726f2afe949f5\"",
+"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"a340d8292dcd7ad0b636e85fc7a1356454cd8a4a30addf631ea5dbc68906ebb7\"",
 "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"4691189ebf035f13c76528767664895c5be2952adbb9ad7949375acca3a6b0b8\""
 },
 "outbox": [],
-"run": 25,
+"run": 26,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abb|iscommoninfrastructureintern": "2026-12-22",
@@ -932,6 +932,7 @@
 "tiktok|softwareengineerinternrecommendationarchitecturefeedsinfrastructure": "2026-12-22",
 "tmobile|aiplatformengineeringintern": "2026-12-22",
 "tmobile|csocintern": "2026-12-22",
+"tmobile|cybersecurityengineerintern": "2026-12-22",
 "tmobile|cybersecurityengineerinternship": "2026-12-22",
 "tmobile|sitereliabilityengineeringinternsupplychaintechnology": "2026-12-22",
 "tokiomarinenorthamericaservices|informationtechnologyintern": "2026-12-22",
