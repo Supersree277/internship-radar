@@ -1,11 +1,11 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"36f97012cf69d35ea3d05a115f8f6cfa47d6ee75b2975dec27b7b417f2e2f07e\"",
-"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"9462b605d1f2cb1cc2fedf69bc034d3d295c12a16a3e48e24683c1718edd9ff4\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"57b5efd9e30dff9e97bae25ca96f0e56d3e9f60f0836d275ddd8e041fe38661b\"",
+"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"2740f7063a7a7649723706b5f569931eba0523542a198e47554920ef08f832d4\"",
 "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"4b0d8b86a61ee958cd727ce07e4ce9e3759daef651235c5a6b0e55249f3271a7\""
 },
 "outbox": [],
-"run": 14,
+"run": 15,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abb|iscommoninfrastructureintern": "2026-12-22",
@@ -789,6 +789,7 @@
 "pebl|devsecopsintern": "2026-12-22",
 "pennstateuniversity|cybersecurityengineerintern": "2026-12-22",
 "peraton|cyberresearchintern": "2026-12-22",
+"philips|itinfrastructureintern": "2026-12-22",
 "pkfod|cybersecurityintern": "2026-12-22",
 "plains|cybersecurityandriskintern": "2026-12-22",
 "proarch|cybersecurityinternsecurityconsulting": "2026-12-22",
@@ -1007,6 +1008,7 @@
 "workday:/job/Cincinnati-OH-USA/IT-Asset-Management-Analyst-Intern---Summer-2027_R9906": "2026-12-22",
 "workday:/job/Cincinnati-OH-USA/IT-Data-Intern---Summer-2027_R9820": "2026-12-22",
 "workday:/job/Cincinnati-OH-USA/IT-Hosting-Intern---Summer-2027_R9956": "2026-12-22",
+"workday:/job/Ciudad-de-Panama/IT-Infrastructure-Intern_586528": "2026-12-22",
 "workday:/job/Clarksburg-WV/System-Administration-Cybersecurity-Intern_R-00197267": "2026-12-22",
 "workday:/job/Columbus-OH/Cybersecurity-Intern---Summer-2027_R21158": "2026-12-22",
 "workday:/job/Columbus-OH/Summer-2027-Internship---Columbus--OH---Platform-Engineering_R14024": "2026-12-22",
