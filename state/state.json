@@ -1,11 +1,11 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"57b5efd9e30dff9e97bae25ca96f0e56d3e9f60f0836d275ddd8e041fe38661b\"",
-"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"2740f7063a7a7649723706b5f569931eba0523542a198e47554920ef08f832d4\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"d19c2846427146e87f56ddc6c7bcc474a8df0b1d66fd812b07d668c2a5addf22\"",
+"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"094dd058d2268098640ca09581126d11d45ae03657f07e0715e9bc4d63e6fc1a\"",
 "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"4b0d8b86a61ee958cd727ce07e4ce9e3759daef651235c5a6b0e55249f3271a7\""
 },
 "outbox": [],
-"run": 15,
+"run": 16,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abb|iscommoninfrastructureintern": "2026-12-22",
@@ -100,6 +100,7 @@
 "calamosinvestments|informationsecurityintern": "2026-12-22",
 "calamosinvestments|informationtechnologyresearchanddevelopmentintern": "2026-12-22",
 "calamosinvestments|informationtechnologyresearchdevelopmentintern": "2026-12-22",
+"cambridgeinvestmentresearch|itoperationsinternservicedeskinfrastructureprodsupport": "2026-12-22",
 "capitalbluecross|cybersecurityintern": "2026-12-22",
 "capitalbluecross|itbusinessengineeringintern": "2026-12-22",
 "carnegiemellonuniversity|cyberrangedevelopmentintern": "2026-12-22",
@@ -1025,6 +1026,7 @@
 "workday:/job/Edmonton-AB---10160-103-St-NW/Cloud-Platform-Engineering-Intern_JR15684": "2026-12-22",
 "workday:/job/Effingham-IL/Intern---IT-Infrastructure_JR1471": "2026-12-22",
 "workday:/job/El-Segundo-CA/XMLNAME-2027-Computer-Science-Data-Engineering-Grad-Intern_R017436": "2026-12-22",
+"workday:/job/Fairfield-IA/IT-Operations-Intern---Service-Desk--Infrastructure--Prod-Support_R-2025-235": "2026-12-22",
 "workday:/job/Fayetteville-AR/Student-Cloud-Data-Integration-and-Infrastructure-Analytics---Hourly_R0094768-1": "2026-12-22",
 "workday:/job/Findlay-Ohio/Intern-Co-op---Information-Technology--Fall-2027-_00023354": "2026-12-22",
 "workday:/job/Florence-KY/IT-Programmer-Analyst-Intern_J2472386": "2026-12-22",
