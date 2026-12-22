@@ -1,11 +1,11 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"d19c2846427146e87f56ddc6c7bcc474a8df0b1d66fd812b07d668c2a5addf22\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"89105e195b32117203536fae6d4a514582482e7ce6d68f561702add6aaf5fabe\"",
 "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"094dd058d2268098640ca09581126d11d45ae03657f07e0715e9bc4d63e6fc1a\"",
 "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"4b0d8b86a61ee958cd727ce07e4ce9e3759daef651235c5a6b0e55249f3271a7\""
 },
 "outbox": [],
-"run": 16,
+"run": 17,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abb|iscommoninfrastructureintern": "2026-12-22",
@@ -732,6 +732,7 @@
 "mitre|cyberoperationsengineerintern": "2026-12-22",
 "mitre|cybersecurityandinformationsecurityintern": "2026-12-22",
 "mitre|embeddedsecurityinternelectronicsprototype": "2026-12-22",
+"modernizingmedicine|securityoperationsintern1": "2026-12-22",
 "molinahealthcare|cybersecurityinternship": "2026-12-22",
 "moog|internitcomputerscience": "2026-12-22",
 "morganstreet|securityintern": "2026-12-22",
@@ -982,6 +983,7 @@
 "workday:/job/Bartlesville-OK/Intern--Information-Technology-2027_REQ-006200": "2026-12-22",
 "workday:/job/Bellevue-Washington/Summer-2027-CSOC-Internship_REQ386277": "2026-12-22",
 "workday:/job/Bloomington-Minnesota-United-States-of-America/Infrastructure-Deployment-Automation-Intern_1213406": "2026-12-22",
+"workday:/job/Boca-Raton-FL/Security-Operations-Intern-1_R5359": "2026-12-22",
 "workday:/job/Boston-MA-USA/Creo-Software-Engineering-Intern--Summer-2027-_JR113015": "2026-12-22",
 "workday:/job/Boston-MA-USA/Onshape-Security-Engineering-Intern--Summer-2027-_JR113303": "2026-12-22",
 "workday:/job/Boston-MA-USA/Onshape-Site-Reliability-Engineering-Intern--Summer-2027-_JR112926": "2026-12-22",
