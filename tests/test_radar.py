@@ -1,0 +1,64 @@
+import sys
+import unittest
+from datetime import datetime, timezone
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent.parent))
+import radar
+import scoring
+import sources
+
+NOW = datetime(2026, 12, 21, tzinfo=timezone.utc)
+
+
+def judge(title, desc="", loc="Austin, TX", **kw):
+    return scoring.judge(sources.role("Acme", title, "https://x.co/1", [loc], desc=desc, **kw), NOW)
+
+
+class Scoring(unittest.TestCase):
+    def test_ranking_follows_preferences(self):
+        order = ["Cloud Security Intern", "SOC Analyst Intern", "Application Security Intern", "AI Security Intern",
+                 "Cybersecurity Intern", "DevOps Intern", "IT Intern", "Help Desk Intern"]
+        scores = [judge(t)[1]["score"] for t in order]
+        self.assertEqual(scores, sorted(scores, reverse=True))
+
+    def test_false_friends_are_skipped(self):
+        for t in ["Hardware Intern, AI HW & SoC", "Physical Security Intern", "Energy Security Policy Intern",
+                  "Marketing Intern", "Security Guard Intern", "Software Engineer Intern"]:
+            self.assertEqual(judge(t)[0], "skip", t)
+
+    def test_wrong_term_and_degree(self):
+        for t in ["Cybersecurity Intern - Fall 2027", "Cybersecurity Intern Summer 2026", "PhD Security Intern"]:
+            self.assertEqual(judge(t)[0], "skip", t)
+        self.assertEqual(judge("Cybersecurity Intern", terms=["Spring 2027"])[0], "skip")
+        self.assertEqual(judge("Cybersecurity Intern (Summer 2027)")[0], "keep")
+
+    def test_clearance(self):
+        self.assertEqual(judge("Cyber Intern", "Must have an active Secret clearance.")[0], "skip")
+        self.assertEqual(judge("Cyber Intern", "Active clearance or ability to obtain a clearance.")[0], "keep")
+
+    def test_places(self):
+        self.assertEqual(judge("Cyber Intern", loc="Toronto, ON, Canada")[0], "skip")
+        self.assertEqual(judge("Cyber Intern", loc="Kanata, ON")[0], "skip")
+        self.assertEqual(judge("Cyber Intern", loc="Indianapolis, IN")[0], "keep")
+        self.assertEqual(judge("Cyber Intern", loc="Bengaluru, India")[1]["tier"], "Weak")
+
+    def test_linkedin_note_fits(self):
+        for c in ["Acme", "A Very Long Company Name Holdings International Group"]:
+            for cat in ["Cloud security", "AppSec", "AI security"]:
+                self.assertLessEqual(len(scoring.connection_note(c, "Cybersecurity Operations and Engineering Intern", cat)), 200)
+
+
+class Dedupe(unittest.TestCase):
+    def test_reposts_match(self):
+        self.assertEqual(radar.name_key("Acme, Inc.", "Cyber Intern (Summer 2027)"), radar.name_key("Acme", "Cyber Intern"))
+
+    def test_same_job_from_list_and_board(self):
+        u = "https://job-boards.greenhouse.io/braze/jobs/8494675"
+        a = sources.role("Braze", "x", u, detail=sources.detail_from_url(u))
+        b = sources.role("Braze", "x", "https://braze.com/jobs", detail=["greenhouse", "braze", "8494675"])
+        self.assertEqual(radar.url_key(a), radar.url_key(b))
+
+
+if __name__ == "__main__":
+    unittest.main()

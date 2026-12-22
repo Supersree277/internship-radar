@@ -1,1 +1,47 @@
-# -internship-radar
+# Internship Radar
+
+Checks about 2,250 company job boards and three public internship lists for summer 2027 security, cloud and IT internships. New matches go to a Google Sheet, and a phone alert goes out for the best ones.
+
+```
+company job boards ─┐
+                    ├─> remove duplicates ─> check posting ─> score ─┬─> Google Sheet
+public lists ───────┘                                                └─> phone alert
+```
+
+It runs on GitHub Actions four times an hour. It never logs in to anything and never applies to anything.
+
+## How it works
+
+| File | Job |
+|---|---|
+| `sources.py` | Reads Greenhouse, Lever, Ashby and Workday boards, plus the lists. Opens each match to get its real posting date and confirm it's still open |
+| `scoring.py` | Sorts roles into types, scores them, skips wrong terms, grad-only roles and active-clearance roles, and drafts the recruiter note |
+| `radar.py` | Runs the steps in order and remembers what it has seen in `state/state.json` |
+| `companies.json` | The boards to check. `priority` boards are checked every run, the rest about hourly. Workday is slower because it limits requests |
+| `google-sheet/Code.gs` | Runs inside the sheet and adds new rows. Never edits existing ones |
+| `.github/workflows/radar.yml` | The schedule |
+
+## Setup
+
+1. **Sheet:** make a blank Google Sheet. Open Extensions > Apps Script and paste in `google-sheet/Code.gs`. Set `TOKEN` to a long random password. Pick `setup` in the toolbar, click Run and approve access.
+2. **Sheet address:** click Deploy > New deployment > Web app. Set "Execute as" to **Me** and "Who has access" to **Anyone**. Copy the web app URL. The token is what keeps strangers out.
+3. **Phone:** install the ntfy app and subscribe to a topic with a long random name. Anyone who knows the name can read it.
+4. **GitHub:** in the repo, go to Settings > Secrets and variables > Actions and add `SHEET_URL`, `SHEET_TOKEN` and `NTFY_TOPIC`.
+5. **Start it:** go to Actions > Internship radar > Run workflow. The first run loads every open match and sends one alert.
+
+Keep the repo public: scheduled runs are free there, while a private repo would run out of free minutes at this pace.
+
+## Run it yourself
+
+```
+python radar.py --dry-run     # prints matches, sends and saves nothing
+python -m unittest discover -s tests
+```
+
+To add a company, find the name in its job board link (`jobs.lever.co/NAME`) and add it to `companies.json`. To change what counts as a good match, edit `CATEGORIES` in `scoring.py`.
+
+## Limits
+
+- GitHub can start scheduled runs late when it's busy.
+- Workday sometimes refuses requests. The radar backs off and tries again next run.
+- Handshake and LinkedIn need a login, so they aren't covered here.
