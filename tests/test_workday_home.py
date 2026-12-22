@@ -40,6 +40,12 @@ class Home(unittest.TestCase):
             _, ok, _ = wh.check([("a/b/c", "A")] * 50, "q", set())
         self.assertEqual((ok, w.call_count, self.waits), (0, wh.GIVE_UP, [5] * wh.GIVE_UP))
 
+    def test_every_company_gets_a_turn(self):
+        w = {"priority": {"m/1/x": "Main"}, "other": {f"o/{i}/x": str(i) for i in range(130)}}
+        got = [wh.pick_companies(w, n) for n in range(3)]
+        self.assertTrue(all(len(g) == 61 and g[0][1] == "Main" for g in got))
+        self.assertEqual(len({ref for g in got for ref, _ in g}), 131)
+
     def test_finds_each_job_once_and_keeps_it_if_the_sheet_fails(self):
         with mock.patch.object(sources, "workday", lambda *a: [job("Cybersecurity Intern"), job("Marketing Intern")]), \
                 mock.patch.object(sys, "argv", ["x"]), mock.patch.object(radar, "notify"), \

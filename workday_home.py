@@ -4,7 +4,7 @@ Workday refuses most requests from cloud servers, so GitHub can't do this part.
 It asks for one page every 5 seconds and stops early if Workday says to slow down.
 
     py workday_home.py --test       try 10 companies, send nothing
-    py workday_home.py              check every company once (about 10 minutes)
+    py workday_home.py              check the main companies and 60 others (15 to 20 minutes)
     py workday_home.py --install    Windows: run it by itself every 3 hours
     py workday_home.py --uninstall  Windows: turn that off
 """
@@ -30,6 +30,7 @@ ROLES_URL = "https://raw.githubusercontent.com/Supersree277/internship-radar/mai
 QUERIES = ["security intern", "cloud intern", "security intern", "information technology intern"]
 PAUSE = 5  # seconds between requests. Please don't lower this.
 GIVE_UP = 8  # refusals in a row before stopping
+OTHERS_PER_RUN = 60  # the rest of the companies take turns, so all of them get checked every couple of days
 TASK = "Internship Radar Workday"
 
 
@@ -111,6 +112,15 @@ def check(boards, query, seen):
     return rows, answered, slow
 
 
+def pick_companies(workday, run):
+    """The main list every time, plus the next 60 of the others."""
+    main_list, others = list(workday["priority"].items()), sorted(workday["other"].items())
+    start = run * OTHERS_PER_RUN % max(1, len(others))
+    turn = (others + others)[start:start + min(OTHERS_PER_RUN, len(others))]
+    random.shuffle(main_list)  # if it stops early, different companies get a turn next time
+    return main_list + turn
+
+
 def windows_task(on):
     if os.name != "nt":
         sys.exit("--install is for Windows only.")
@@ -129,15 +139,15 @@ def windows_task(on):
 def main():
     if "--install" in sys.argv or "--uninstall" in sys.argv:
         return windows_task("--install" in sys.argv)
-    boards = list(json.loads((HERE.parent / "companies.json").read_text(encoding="utf-8"))["workday"]["priority"].items())
-    random.shuffle(boards)  # if it stops early, different companies get a turn next time
+    workday = json.loads((HERE.parent / "companies.json").read_text(encoding="utf-8"))["workday"]
     if "--test" in sys.argv:
-        _, ok, slow = check(boards[:10], QUERIES[0], set())
+        _, ok, slow = check(pick_companies(workday, 0)[:10], QUERIES[0], set())
         say(f"\n{ok} of 10 companies answered. " + ("Workday works from here." if ok >= 7 else "Workday is refusing this connection too."))
         return ok
     load_settings()
     memory = json.loads(MEMORY.read_text(encoding="utf-8")) if MEMORY.exists() else {"runs": 0, "seen": []}
     seen = set(memory["seen"])
+    boards = pick_companies(workday, memory["runs"])
     rows, ok, slow = check(boards, QUERIES[memory["runs"] % len(QUERIES)], seen)
     say(f"{ok} of {len(boards)} companies answered, {len(rows)} new roles, {slow.refused} refusals")
     if rows and not radar.send_to_sheet(rows):
