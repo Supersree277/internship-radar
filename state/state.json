@@ -5,7 +5,7 @@
 "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"22ad30a2c3a421b1b166adf0934644f0f0dcc831872502f459e2fb754c8700b0\""
 },
 "outbox": [],
-"run": 8,
+"run": 9,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abb|iscommoninfrastructureintern": "2026-12-22",
@@ -925,6 +925,8 @@
 "unumgroup|itintern": "2026-12-22",
 "unum|itintern": "2026-12-22",
 "vanguard|collegetocorporateitinternapplicationdevelopment": "2026-12-22",
+"vanguard|collegetocorporateitinternshiprisksecurityanalyst": "2026-12-22",
+"vanguard|collegetocorporateitinternshiprisksecurityengineer": "2026-12-22",
 "vanguard|datascienceinterninformationtechnology": "2026-12-22",
 "vanguard|itinternapplicationdevelopment": "2026-12-22",
 "vardaspaceindustries|sitereliabilityintern": "2026-12-22",
@@ -980,6 +982,7 @@
 "workday:/job/Cambridge-MA/Cyber-Effects-Engineering-Intern--Summer-2027-_JR003189": "2026-12-22",
 "workday:/job/Camp-Hill-PA-17011-Center-Street-Building-1B/Summer-2027-Cyber-Risk-Management-Analyst-Undergraduate-Intern_J286841": "2026-12-22",
 "workday:/job/Chandler-AZ/Security-Verification-Validation-Engineer-Intern--BS---Summer-2027_2604148": "2026-12-22",
+"workday:/job/Charlotte-NC/College-to-Corporate-IT-Internship---Risk---Security---Analyst---NC-_181764": "2026-12-22",
 "workday:/job/Charlotte-NC/College-to-Corporate-IT-Internship-Application-Development--NC-_182781": "2026-12-22",
 "workday:/job/Chaska-MN/Cyber-Threat-Analyst-Co-Op_REQ-14505": "2026-12-22",
 "workday:/job/Chattanooga-Tennessee-USA/IT-Intern--Summer-2027-_836795": "2026-12-22",
@@ -996,6 +999,7 @@
 "workday:/job/Coralville-Iowa-United-States/IT-Security-Intern_R1316663": "2026-12-22",
 "workday:/job/Dallas-TX---Headquarters/Vulnerability-Management-Engineering-Intern-_JR109639": "2026-12-22",
 "workday:/job/Dallas-TX/Year-Round-Intern---Application-Security_REQ-4838": "2026-12-22",
+"workday:/job/DallasFt-Worth-TX/College-to-Corporate-IT-Internship---Risk---Security---Engineer_181851": "2026-12-22",
 "workday:/job/Denver-Colorado/AI-and-Automation--IT--Intern_R6883": "2026-12-22",
 "workday:/job/Denver-Colorado/IT-Customer-Experience-Technologies-Intern_R6829": "2026-12-22",
 "workday:/job/Detroit-MI-US/Cybersecurity-Intern--Governance--Risk--and-Compliance--GRC--Analyst_DT-20656": "2026-12-22",
