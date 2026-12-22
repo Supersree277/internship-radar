@@ -97,7 +97,7 @@ def to_row(r, info, now):
     c = r["company"]
     return dict(id=url_key(r), tier=info["tier"], score=info["score"], category=info["category"], company=c, title=r["title"],
                 location="; ".join(r["locations"][:4]), posted=(r["posted"] or "")[:10], deadline=(r["deadline"] or "")[:10],
-                apply_link=r["url"], resume=scoring.RESUME[scoring.lane(info["category"])], flags="; ".join(info["flags"]),
+                apply_link=r["url"], resume=scoring.RESUME.get(info["category"], "General"), flags="; ".join(info["flags"]),
                 find_recruiter=q(f"{c} university recruiter"), find_purdue_alum=q(f"{c} security Purdue"),
                 connection_note=scoring.connection_note(c, r["title"], info["category"]),
                 message=scoring.message(c, r["title"], info["category"]), source=r["source"], found=now.isoformat()[:16])

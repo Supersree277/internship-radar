@@ -162,7 +162,8 @@ def lane(category):
     return {"AppSec": "app", "AI security": "ai"}.get(category, "blue")
 
 
-RESUME = {"blue": "Cloud-SOC", "app": "AppSec", "ai": "AI-Security"}
+# Which resume to send. Anything not listed gets General.
+RESUME = {"Cloud security": "Cloud", "Cloud / DevOps": "Cloud", "SOC / detection": "SOC", "AppSec": "AppSec", "AI security": "AppSec"}
 
 
 def connection_note(company, title, category):

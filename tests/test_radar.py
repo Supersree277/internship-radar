@@ -53,6 +53,11 @@ class Scoring(unittest.TestCase):
         self.assertEqual(judge("Cyber Intern", loc="Indianapolis, IN")[0], "keep")
         self.assertEqual(judge("Cyber Intern", loc="Bengaluru, India")[1]["tier"], "Weak")
 
+    def test_resume_choice(self):
+        pick = lambda t: radar.to_row(sources.role("Acme", t, "https://x.co/1"), judge(t)[1], NOW)["resume"]
+        self.assertEqual([pick(t) for t in ("Cloud Security Intern", "DevOps Intern", "SOC Intern", "Application Security Intern", "AI Security Intern",
+                                            "Cybersecurity Intern", "IT Intern")], ["Cloud", "Cloud", "SOC", "AppSec", "AppSec", "General", "General"])
+
     def test_linkedin_note_fits(self):
         for c in ["Acme", "A Very Long Company Name Holdings International Group"]:
             for cat in ["Cloud security", "AppSec", "AI security"]:
