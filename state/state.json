@@ -1,11 +1,11 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"6f0dcfac7c9dcb5ecb612198238b8a4d567d0fee855832a4e1af4c051634d68e\"",
-"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"cdf33a061cb58c8304941708b75e196e388ef5da390fcf458bb8356f10e9453a\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"147562ac588dcf871abff3261e30d6e1c8cc981c40737e51b37e6d9dd6341b7f\"",
+"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"c8d8825268ad5106c03459ad4003d3414497d026b54f16807c2342af9c18dc73\"",
 "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"f1a31ad78fcea82eefdcb2880ba698e91bd0264e28fec091f122778202716f26\""
 },
 "outbox": [],
-"run": 39,
+"run": 40,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abb|iscommoninfrastructureintern": "2026-12-22",
@@ -778,6 +778,7 @@
 "nelnet|internitsoftwareengineernet": "2026-12-22",
 "netapp|softwareengineerinterncloud": "2026-12-22",
 "neuralink|softwareengineerinterninfrastructure": "2026-12-22",
+"neurocrinebiosciences|rditanalystappliedaiintern": "2026-12-23",
 "newyorkiso|internitservicedelivery": "2026-12-22",
 "newyorkiso|opitservicenowplatformadministration": "2026-12-22",
 "newyorkiso|opittechnicalsecurity": "2026-12-22",
@@ -1217,6 +1218,7 @@
 "workday:/job/Topeka/Cyber-security-IAM-intern_R2026439": "2026-12-22",
 "workday:/job/US---Ashburn-VA/Associate-Cybersecurity-Engineer--Intern---2027-Ashburn-VA_REF091284W": "2026-12-22",
 "workday:/job/US---UPS-CORPORATE-OFFICES-GACOR/UPS-Information-Security-Summer-2027-Internship---GA_R26029762": "2026-12-22",
+"workday:/job/US-CA-San-Diego/R-D-IT-Analyst---Applied-AI-Intern_R7599": "2026-12-23",
 "workday:/job/US-California-Palo-Alto/IT-Operations-Intern_R108176-1": "2026-12-22",
 "workday:/job/US-California-Palo-Alto/Site-Reliability-Engineer--SRE--Intern---AI-Infrastructure_R108158": "2026-12-22",
 "workday:/job/US-GA-Atlanta-Suwanee-1-DC1/Summer-2027-Internship--Information-Security-Operations-Analyst_R2026-2273": "2026-12-22",
