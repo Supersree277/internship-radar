@@ -1,11 +1,11 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"2a03dec4845a7e9c5b75158c4901c0b0854a237f5943a66bcb00061a8bc87a0b\"",
-"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"0de3f12c335fc179d85e3679e6da147a528d9d56f9c401ebe9f5abb1f460e1ba\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"95cd76c92c667c95b68548bfaede290b099e782598a3c10b563d9c228b44d6d5\"",
+"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"b8ecdc61781a6adc550011aa84d65fa4073babe6ebfc435bf88ce24e57c4ee35\"",
 "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"617b43cfcf38a4730051bad41eb54540bd1fc0c4e335bfc0384f7b32a8a51106\""
 },
 "outbox": [],
-"run": 43,
+"run": 44,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abb|iscommoninfrastructureintern": "2026-12-22",
@@ -523,6 +523,7 @@
 "https://jobs.smartrecruiters.com/llnl/3743990016610186": "2026-12-22",
 "https://jobs.smartrecruiters.com/llnl/3743990016984696": "2026-12-22",
 "https://jobs.smartrecruiters.com/llnl/3743990016985486": "2026-12-22",
+"https://jobs.smartrecruiters.com/wavestone1/744000168797987": "2026-12-23",
 "https://jobs.sw.siemens.com/huntsville-al/strategic-student-program-infrastructure-security-software-engineering-intern-summer-2027-ebs/EC693D568D4144E0963127571203C393/job": "2026-12-22",
 "https://jobs.uhsinc.com/jobs/399368": "2026-12-22",
 "https://joinbytedance.com/search/7538139519473092882": "2026-12-22",
@@ -1010,6 +1011,7 @@
 "waters|itinternaicenterofexcellence": "2026-12-22",
 "wattswater|enduserinfrastructuresupportintern": "2026-12-22",
 "wavestone|internshipundergraduatelevel": "2026-12-23",
+"wavestone|undergraduatecybersecurityintern": "2026-12-23",
 "webfx|itsupportinternship": "2026-12-22",
 "wellsfargo|technologyinterncybersecurity": "2026-12-22",
 "welltower|cybersecurityintern": "2026-12-22",
