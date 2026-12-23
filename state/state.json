@@ -5,7 +5,7 @@
 "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"942b976b3521e59694bc3f61d72686ae2d1027052ee8a37bfd257a73b63a36ad\""
 },
 "outbox": [],
-"run": 28,
+"run": 29,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abb|iscommoninfrastructureintern": "2026-12-22",
@@ -224,6 +224,7 @@
 "gelbergroup|infrastructureinternship": "2026-12-22",
 "generaldynamicsinformationtechnology|clouddeveloperintern": "2026-12-22",
 "generaldynamicsinformationtechnology|cloudservicesintern": "2026-12-22",
+"generaldynamicsinformationtechnology|gditinternshipprogramenterpriseitinternship": "2026-12-23",
 "generaldynamicsinformationtechnology|securitytechnicalintern": "2026-12-22",
 "generaldynamicsmissionsystems|cybersecuritydefenseandresilienceintern": "2026-12-22",
 "generaldynamicsmissionsystems|cybersecurityinternengineer": "2026-12-22",
@@ -1206,6 +1207,7 @@
 "workday:/job/USA-CA-Pleasanton/Cybersecurity-Engineer-Intern_JR-0110809": "2026-12-22",
 "workday:/job/USA-Eden-Prairie-Minnesota-55344/Product-Security-Engineering-Intern_JR100318": "2026-12-22",
 "workday:/job/USA-GPC-Windy-Hill/Technology-Intern---Cybersecurity---Summer-2027_R26_0000040766": "2026-12-22",
+"workday:/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-Summer-Enterprise-IT-Internship_RQ233176": "2026-12-23",
 "workday:/job/USA-MD-Windsor-Mill----2270-Rolling-Run-Dr-MDS070/Security-Technical-Intern_RQ231525-1": "2026-12-22",
 "workday:/job/USA-NC-Cary/IS-Common-Infrastructure-Intern--Summer-2027_JR00047125": "2026-12-22",
 "workday:/job/USA-VA-Chantilly/Summer-2027-Cloud-Services-Internship_RQ233855": "2026-12-22",
