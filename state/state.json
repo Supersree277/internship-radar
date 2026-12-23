@@ -1,11 +1,11 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"f43132dfef6cdc29ea4acc6ea7775e2b444207e72503271c0c3f21b2ed6ee0a8\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"7258fe761f7f286501ede5104f8c891012c8646dbd5cedabad4543047233f30d\"",
 "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"da834ead2ffcdd2a278491631679717a295c753bcf936014b65d23351108e4fd\"",
 "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"942b976b3521e59694bc3f61d72686ae2d1027052ee8a37bfd257a73b63a36ad\""
 },
 "outbox": [],
-"run": 32,
+"run": 33,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abb|iscommoninfrastructureintern": "2026-12-22",
@@ -137,6 +137,7 @@
 "constellationenergy|itdataengineeringintern": "2026-12-22",
 "constellationenergy|itdevelopmentintern": "2026-12-22",
 "constellationenergy|itsoftwaredeveloperintern": "2026-12-22",
+"copart|networkengineeringintern": "2026-12-23",
 "copart|vulnerabilitymanagementengineeringintern": "2026-12-22",
 "copeland|informationtechnologyintern": "2026-12-22",
 "corcepttherapeutics|oncologydatastrategydigitalinfrastructureintern": "2026-12-22",
@@ -210,6 +211,7 @@
 "federatedinsurance|itintern": "2026-12-22",
 "fg|itsoftwareengineerintern": "2026-12-22",
 "fhlbankchicago|cybersecurityintern": "2026-12-22",
+"firstfinancialbank|interninformationsecurity": "2026-12-23",
 "firstpremierbank|informationsecurityintern": "2026-12-22",
 "firstpremierbank|itarchitectureintern": "2026-12-22",
 "firstpremierbank|premieritdesktopsupportinternship": "2026-12-22",
@@ -1144,6 +1146,7 @@
 "workday:/job/Newton-Office/IT-Retail-L2-Support-Intern_R0032295-1": "2026-12-22",
 "workday:/job/North-Carolina---Winston-Salem-Office/Intern---Infrastructure--Windows---Unix-Security-Vulnerability-Management_JR100254": "2026-12-22",
 "workday:/job/OFallon-Missouri/Platform-Engineering-Intern--Summer-2027---St-Louis--MO--US_R-284880": "2026-12-22",
+"workday:/job/OH---Cincinnati---5th-St/Intern--Information-Security_R9469": "2026-12-23",
 "workday:/job/Oak-Park-Heights-MN/IT-Intern_R-8116": "2026-12-22",
 "workday:/job/Overland-Park-OPX/Trade-Desk-Intern_R-4659": "2026-12-22",
 "workday:/job/PA-West-Chester---Dunwoody-Dr/IT-Internship---Summer-2027_REQ778": "2026-12-22",
@@ -1211,6 +1214,7 @@
 "workday:/job/US-MA-Wilmington/Information-Technology-Intern_R269552": "2026-12-22",
 "workday:/job/US-RI-MIDDLETOWN-201--127-John-Clarke-Rd--BBN-MIDDLETOWN-Ste-3/System-Administrator-Intern--Summer-2027-_01879679": "2026-12-22",
 "workday:/job/US-TX-Houston/Spring-2027-Internship---Cybersecurity_R0176150": "2026-12-22",
+"workday:/job/US-Tech-InfraOps-729/Network-Engineering-Intern_JR110653": "2026-12-23",
 "workday:/job/US-VA-Ashburn-3-DC2/Summer-2027-Internship--Software-Engineering---DevOps_R2026-2591": "2026-12-22",
 "workday:/job/USA---California---Santa-Clara/Software-Engineering-Intern--Cloud-Platform--Summer-2027-_JR-2604034": "2026-12-22",
 "workday:/job/USA---Ohio---Westlake/ETS---Platform-Engineering-Intern_REQ52821": "2026-12-22",
