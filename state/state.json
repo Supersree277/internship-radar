@@ -1,11 +1,11 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"d68ea84c9bdd47c7f050db8afe359070a28d9f30d897bffae89726f2afe949f5\"",
-"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"a340d8292dcd7ad0b636e85fc7a1356454cd8a4a30addf631ea5dbc68906ebb7\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"c4ade63c7aa3a94445d97f6c3ec97bc6e02c489e3cfb52975f02a60b95d5b447\"",
+"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"ce1e92d974eae2aeb554867e32e077bebb8b5f0a2df222bb40d98ecae917e1ee\"",
 "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"4691189ebf035f13c76528767664895c5be2952adbb9ad7949375acca3a6b0b8\""
 },
 "outbox": [],
-"run": 26,
+"run": 27,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abb|iscommoninfrastructureintern": "2026-12-22",
@@ -182,6 +182,7 @@
 "encoreglobal|itdataanalystintern": "2026-12-22",
 "encoreglobal|itsecurityintern": "2026-12-22",
 "encore|itdataanalystintern": "2026-12-22",
+"entegris|commercialitintern": "2026-12-23",
 "entegris|cyberthreatanalystop": "2026-12-22",
 "enterpriseholdings|dataengineerinternit": "2026-12-22",
 "envistaforensics|digitalforensicsintern": "2026-12-22",
@@ -800,6 +801,7 @@
 "palantir|softwareengineerinternshipinfrastructure": "2026-12-22",
 "palantir|softwareengineerinternshipproductioninfrastructure": "2026-12-22",
 "panasonicholdings|dataanalyticsandaiinterncloudapplications": "2026-12-22",
+"paypal|cybersecurityengineerintern": "2026-12-23",
 "paypal|cybersecurityintern": "2026-12-22",
 "pebl|devsecopsintern": "2026-12-22",
 "pennstateuniversity|cybersecurityengineerintern": "2026-12-22",
@@ -998,10 +1000,12 @@
 "workday:/job/Atlanta-Georgia/Summer-2027-Site-Reliability-Engineering--Supply-Chain-Technology-Internship_REQ384368": "2026-12-22",
 "workday:/job/Atlanta/Software-Engineer--Security----Intern--Winter-2027-_R031926": "2026-12-22",
 "workday:/job/Atlanta_30360/Corporate-Intern---Information-Security_WCJR-036638": "2026-12-22",
+"workday:/job/Aurora-IL/Commercial-IT-Summer-Intern---Summer-2027_REQ-15869": "2026-12-23",
 "workday:/job/Austin-Texas/AI-Security---Cybersecurity--Technology-Intern---Full-time-Internship--Jan--June-2027-_R-801284": "2026-12-22",
 "workday:/job/AutoNation-Headquarters/Intern---Security-Architecture--Engineering-and-Operations_JR2026153034": "2026-12-22",
 "workday:/job/Bala-Cynwyd-PA/Information-Technology-Internship--Summer--Full-Time---Hybrid--Bala-Cynwyd--PA_10001209": "2026-12-22",
 "workday:/job/Bangalore-India/Junior-Maconomy-Systems-Administrator--Internship_R2604061": "2026-12-22",
+"workday:/job/Bangalore-Karnataka-India/Cybersecurity-Intern---Product---AI-Security_R0139912": "2026-12-23",
 "workday:/job/Bartlesville-OK/Intern--Information-Technology-2027_REQ-006200": "2026-12-22",
 "workday:/job/Bellevue-Washington/Summer-2027-CSOC-Internship_REQ386277": "2026-12-22",
 "workday:/job/Bloomington-Minnesota-United-States-of-America/Infrastructure-Deployment-Automation-Intern_1213406": "2026-12-22",
