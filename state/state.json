@@ -1,11 +1,11 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"844c80eae5812acc1ca5e1bc24e499128cb9552bfd17f645f42c21326c445121\"",
-"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"67d69b605e59f917e12682b33e57d618c2096873fc1abe588a4e6e89a6ad592a\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"c3fcd8249326ff588c782d8b6073ccedc393015ebfd4ad088c81c4e9390dce9c\"",
+"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"904f78af5b60b1b892d50ecadfeae6518c6a4bf8511ae2add534599751797c1c\"",
 "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"ebe7f9113d6c530f6ce0ab7fcc401fc0fff84572ec4a9dad80e90ce9780c6ed7\""
 },
 "outbox": [],
-"run": 36,
+"run": 37,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abb|iscommoninfrastructureintern": "2026-12-22",
@@ -767,6 +767,7 @@
 "motional|engineerinterninfrastructureonboardoperatingsystem": "2026-12-22",
 "motorolasolutions|cybersecurityintern": "2026-12-22",
 "motorola|socanalystintern": "2026-12-22",
+"msigusa|underwritinginterncyber": "2026-12-23",
 "nabors|itcybersecurityintern": "2026-12-22",
 "nationalinformationsolutionscooperative|interntechnicalservices": "2026-12-22",
 "nationalinterstateinsurance|itdataintern": "2026-12-22",
@@ -1141,6 +1142,7 @@
 "workday:/job/Mount-Holly-NC-US/IT-Developer-Analyst-Intern_DT-20681-1": "2026-12-22",
 "workday:/job/NJM---Trenton/IT-QA-Automation-Intern_R2008283": "2026-12-22",
 "workday:/job/NJM---Trenton/IT-Workday-Technical-Intern_R2008201-1": "2026-12-22",
+"workday:/job/NY-NYC-Ave-of-Americas/Underwriting-Intern---Cyber_JR-001164": "2026-12-23",
 "workday:/job/Nashville-Tennessee/XMLNAME-2027-Summer-Intern---Information-Technology_R0000387802": "2026-12-22",
 "workday:/job/New-York---Lower-Manhattan/Intern--Identity-and-Access-Management_JR100247": "2026-12-22",
 "workday:/job/New-York---Lower-Manhattan/Intern--Technology-DevOps_JR100248": "2026-12-22",
