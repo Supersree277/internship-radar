@@ -1,11 +1,11 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"b6f9180dd2853d6885addae7627a44765adc36f32cf13d153e64bc50f1206b85\"",
-"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"d380a99375c5ba8b4e09007b5d08cc7a5bd60c7fe1b9aa8d9c0d9edd81576d8f\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"a4e21b0778a27e468c335beaa3f67b28455c95ad46c77069cb6929523c7b5a79\"",
+"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"e676dfbca5b3be001b67ec2333e60aae72be1ef50f04514ba34b446b02ef468c\"",
 "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"f1a31ad78fcea82eefdcb2880ba698e91bd0264e28fec091f122778202716f26\""
 },
 "outbox": [],
-"run": 41,
+"run": 42,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abb|iscommoninfrastructureintern": "2026-12-22",
@@ -549,6 +549,7 @@
 "https://lifeattiktok.com/search/7672671220798818613": "2026-12-22",
 "https://lifeattiktok.com/search/7672926068681951493": "2026-12-22",
 "https://lockheedmartin.eightfold.ai/careers/job/996477363194": "2026-12-22",
+"https://lockheedmartin.eightfold.ai/careers/job/996477642584": "2026-12-23",
 "https://lockheedmartin.eightfold.ai/careers/job/996478364883": "2026-12-22",
 "https://lockheedmartin.eightfold.ai/careers/job/996478571656": "2026-12-22",
 "https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007": "2026-12-22",
@@ -715,6 +716,7 @@
 "llnl|cybersecurityundergraduateinterncyberandcriticalinfrastructure": "2026-12-22",
 "lockheedmartin|aiinternithealthdigitalsolutions": "2026-12-22",
 "lockheedmartin|classifiedcybersecurityintern": "2026-12-22",
+"lockheedmartin|cybersoftwareengineerintern": "2026-12-23",
 "lockheedmartin|softwareengineerinterncyber": "2026-12-22",
 "lplfinancialholdings|cybersecurityanalystintern": "2026-12-22",
 "lplfinancialholdings|platformengineerintern": "2026-12-22",
