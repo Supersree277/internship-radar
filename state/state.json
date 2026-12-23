@@ -1,11 +1,11 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"147562ac588dcf871abff3261e30d6e1c8cc981c40737e51b37e6d9dd6341b7f\"",
-"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"c8d8825268ad5106c03459ad4003d3414497d026b54f16807c2342af9c18dc73\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"b6f9180dd2853d6885addae7627a44765adc36f32cf13d153e64bc50f1206b85\"",
+"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"d380a99375c5ba8b4e09007b5d08cc7a5bd60c7fe1b9aa8d9c0d9edd81576d8f\"",
 "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"f1a31ad78fcea82eefdcb2880ba698e91bd0264e28fec091f122778202716f26\""
 },
 "outbox": [],
-"run": 40,
+"run": 41,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abb|iscommoninfrastructureintern": "2026-12-22",
@@ -335,6 +335,7 @@
 "greenhouse:8958678002": "2026-12-22",
 "greenhouse:8971522002": "2026-12-22",
 "greenhouse:8976875002": "2026-12-22",
+"greenhouse:8993554002": "2026-12-23",
 "grittrobotics|mlcloudinfrastructureengineerintern": "2026-12-22",
 "gritt|mlcloudinfrastructureengineerintern": "2026-12-22",
 "group1automotive|itintern": "2026-12-22",
@@ -879,6 +880,7 @@
 "sambanova|cloudplatformengineerintern": "2026-12-22",
 "sambanova|mlinfrastructureengineerintern": "2026-12-22",
 "samsungresearchamerica|internmlresearchengineer": "2026-12-22",
+"samsungresearchamerica|internsecurityresearchengineer": "2026-12-23",
 "samsungresearchamerica|internsoftwareengineerknoxsecurity": "2026-12-22",
 "sandianationallaboratories|undergraduatecybersecurityinitiativesintern": "2026-12-22",
 "saronic|informationtechnologyintern": "2026-12-22",
