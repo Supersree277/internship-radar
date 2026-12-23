@@ -1,11 +1,11 @@
 {
 "etags": {
 "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"f43132dfef6cdc29ea4acc6ea7775e2b444207e72503271c0c3f21b2ed6ee0a8\"",
-"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"18ef8bf362d5d567752a5ec256b560627d43fd5186c287a83634f307e769ce2f\"",
+"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"da834ead2ffcdd2a278491631679717a295c753bcf936014b65d23351108e4fd\"",
 "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"942b976b3521e59694bc3f61d72686ae2d1027052ee8a37bfd257a73b63a36ad\""
 },
 "outbox": [],
-"run": 31,
+"run": 32,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abb|iscommoninfrastructureintern": "2026-12-22",
@@ -512,6 +512,7 @@
 "https://jobs.smartrecruiters.com/LLNL/3743990016985486": "2026-12-22",
 "https://jobs.smartrecruiters.com/LinkedIn3/744000166069249": "2026-12-22",
 "https://jobs.smartrecruiters.com/Wabtec/3743990014653716": "2026-12-22",
+"https://jobs.smartrecruiters.com/WesternDigital/744000168625309": "2026-12-23",
 "https://jobs.smartrecruiters.com/llnl/3743990016165496": "2026-12-22",
 "https://jobs.smartrecruiters.com/llnl/3743990016165636": "2026-12-22",
 "https://jobs.smartrecruiters.com/llnl/3743990016610186": "2026-12-22",
@@ -549,6 +550,7 @@
 "https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007": "2026-12-22",
 "https://mantech.avature.net/en_US/careers/JobDetail/66031": "2026-12-22",
 "https://massanf.taleo.net/careersection/ex/jobdetail.ftl": "2026-12-22",
+"https://medmutual.rec.pro.ukg.net/MED1500MMOO/JobBoard/ef821115-21e9-4a27-9b98-50f8e2f05f30/OpportunityDetail": "2026-12-23",
 "https://motional.com/open-positions/?gh_jid=8238599003": "2026-12-22",
 "https://motional.com/open-positions/?gh_jid=8240616003": "2026-12-22",
 "https://paycomonline.net/v4/ats/web.php/portal/28cb68680890f39122801e347795b90c/jobs/227244": "2026-12-22",
@@ -658,6 +660,7 @@
 "keysighttechnologies|rdsoftwareengineerqadevopsintern": "2026-12-22",
 "kiewit|cloudsecurityinterntechnologygroup": "2026-12-22",
 "kindermorgan|informationtechnologyinternapplicationdevelopment": "2026-12-22",
+"kontoorbrands|informationsecurityintern": "2026-12-23",
 "kontoorbrands|interninformationsecurity": "2026-12-22",
 "l3harristechnologies|informationsecuritysystemsengineerintern": "2026-12-22",
 "labelbox|cybersecurityintern": "2026-12-22",
@@ -732,6 +735,7 @@
 "medicalassociatesclinichealthplans|itaidevelopmentintern": "2026-12-22",
 "medicalassociates|itaidevelopmentintern": "2026-12-22",
 "medicalassociates|itcybersecurityintern": "2026-12-22",
+"medicalmutualofohio|itintern": "2026-12-23",
 "medpace|informationsecurityintern": "2026-12-22",
 "meridianpartners|itspecialistop": "2026-12-22",
 "mesirow|cloudengineeringinternit": "2026-12-22",
@@ -997,6 +1001,7 @@
 "westernalliancebancorporation|platformengineeringintern": "2026-12-22",
 "westernalliance|internshipcolumbusohplatformengineering": "2026-12-22",
 "westernalliance|internshipdallastxplatformengineering": "2026-12-22",
+"westerndigital|informationtechnologyintern": "2026-12-23",
 "whitecapsupplyholdings|informationsecurityinterncorporate": "2026-12-22",
 "wjdeutschsons|cybersecurityintern": "2026-12-22",
 "workday:/job/6314-RemoteTeleworker-US/Cloud-Engineering-Intern_R-00194668": "2026-12-22",
