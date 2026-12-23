@@ -1,11 +1,11 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"7258fe761f7f286501ede5104f8c891012c8646dbd5cedabad4543047233f30d\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"14f9d77e1c8e4cdfddcfab4f8293e5af9da9fcadda5011d147be3b374c11b7c3\"",
 "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"da834ead2ffcdd2a278491631679717a295c753bcf936014b65d23351108e4fd\"",
 "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"942b976b3521e59694bc3f61d72686ae2d1027052ee8a37bfd257a73b63a36ad\""
 },
 "outbox": [],
-"run": 34,
+"run": 35,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abb|iscommoninfrastructureintern": "2026-12-22",
@@ -964,6 +964,7 @@
 "transmarketgroup|devopssreintern": "2026-12-22",
 "troon|informationtechnologyinternsecurity": "2026-12-22",
 "trustage|informationtechnologydevelopmentandinfrastructureintern": "2026-12-22",
+"trustage|informationtechnologytechnologycomplianceinternship": "2026-12-23",
 "trustage|itinnovationaitechnologyinternship": "2026-12-22",
 "trustage|itinterninnovationaitechnology": "2026-12-22",
 "twosixtechnologies|securityoperationsintern": "2026-12-22",
@@ -1123,6 +1124,7 @@
 "workday:/job/MYS---PETALING-JAYA/Cybersecurity-Internship---2027-Intake_51591000": "2026-12-22",
 "workday:/job/MYS---PETALING-JAYA/Hybrid-Cloud---Migration-Services-Intern_51590729": "2026-12-22",
 "workday:/job/Madison-WI/IT---Innovation---AI-Technology-Internship--Hybrid-_R-012293": "2026-12-22",
+"workday:/job/Madison-WI/Information-Technology---Technology-Compliance-Internship--Hybrid---Madison-WI-_R-012375": "2026-12-23",
 "workday:/job/Madison-Wisconsin/Information-Security-Intern_R-001332": "2026-12-22",
 "workday:/job/Malvern-PA/College-to-Corporate-IT-Internship---Data-Science--PA-_181766": "2026-12-22",
 "workday:/job/Malvern-PA/College-to-Corporate-IT-Internship-Application-Development--PA-_182757": "2026-12-22",
