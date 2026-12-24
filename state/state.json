@@ -1,11 +1,11 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"1ba84ecd37acc87c57cc18eef2c23385a2569f4e5b6bad43502c62fc0738da50\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"9680e3b6291c877770e9e32f36b18b3a060036a64f614edc76f619e23357846b\"",
 "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"cdc61d7de2c4e2d440ab9fe7363a91303896e85a01627bdaf51e62ae18bbb753\"",
-"https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"e7c8d6ecdd759eebe7718c234a5652866837655df97563e8fc536245d547b1d7\""
+"https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"53c5d43667037e2f21b8c56a718b9e03d9e8f2a91a052d7a7326c9dd4cdce1df\""
 },
 "outbox": [],
-"run": 52,
+"run": 53,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abb|iscommoninfrastructureintern": "2026-12-22",
@@ -896,6 +896,7 @@
 "samsungresearchamerica|internsecurityresearchengineer": "2026-12-23",
 "samsungresearchamerica|internsoftwareengineerknoxsecurity": "2026-12-22",
 "sandianationallaboratories|undergraduatecybersecurityinitiativesintern": "2026-12-22",
+"saputo|internsupplychainitanalyst": "2026-12-24",
 "saronic|informationtechnologyintern": "2026-12-22",
 "savannahrivernationallaboratory|globalsecuritysoftwareengineerundergraduateintern": "2026-12-22",
 "schneiderelectric|digitalsecurityintern": "2026-12-22",
@@ -1119,6 +1120,7 @@
 "workday:/job/Fort-Worth-TX/Spring-2027-Cyber-Security-Student-Assistant--T060-_JR100210": "2026-12-22",
 "workday:/job/Franklin-Tennessee---United-States-of-America/EA---Cloud-Intern---Summer-2027---Franklin--TN_R00214214": "2026-12-22",
 "workday:/job/Frederick-CO/Cloud-Software-Development-Intern---The-Toro-Company_JR17498": "2026-12-22",
+"workday:/job/Georgetown-ON/Intern--Supply-Chain-IT-Analyst_JR68379-1": "2026-12-24",
 "workday:/job/Golden-CO/Graduate--10-12-weeks--Intern---AI-ML-for-Cybersecurity_R14563": "2026-12-22",
 "workday:/job/Golden-CO/Spring-Semester-Undergraduate-Intern---Vehicle-Infrastructure-Analysis_R14639": "2026-12-22",
 "workday:/job/Golden-CO/Undergraduate---Graduate--Spring---Summer--Intern---Cyber-Security-Research---5G_R14555": "2026-12-22",
