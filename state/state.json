@@ -1,11 +1,11 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"80a6704c3b26360899df4ebd78ef75c7256bab6ab890f70e1dd1e21e395702e1\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"9bbda86abe6b303a905551318d63f9651431dfa696f0eaf1534663a49a8d8af0\"",
 "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"8e2f9b93ce5d0c226585c91e2bf1fd716393fb0ec5fa0290f5936dca7995b771\"",
 "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"80c8270ed6731085a9db9c59e46636273f729b8e5eb2a45cabec099ccc51e0a3\""
 },
 "outbox": [],
-"run": 58,
+"run": 59,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abb|iscommoninfrastructureintern": "2026-12-22",
@@ -520,6 +520,7 @@
 "https://jobs.lever.co/woven-by-toyota/bdfc9bba-b623-4c73-a45e-88341a15bc4c": "2026-12-22",
 "https://jobs.lever.co/zoox/f35b2447-360f-4945-8ae8-16870e8d7558": "2026-12-22",
 "https://jobs.netapp.com/job/San-Jose-Intern-Software-Engineer-(Cloud)-CA-95128/1450618600": "2026-12-22",
+"https://jobs.pseg.com/job/Newark-Summer-2027-IT-Intern-EAPS-Integration-NJ-07101/1461230300": "2026-12-24",
 "https://jobs.smartrecruiters.com/LLNL/3743990015408206-computing-undergraduate-student-intern-devops-internship-program-summer-2027": "2026-12-22",
 "https://jobs.smartrecruiters.com/LLNL/3743990016164416": "2026-12-22",
 "https://jobs.smartrecruiters.com/LLNL/3743990016610426": "2026-12-22",
@@ -865,6 +866,7 @@
 "ptc|onshapesecurityengineeringintern": "2026-12-22",
 "ptc|onshapesitereliabilityengineeringintern": "2026-12-22",
 "ptc|sitereliabilityengineeringinternonshape": "2026-12-22",
+"publicserviceenterprisegroup|itinterneapsintegration": "2026-12-24",
 "punchthroughdesign|cloudsoftwareengineerintern": "2026-12-22",
 "qts|internshipinformationsecurityoperationsanalyst": "2026-12-22",
 "qts|softwareengineeringdevopsintern": "2026-12-22",
