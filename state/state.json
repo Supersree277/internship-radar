@@ -1,11 +1,11 @@
 {
 "etags": {
 "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"9a2e8d5f9599e770c402dd4bbd19b9a8932efa0e13650ca6c484b7ebf3aed47d\"",
-"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"d99df4c5ce8c1807b586933d4f5e0f0c7be1b189fa80ee699a14041fbe3aea78\"",
+"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"4c525a3e1cf8415f05d4a23a00ec86ecc9ff814159fe629ecdc32d95f1c95e72\"",
 "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"617b43cfcf38a4730051bad41eb54540bd1fc0c4e335bfc0384f7b32a8a51106\""
 },
 "outbox": [],
-"run": 48,
+"run": 49,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abb|iscommoninfrastructureintern": "2026-12-22",
@@ -90,6 +90,7 @@
 "bytedance|softwareengineerinternglobalpaymentinfraandsre": "2026-12-22",
 "bytedance|softwareengineerinterninfrastructuredistributedstorage": "2026-12-22",
 "bytedance|softwareengineerinterntrafficinfrastructure": "2026-12-22",
+"bytedance|softwareengineerprojectinternaiagentsecurity": "2026-12-24",
 "bytedance|softwareengineerprojectinterndeveloperinfrastructure": "2026-12-22",
 "bytedance|studentresearcheraifoundationmodelinfrastructureseed": "2026-12-22",
 "bytedance|studentresearcheraifoundationmodelsinfrastructureseedinfra": "2026-12-22",
@@ -542,6 +543,7 @@
 "https://joinbytedance.com/search/7673274910202988805": "2026-12-22",
 "https://joinbytedance.com/search/7678104426079799557": "2026-12-22",
 "https://joinbytedance.com/search/7678555814927730949": "2026-12-22",
+"https://joinbytedance.com/search/7721601232116353333": "2026-12-24",
 "https://kiewitcareers.kiewit.com/job/Omaha-Cloud-Security-Intern-Kiewit-Technology-Group-%28Spring-2027%29-NE-68046/1453478600": "2026-12-22",
 "https://lifeattiktok.com/search/7667934792727906565": "2026-12-22",
 "https://lifeattiktok.com/search/7667935633764370741": "2026-12-22",
