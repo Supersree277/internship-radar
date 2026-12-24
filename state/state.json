@@ -1,11 +1,11 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"50758ffe17b3c240e27466ecb94d7e2c171f0b4799378c77705bf0192526bc71\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"0ca9d51352657d9dbe753ffb2ac430a106ebc06ae1ae8d7a7c37ceb499e4ab66\"",
 "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"c04c3e8edfcd8044be9dfb975c37b5dac9d2354caaa67b004d12cf4bbe908610\"",
 "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"e7c8d6ecdd759eebe7718c234a5652866837655df97563e8fc536245d547b1d7\""
 },
 "outbox": [],
-"run": 50,
+"run": 51,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abb|iscommoninfrastructureintern": "2026-12-22",
@@ -787,6 +787,7 @@
 "nationalinterstateinsurance|itdataintern": "2026-12-22",
 "nationallaboratoryofrockies|aimlforcybersecurityintern": "2026-12-22",
 "nationallaboratoryofrockies|undergraduategraduatecybersecurityresearchintern5g": "2026-12-22",
+"nationwide|eriskcyberunderwritingintern": "2026-12-24",
 "nelnet|internitsoftwareengineernet": "2026-12-22",
 "netapp|softwareengineerinterncloud": "2026-12-22",
 "neuralink|softwareengineerinterninfrastructure": "2026-12-22",
@@ -1172,6 +1173,7 @@
 "workday:/job/NJM---Trenton/IT-Workday-Technical-Intern_R2008201-1": "2026-12-22",
 "workday:/job/NY-NYC-Ave-of-Americas/Underwriting-Intern---Cyber_JR-001164": "2026-12-23",
 "workday:/job/Nashville-Tennessee/XMLNAME-2027-Summer-Intern---Information-Technology_R0000387802": "2026-12-22",
+"workday:/job/New-Jersey---Rockaway-100-Enterprise-Drive/Summer-2027-E-Risk-Cyber-Underwriting-Intern_101777": "2026-12-24",
 "workday:/job/New-York---Lower-Manhattan/Intern--Identity-and-Access-Management_JR100247": "2026-12-22",
 "workday:/job/New-York---Lower-Manhattan/Intern--Technology-DevOps_JR100248": "2026-12-22",
 "workday:/job/New-York--1350-Avenue-Of-The-Americas/Underwriting-Intern_R0019772-1": "2026-12-22",
