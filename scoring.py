@@ -16,7 +16,7 @@ CATEGORIES = [
 CATEGORIES = [(n, p, re.compile(rx if n.startswith("IT") else rx, 0 if n.startswith("IT") else re.I)) for n, p, rx in CATEGORIES]
 IT_LOWER = re.compile(r"network (engineer|operations|admin)|systems? admin|information technology", re.I)
 
-OFF_TOPIC = re.compile(r"physical (security|detection)|energy security|safety (and|&) security|national security|global security|nuclear science|systems and organizations? controls|security (guard|officer)|loss prevention|food security|social security|hardware|silicon|\bRTL\b|\bASIC\b|\bFPGA\b|\bDV\b|\bVLSI\b|circuit|design verification|building infrastructure|water infrastructure|transportation|civil|construction|bridge|clinical|pharma|marketing|recruit|\bsales\b|legal|accounting|audit\b(?!.*(it|cyber|security))", re.I)
+OFF_TOPIC = re.compile(r"physical (security|detection)|energy security|safety (and|&) security|roadway|national security|global security|nuclear science|systems and organizations? controls|security (guard|officer)|loss prevention|food security|social security|hardware|silicon|\bRTL\b|\bASIC\b|\bFPGA\b|\bDV\b|\bVLSI\b|circuit|design verification|building infrastructure|water infrastructure|transportation|civil|construction|bridge|clinical|pharma|marketing|recruit|\bsales\b|legal|accounting|audit\b(?!.*(it|cyber|security))", re.I)
 GRAD_ONLY = re.compile(r"\bph\.?d\b|\bmba\b|doctoral|\bmaster'?s?\b|\bjd\b|new grad|\bgrad(uate)? (intern|student|co-?op)|high school", re.I)
 UNDERGRAD = re.compile(r"bachelor|undergrad|\bb\.?s\.?\b", re.I)
 
@@ -59,30 +59,52 @@ def region(locations, country=None):
     return "us" if "us" in kinds else "india" if "india" in kinds else "foreign"
 
 
+def seasons_2027(s):
+    """Which 2027 seasons a text names: 'Fall 2027', 'Spring & Summer 2027', '2027 Spring'."""
+    s = s.lower()
+    found = set()
+    for m in re.finditer(SEASONS + r"(?:(?:\s*(?:-|–|—|/|&|,|and|or|to)\s*|\s+)" + SEASONS + r")?(?:\s+(?:semester|term|of))?,?\s+2027\b", s):
+        found |= {x for x in m.groups() if x}
+    found |= set(re.findall(r"\b2027\s+" + SEASONS, s))
+    return {"fall" if x == "autumn" else x for x in found}
+
+
+def without_grad_dates(d):
+    """'Graduating Fall 2027 or Spring 2028' is about the student, not when the job runs."""
+    return re.sub(r"(graduat|enrolled|degree|class of|completion|completing)[^.;•]{0,140}", " ", d, flags=re.I)
+
+
 def wrong_term(r):
-    """Reason the role isn't for Summer 2027, or None."""
+    """Reason the role isn't for 2027, or None. Spring, summer and fall 2027 are all fine."""
     t = r["title"]
     if r["terms"]:
-        return None if any(x == "Summer 2027" for x in r["terms"]) else "term: " + ", ".join(r["terms"])
-    # "Jan - June 2027" and similar: a spring role with no season word in it
-    m = re.search(r"\b(jan|feb|mar|aug|sep|oct|nov|dec)\w*\.?\s*(?:20\d\d)?\s*(?:-|–|—|to|through)\s*(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)", t, re.I)
-    if m and "summer" not in t.lower():
-        return "months in title"
+        return None if any("2027" in x for x in r["terms"]) else "term: " + ", ".join(r["terms"])
+    if seasons_2027(t):
+        return None
     years = set(re.findall(r"\b20(2[4-9])\b", t))
-    if years and "27" not in years:
-        return "year in title"
-    seasons = {s.lower() for s in re.findall(SEASONS, t, re.I)}
-    if seasons and "summer" not in seasons:
-        return "season in title"
-    if not years:
-        d = r["desc"]
-        pairs = {(s.lower(), y) for s, y in re.findall(SEASONS + r"(?: of)?,? (20\d\d)", d, re.I)}
-        summers = {y for s, y in pairs if s == "summer"}
-        if summers and "2027" not in summers and "2027" not in d:
-            return "description is for another summer"
-        if pairs and not summers and not seasons:
-            return "description is for another season"
+    if years:
+        return None if "27" in years else "year in title"
+    d = without_grad_dates(r["desc"])
+    pairs = {(s.lower(), y) for s, y in re.findall(SEASONS + r"(?: of)?,? (20\d\d)", d, re.I)}
+    if pairs and "2027" not in r["desc"]:
+        return "description is for another year"
     return None
+
+
+def term_flag(r):
+    """Label roles that would mean missing classes."""
+    label = " ".join([r["title"], *r["terms"]])
+    got = seasons_2027(label)
+    m = re.search(r"\b(jan|feb|mar|aug|sep|oct)\w*\.?\s*(?:20\d\d)?\s*(?:-|–|—|to|through)\s*(?:mar|apr|may|jun|jul|aug|sep|oct|nov|dec)", label, re.I)
+    if not got and m:
+        got = {"spring" if m[1].lower() in ("jan", "feb", "mar") else "fall"}
+    if not got and "summer" not in label.lower():
+        got = {x.lower() for x in re.findall(r"\b" + SEASONS + r"\b", label, re.I)} or seasons_2027(without_grad_dates(r["desc"]))
+    if got and "summer" not in got:
+        return "/".join(sorted(got)).upper() + " 2027, you'd miss a semester"
+    if got == {"spring", "summer"}:
+        return "spring + summer 2027, you may miss a semester"
+    return "co-op, check the dates" if re.search(r"\bco-?op\b", label, re.I) else None
 
 
 def needs_active_clearance(d):
@@ -113,7 +135,7 @@ def judge(r, now=None):
     if needs_active_clearance(d):
         return "skip", "active clearance required"
 
-    flags = []
+    flags = [term_flag(r)] if term_flag(r) else []
     hits = [k for k, rx in SKILLS.items() if rx.search(d)]
     pts += min(len(hits), 5) * 2
     if any(HOME.search(x) for x in r["locations"]):
@@ -132,8 +154,8 @@ def judge(r, now=None):
     gpa = [float(a or b) for a, b in re.findall(r"\b([23]\.\d{1,2})\b[^.]{0,40}\bGPA\b|\bGPA\b.{0,45}?\b([23]\.\d{1,2})\b", d)]
     if gpa and max(gpa) > 3.0:
         flags.append(f"mentions {max(gpa)} GPA")
-    if "2027" not in title + d and "Summer 2027" not in r["terms"]:
-        flags.append("check it's Summer 2027")
+    if "2027" not in title + d + " ".join(r["terms"]):
+        flags.append("check it's for 2027")
     age = None
     if r["posted"]:
         age = (now - datetime.fromisoformat(r["posted"])).total_seconds() / 86400

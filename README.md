@@ -1,6 +1,6 @@
 # Internship Radar
 
-Checks about 2,350 company job boards and four public internship lists for summer 2027 security, cloud and IT internships. New matches go to a Google Sheet, and a phone alert goes out for the best ones.
+Checks about 2,350 company job boards and four public internship lists for 2027 security, cloud and IT internships and co-ops (spring, summer and fall). New matches go to a Google Sheet, and a phone alert goes out for the best ones.
 
 ```
 company job boards ─┐

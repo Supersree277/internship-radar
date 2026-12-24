@@ -29,13 +29,28 @@ class Scoring(unittest.TestCase):
             self.assertEqual(judge(t)[0], "skip", t)
 
     def test_wrong_term_and_degree(self):
-        for t in ["Cybersecurity Intern - Fall 2027", "Cybersecurity Intern Summer 2026", "PhD Security Intern"]:
+        for t in ["Cybersecurity Intern - Fall 2026", "Cybersecurity Intern Summer 2026", "PhD Security Intern"]:
             self.assertEqual(judge(t)[0], "skip", t)
-        self.assertEqual(judge("Cybersecurity Intern", terms=["Spring 2027"])[0], "skip")
+        self.assertEqual(judge("Cybersecurity Intern", terms=["Spring 2026"])[0], "skip")
         self.assertEqual(judge("Cybersecurity Intern (Summer 2027)")[0], "keep")
 
+    def test_fall_2027_is_kept_and_labelled(self):
+        for r in (judge("Cybersecurity Co-op - Fall 2027"), judge("Cybersecurity Co-op", terms=["Fall 2027"])):
+            self.assertEqual(r[0], "keep")
+            self.assertIn("FALL 2027, you'd miss a semester", r[1]["flags"])
+        for t, want in (("Cyber Co-op Spring 2027", "SPRING 2027, you'd miss a semester"), ("Cyber Co-op (Spring - Summer 2027)", "spring + summer 2027, you may miss a semester")):
+            self.assertIn(want, judge(t)[1]["flags"])
+        self.assertFalse(any("semester" in f for f in judge("Cyber Intern Summer 2027")[1]["flags"] + judge("Cyber Intern (May - August 2027)")[1]["flags"]))
+        self.assertIn("co-op, check the dates", judge("Cybersecurity Co-op")[1]["flags"])
+
+    def test_graduation_dates_are_not_job_dates(self):
+        v, info = judge("Security Engineering Intern", "Currently enrolled Bachelors candidate. Graduating Spring 2028 or Fall 2027.")
+        self.assertEqual(v, "keep")
+        self.assertFalse(any("semester" in f for f in info["flags"]))
+
     def test_month_ranges_and_old_dates(self):
-        self.assertEqual(judge("SOC Analyst, Full-time Internship (Jan - June 2027)")[0], "skip")
+        self.assertEqual(judge("SOC Analyst, Full-time Internship (Jan - June 2026)")[0], "skip")
+        self.assertIn("SPRING 2027, you'd miss a semester", judge("SOC Analyst, Full-time Internship (Jan - June 2027)")[1]["flags"])
         self.assertEqual(judge("Cyber Intern (May - August 2027)")[0], "keep")
         info = judge("SOC Intern", posted="2022-08-03T00:00:00+00:00")[1]
         self.assertNotEqual(info["tier"], "Strong")
