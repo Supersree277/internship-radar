@@ -1,12 +1,12 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"0ef9942c6fc6f60f5220d6bbe33f3f5f96d6872c553bb69753a9ed095499f8df\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"aa3400896835d0fc486f645b2cfdb673f2b73b57ce0fba92d514c0d02d8a10d6\"",
 "https://raw.githubusercontent.com/officialjackliu/zero2sudo-jobs/main/jobs.json": "\"46e7d808238815015c3ef34880fec62de256bdf9dcda351b00a80509dc7fe886\"",
 "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"b9e679a5fd5dd64df8e29af426aebe095813c8a5380f6fa67bd3cca753c8c7b9\"",
 "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"20717d4c0cb428ecf571aa175e7390b1c48beac1462cf6a26dce2a272c357dfc\""
 },
 "outbox": [],
-"run": 62,
+"run": 63,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abb|iscommoninfrastructureintern": "2026-12-22",
@@ -912,6 +912,8 @@
 "rocketlabusa|securityanalystintern": "2026-12-22",
 "rollsroycemotorcars|itinnovationresearchintern": "2026-12-22",
 "royalelectriccompany|cybersecurityintern": "2026-12-22",
+"rrdonnelley|itproductionsupportspecialistintern": "2026-12-24",
+"rrdonnelley|itsupportengineerintern": "2026-12-24",
 "rtx|cyberintern": "2026-12-22",
 "rtx|cyberresearchintern": "2026-12-22",
 "rtx|systemadministratorintern": "2026-12-22",
@@ -966,6 +968,8 @@
 "smartrecruiters:744000161592679": "2026-12-24",
 "smartrecruiters:744000161930950": "2026-12-24",
 "smartrecruiters:744000166069249": "2026-12-22",
+"smartrecruiters:744000166509372": "2026-12-24",
+"smartrecruiters:744000167310099": "2026-12-24",
 "smartrecruiters:744000168625309": "2026-12-23",
 "smartrecruiters:744000168797987": "2026-12-23",
 "snorkelai|researchinternshipopenbenchmarksredteam": "2026-12-22",
