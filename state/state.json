@@ -1,11 +1,11 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"c2a8f3388be415933d8e9a7300cf439607c8ab8c2483e6cac3b80fff477847ea\"",
-"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"24ff1c412ecbd492e38fff440eb919cce3e19139bec1207e117e3d7aa614e49a\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"80a6704c3b26360899df4ebd78ef75c7256bab6ab890f70e1dd1e21e395702e1\"",
+"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"8e2f9b93ce5d0c226585c91e2bf1fd716393fb0ec5fa0290f5936dca7995b771\"",
 "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"80c8270ed6731085a9db9c59e46636273f729b8e5eb2a45cabec099ccc51e0a3\""
 },
 "outbox": [],
-"run": 57,
+"run": 58,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abb|iscommoninfrastructureintern": "2026-12-22",
@@ -615,6 +615,7 @@
 "https://wd5.myworkdaysite.com/recruiting/vhr_fhlbdm/careers/job/Des-Moines/IT-Back-Office-Co-Op_REQ00697": "2026-12-22",
 "https://wd5.myworkdaysite.com/recruiting/westernalliancebank/WAB/job/Columbus-OH/Summer-2027-Internship---Columbus--OH---Platform-Engineering_R14024": "2026-12-22",
 "https://wd5.myworkdaysite.com/recruiting/westernalliancebank/WAB/job/Dallas-TX/Summer-2027-Internship---Dallas--TX---Platform-Engineering_R14020": "2026-12-22",
+"https://westmonroe.com/careers/job-details-students?gh_jid=6167348004": "2026-12-24",
 "https://wf.wd1.myworkdayjobs.com/en-US/wellsfargojobs/wellsfargojobs/job/CHARLOTTE-NC/XMLNAME-2027-Technology-Summer-Internship---Early-Careers--Cybersecurity-_R-583417": "2026-12-22",
 "https://www.amazon.jobs/en/jobs/10557133/security-engineer-internship-2027-us": "2026-12-22",
 "https://www.amazon.jobs/en/jobs/10605132/data-center-infrastructure-engineer-intern-summer-2027-west-coast": "2026-12-22",
@@ -1041,6 +1042,7 @@
 "westernalliance|internshipcolumbusohplatformengineering": "2026-12-22",
 "westernalliance|internshipdallastxplatformengineering": "2026-12-22",
 "westerndigital|informationtechnologyintern": "2026-12-23",
+"westmonroe|cybersecuritycloudandinfrastructureconsultingintern": "2026-12-24",
 "whitecapsupplyholdings|informationsecurityinterncorporate": "2026-12-22",
 "wjdeutschsons|cybersecurityintern": "2026-12-22",
 "workday:/job/6314-RemoteTeleworker-US/Cloud-Engineering-Intern_R-00194668": "2026-12-22",
