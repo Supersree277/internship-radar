@@ -16,7 +16,7 @@ CATEGORIES = [
 CATEGORIES = [(n, p, re.compile(rx if n.startswith("IT") else rx, 0 if n.startswith("IT") else re.I)) for n, p, rx in CATEGORIES]
 IT_LOWER = re.compile(r"network (engineer|operations|admin)|systems? admin|information technology", re.I)
 
-OFF_TOPIC = re.compile(r"physical (security|detection)|energy security|safety (and|&) security|national security|systems and organizations? controls|security (guard|officer)|loss prevention|food security|social security|hardware|silicon|\bRTL\b|\bASIC\b|\bFPGA\b|\bDV\b|\bVLSI\b|circuit|design verification|building infrastructure|water infrastructure|transportation|civil|construction|bridge|clinical|pharma|marketing|recruit|\bsales\b|legal|accounting|audit\b(?!.*(it|cyber|security))", re.I)
+OFF_TOPIC = re.compile(r"physical (security|detection)|energy security|safety (and|&) security|national security|global security|nuclear science|systems and organizations? controls|security (guard|officer)|loss prevention|food security|social security|hardware|silicon|\bRTL\b|\bASIC\b|\bFPGA\b|\bDV\b|\bVLSI\b|circuit|design verification|building infrastructure|water infrastructure|transportation|civil|construction|bridge|clinical|pharma|marketing|recruit|\bsales\b|legal|accounting|audit\b(?!.*(it|cyber|security))", re.I)
 GRAD_ONLY = re.compile(r"\bph\.?d\b|\bmba\b|doctoral|\bmaster'?s?\b|\bjd\b|new grad|\bgrad(uate)? (intern|student|co-?op)|high school", re.I)
 UNDERGRAD = re.compile(r"bachelor|undergrad|\bb\.?s\.?\b", re.I)
 

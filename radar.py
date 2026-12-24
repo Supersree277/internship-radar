@@ -36,6 +36,14 @@ def url_key(r):
     return ":".join(r["detail"][::2]) if r["detail"] else re.sub(r"[?#](?!gh_jid).*$", "", r["url"]).rstrip("/")
 
 
+def same_job_number(r, known):
+    """This list rewords titles and links, so match on the job number inside the link instead."""
+    if r["source"] != "zero2sudo list":
+        return False
+    ids = re.findall(r"[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}|\d{6,}", r["url"])
+    return any(re.search(rf"(?<![0-9a-f]){i}(?![0-9a-f])", k) for i in ids for k in known)
+
+
 def this_runs_boards(boards, n, everything):
     """Security companies every run; the rest are split up so each is checked about hourly (Workday ~4h)."""
     todo = []
@@ -53,7 +61,8 @@ def collect(state, boards, everything):
     new_tags = {}
     for url, parse in ((sources.SIMPLIFY, lambda b: sources.listings(b, "Simplify list")),
                        (sources.VANSH, lambda b: sources.listings(b, "vanshb03 list")),
-                       (sources.ZSHAH, sources.zshah)):
+                       (sources.ZSHAH, sources.zshah),
+                       (sources.ZERO2SUDO, sources.zero2sudo)):
         try:
             body, tag = sources.cached(url, etags)
             if body is not None:
@@ -154,11 +163,15 @@ def main():
     raw, checked, problems = collect(state, boards, everything or first)
 
     seen, today = state["seen"], now.date().isoformat()
+    for k, day in list(seen.items()):  # SmartRecruiters jobs used to be remembered by link, now by job number
+        d = sources.detail_from_url(k) if "smartrecruiters.com" in k else None
+        if d:
+            seen.setdefault(":".join(d[::2]), day)
     known_before = len(seen), len(state["outbox"])
     todo, skipped, batch = [], Counter(), set()
     for r in raw:
         keys = {url_key(r), name_key(r["company"], r["title"])}
-        if keys & batch or any(k in seen for k in keys):
+        if keys & batch or any(k in seen for k in keys) or same_job_number(r, [*seen, *batch]):
             continue
         # Cheap test on the title first, so we only open postings that could fit.
         verdict, why = scoring.judge(r, now)
@@ -191,7 +204,7 @@ def main():
         if per[x["company"]] > 3:
             x["flags"] = "; ".join(filter(None, [x["flags"], "4th+ role here, pick your best 3"]))
 
-    print(f"Checked {checked} boards + 3 lists | {len(raw)} intern postings | {len(new)} new matches", dict(Counter(x["tier"] for x in new)))
+    print(f"Checked {checked} boards + 4 lists | {len(raw)} intern postings | {len(new)} new matches", dict(Counter(x["tier"] for x in new)))
     print("Skipped:", dict(skipped.most_common(8)))
     print("Couldn't read:", dict(problems) or "none")
     for x in new[:25]:

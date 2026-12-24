@@ -1,6 +1,6 @@
 # Internship Radar
 
-Checks about 2,250 company job boards and three public internship lists for summer 2027 security, cloud and IT internships. New matches go to a Google Sheet, and a phone alert goes out for the best ones.
+Checks about 2,350 company job boards and four public internship lists for summer 2027 security, cloud and IT internships. New matches go to a Google Sheet, and a phone alert goes out for the best ones.
 
 ```
 company job boards ─┐
@@ -14,7 +14,7 @@ It runs on GitHub Actions four times an hour. It never logs in to anything and n
 
 | File | Job |
 |---|---|
-| `sources.py` | Reads Greenhouse, Lever, Ashby and Workday boards, plus the lists. Opens each match to get its real posting date and confirm it's still open |
+| `sources.py` | Reads Greenhouse, Lever, Ashby, SmartRecruiters and Workday boards, plus the lists. Opens each match to get its real posting date and confirm it's still open |
 | `scoring.py` | Sorts roles into types, scores them, skips wrong terms, grad-only roles and active-clearance roles, and drafts the recruiter note |
 | `radar.py` | Runs the steps in order and remembers what it has seen in `state/state.json` |
 | `workday_home.py` | Optional. Checks Workday slowly from your own computer, because Workday refuses most cloud servers |

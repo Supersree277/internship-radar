@@ -1,4 +1,5 @@
 import sys
+import json
 import unittest
 from datetime import datetime, timezone
 from pathlib import Path
@@ -73,6 +74,26 @@ class Dedupe(unittest.TestCase):
         a = sources.role("Braze", "x", u, detail=sources.detail_from_url(u))
         b = sources.role("Braze", "x", "https://braze.com/jobs", detail=["greenhouse", "braze", "8494675"])
         self.assertEqual(radar.url_key(a), radar.url_key(b))
+
+    def test_smartrecruiters_links_match_board(self):
+        want = ["smartrecruiters", "LinkedIn3", "744000166069249"]
+        for u in ("https://jobs.smartrecruiters.com/LinkedIn3/744000166069249",
+                  "https://jobs.smartrecruiters.com/LinkedIn3/744000166069249-security-intern?oga=true"):
+            self.assertEqual(sources.detail_from_url(u), want)
+
+    def test_zero2sudo_list(self):
+        rows = sources.zero2sudo(json.dumps([
+            {"company": "Braze", "position": "Braze Application Security Internship", "type": "internship", "location": "New York, NY",
+             "date_seen": "2026-12-21", "apply_url": "https://job-boards.greenhouse.io/braze/jobs/8494675?utm_source=zero2sudo"},
+            {"company": "Shield", "position": "Engineer II", "type": "new_grad", "apply_url": "https://x.co"}]))
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(rows[0]["title"], "Application Security Internship")
+        self.assertEqual(radar.url_key(rows[0]), "greenhouse:8494675")
+
+    def test_zero2sudo_job_number_match(self):
+        r = sources.role("HPE", "Cloud Intern", "https://careers.hpe.com/job/1216079/Cloud", source="zero2sudo list")
+        self.assertTrue(radar.same_job_number(r, ["workday:/job/Spring/Cloud-Intern_1216079"]))
+        self.assertFalse(radar.same_job_number(r, ["workday:/job/Spring/Cloud-Intern_91216079"]))
 
 
 if __name__ == "__main__":

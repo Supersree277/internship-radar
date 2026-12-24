@@ -14,6 +14,7 @@ UA = "internship-radar (personal internship search; github actions)"
 SIMPLIFY = "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json"
 VANSH = "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json"
 ZSHAH = "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md"
+ZERO2SUDO = "https://raw.githubusercontent.com/officialjackliu/zero2sudo-jobs/main/jobs.json"
 
 INTERN = re.compile(r"\bintern(s|ship|ships)?\b|\bco-?op\b|\bsummer (analyst|associate|student)\b", re.I)
 
@@ -107,7 +108,24 @@ def workday(ref, name, query="security intern"):
             for j in d.get("jobPostings", []) if j.get("title") and INTERN.search(j["title"])]
 
 
-BOARDS = {"greenhouse": greenhouse, "ashby": ashby, "lever": lever, "workday": workday}
+def smartrecruiters(slug, name):
+    out, start = [], 0
+    while start < 300:
+        d = get_json(f"https://api.smartrecruiters.com/v1/companies/{slug}/postings?q=intern&limit=100&offset={start}")
+        for j in d["content"]:
+            if INTERN.search(j["name"]) or (j.get("typeOfEmployment") or {}).get("id") == "intern":
+                code = (j.get("location") or {}).get("country") or ""
+                out.append(role(name or slug, j["name"], f"https://jobs.smartrecruiters.com/{slug}/{j['id']}",
+                                [(j.get("location") or {}).get("fullLocation")], iso(j.get("releasedDate")),
+                                "SmartRecruiters", verified=True, detail=["smartrecruiters", slug, str(j["id"])]))
+                out[-1]["country"] = {"us": "United States", "in": "India", "": None}.get(code.lower(), code)
+        start += 100
+        if start >= d["totalFound"]:
+            break
+    return out
+
+
+BOARDS = {"greenhouse": greenhouse, "ashby": ashby, "lever": lever, "workday": workday, "smartrecruiters": smartrecruiters}
 
 
 # ---------- shared lists (leads only: their dates can't be trusted) ----------
@@ -154,6 +172,21 @@ def zshah(body):
     return out
 
 
+def zero2sudo(body):
+    """Daily community list of what @zero2sudo shared. Titles start with the company name, so drop it."""
+    out = []
+    for x in json.loads(body):
+        t = x["position"]
+        if x.get("type") != "internship" or not x.get("apply_url") or not INTERN.search(t):
+            continue
+        if t.lower().startswith(x["company"].lower() + " "):
+            t = t[len(x["company"]):].strip()
+        url = re.sub(r"[?&]utm_source=zero2sudo", "", x["apply_url"])
+        out.append(role(x["company"], t, url, [x.get("location")],
+                        iso(x.get("date_seen")), "zero2sudo list", detail=detail_from_url(url)))
+    return out
+
+
 # ---------- single postings: read the full text and confirm it is still open ----------
 
 def detail_from_url(url):
@@ -166,6 +199,9 @@ def detail_from_url(url):
     m = re.match(r"https?://jobs\.ashbyhq\.com/([^/?]+)/([0-9a-f-]{36})", url)
     if m:
         return ["ashby", m[1], m[2]]
+    m = re.match(r"https?://(?:jobs|careers)\.smartrecruiters\.com/(?:oneclick-ui/company/)?([^/?]+)/(?:publication/|job/)?(\d{9,})", url)
+    if m:
+        return ["smartrecruiters", m[1], m[2]]
     m = re.match(r"https?://([\w-]+)\.(wd\d+)\.myworkdayjobs\.com/(?:[a-zA-Z]{2}-[a-zA-Z]{2}/)?([^/?]+)(/job/[^?]+)", url)
     if m:
         return ["workday", f"{m[1]}/{m[2]}/{m[3]}", m[4]]
@@ -227,6 +263,14 @@ def fill_detail(r):
             r["deadline"] = j.get("endDate") or r["deadline"]
             r["locations"] = [j.get("location") or ""] + (j.get("additionalLocations") or [])
             r["country"] = (j.get("country") or {}).get("descriptor")
+        elif kind == "smartrecruiters":
+            j = get_json(f"https://api.smartrecruiters.com/v1/companies/{a}/postings/{b}")
+            if j.get("active") is False:
+                return False
+            r["title"] = text(j.get("name")) or r["title"]
+            r["desc"] += " ".join(text(x.get("text")) for x in j["jobAd"]["sections"].values() if isinstance(x, dict))
+            r["posted"] = iso(j.get("releasedDate")) or r["posted"]
+            r["locations"] = [(j.get("location") or {}).get("fullLocation") or ""]
         r["verified"] = True
     except urllib.error.HTTPError as e:
         if e.code in (404, 410):
