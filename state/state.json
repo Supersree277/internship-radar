@@ -1,11 +1,11 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"9680e3b6291c877770e9e32f36b18b3a060036a64f614edc76f619e23357846b\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"ca728e79c0994623e646533a0dfd36b16e49c8595bd361bfbb3208783fbfe837\"",
 "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"cdc61d7de2c4e2d440ab9fe7363a91303896e85a01627bdaf51e62ae18bbb753\"",
 "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"53c5d43667037e2f21b8c56a718b9e03d9e8f2a91a052d7a7326c9dd4cdce1df\""
 },
 "outbox": [],
-"run": 53,
+"run": 54,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abb|iscommoninfrastructureintern": "2026-12-22",
@@ -110,6 +110,7 @@
 "canadiansolar|itintern": "2026-12-23",
 "capitalbluecross|cybersecurityintern": "2026-12-22",
 "capitalbluecross|itbusinessengineeringintern": "2026-12-22",
+"caresource|internshipprogramcybersecurity": "2026-12-24",
 "carnegiemellonuniversity|cyberrangedevelopmentintern": "2026-12-22",
 "cas|infrastructureengineerinterntechnology": "2026-12-22",
 "caterpillar|informationtechnologyintern": "2026-12-22",
@@ -1207,6 +1208,7 @@
 "workday:/job/Remote-MO/AI-Security---Security-Architecture-Intern_1667750-1": "2026-12-22",
 "workday:/job/Remote-MO/XMLNAME-2027-Firewall-Security-Engineer-Intern--Undergraduate-_1667745-1": "2026-12-22",
 "workday:/job/Remote-MO/XMLNAME-2027-Security-Engineering-Intern---AI---Automation--Undergraduate-_1667743": "2026-12-22",
+"workday:/job/Remote/XMLNAME-2027-Summer-Internship-Program---Cybersecurity_R14178": "2026-12-24",
 "workday:/job/Reston-VA/XMLNAME-2027-Summer-Intern--Cloud-Engineer--AWS-Azure---Reston--VA-_R2603554": "2026-12-22",
 "workday:/job/Rosemont-IL/IT-Intern_JR-025323": "2026-12-22",
 "workday:/job/Ruston-LA/Cybersecurity-Intern_R-2564-2": "2026-12-22",
