@@ -5,7 +5,7 @@
 "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"80c8270ed6731085a9db9c59e46636273f729b8e5eb2a45cabec099ccc51e0a3\""
 },
 "outbox": [],
-"run": 55,
+"run": 56,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abb|iscommoninfrastructureintern": "2026-12-22",
@@ -671,6 +671,8 @@
 "johnshopkinsappliedphysicslaboratory|militarysystemscybersecurityengineerintern": "2026-12-22",
 "johnshopkinsappliedphysicslaboratory|securityanalystintern": "2026-12-22",
 "johnsonfinancialgroup|informationtechnologysecurityrotationalintern": "2026-12-22",
+"jonassoftware|cybersecuritygrcintern": "2026-12-24",
+"jonassoftware|securityoperationsintern": "2026-12-24",
 "junipernetworks|cloudengineerintern": "2026-12-22",
 "junipernetworks|hpcaisystemadminhwswserviceengineerintern": "2026-12-22",
 "junipernetworks|infrastructuredeploymentautomationintern": "2026-12-22",
@@ -1143,6 +1145,8 @@
 "workday:/job/IL---Chicago/Early-Careers---Infrastructure-Engineer-Intern_R0059506": "2026-12-22",
 "workday:/job/IL---Chicago/Early-Careers---Security-Program-Management-Senior-Intern_R0059515": "2026-12-22",
 "workday:/job/IT-Intern-Cyber-Security_JR2026153057": "2026-12-23",
+"workday:/job/India-Jonas-Collections-and-Recovery-Inc/Cybersecurity-GRC-Intern_R47560": "2026-12-24",
+"workday:/job/India-Jonas-Collections-and-Recovery-Inc/Security-Operations-Intern_R47658": "2026-12-24",
 "workday:/job/Indianapolis-IN/IT-Security-Analyst-Internship---Summer-2027_R008295": "2026-12-22",
 "workday:/job/Indianapolis/Data-Platform-Engineer-Intern_R646": "2026-12-22",
 "workday:/job/Iowa/Cybersecurity-Intern_R6590": "2026-12-22",
