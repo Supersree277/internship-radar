@@ -1,12 +1,12 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"14b30dd6539c86ff0ad42de66a664910822b550d0c66dd112eca3676071a17dc\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"7648c9b0a2703b2ed0f0af899abc7a9b9406aeb5892181aac9c86288db27eea2\"",
 "https://raw.githubusercontent.com/officialjackliu/zero2sudo-jobs/main/jobs.json": "\"46e7d808238815015c3ef34880fec62de256bdf9dcda351b00a80509dc7fe886\"",
-"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"84abc4a94b08d58c49dc020b9987e89a40e95d13870b2251798352ac7e48a8a0\"",
+"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"111290e206264a176da4da41aee472ea38ae08890e0bd8f5aecd96931bbadfb4\"",
 "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"c7742ea9f58657e7f814624a3fa1bde7b713fc6b037f6475d52e54deef6b950d\""
 },
 "outbox": [],
-"run": 79,
+"run": 80,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abbott|itcancerdiagnosticsintern": "2026-12-25",
@@ -595,6 +595,7 @@
 "https://lifeattiktok.com/search/7675129440242010421": "2026-12-24",
 "https://lockheedmartin.eightfold.ai/careers/job/996477363194": "2026-12-22",
 "https://lockheedmartin.eightfold.ai/careers/job/996477642584": "2026-12-23",
+"https://lockheedmartin.eightfold.ai/careers/job/996477645419": "2026-12-25",
 "https://lockheedmartin.eightfold.ai/careers/job/996478364883": "2026-12-22",
 "https://lockheedmartin.eightfold.ai/careers/job/996478571656": "2026-12-22",
 "https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007": "2026-12-22",
@@ -777,6 +778,7 @@
 "lockheedmartin|aiinternithealthdigitalsolutions": "2026-12-22",
 "lockheedmartin|classifiedcybersecurityintern": "2026-12-22",
 "lockheedmartin|cybersoftwareengineerintern": "2026-12-23",
+"lockheedmartin|cybersoftwareengineerinternspace": "2026-12-25",
 "lockheedmartin|softwareengineerinterncyber": "2026-12-22",
 "lplfinancialholdings|cybersecurityanalystintern": "2026-12-22",
 "lplfinancialholdings|platformengineerintern": "2026-12-22",
