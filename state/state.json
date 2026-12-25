@@ -1,14 +1,16 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"155d62b5757f6212e0028b309d65cbe96dfbfe72d53e9b1881769047135784c9\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"9eab5926ce255e60609cac75723ee3247eccdb4dabb0eb150ea18a1e1f7eac38\"",
 "https://raw.githubusercontent.com/officialjackliu/zero2sudo-jobs/main/jobs.json": "\"46e7d808238815015c3ef34880fec62de256bdf9dcda351b00a80509dc7fe886\"",
 "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"26e6c04b8523ad7ae4b43f9cf9eea76bd18844845c1c62553d4987f8254d0801\"",
 "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"8d664587c2d0ad27d0cd313c50a17d4e5c9b082efdaa3b5c9b115748ddbd6714\""
 },
 "outbox": [],
-"run": 70,
+"run": 71,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
+"abbott|itcancerdiagnosticsintern": "2026-12-25",
+"abbott|itintern": "2026-12-25",
 "abb|iscommoninfrastructureintern": "2026-12-22",
 "acima|cybersecurityintern": "2026-12-22",
 "activisionblizzard|dataplatformengineeringintern": "2026-12-22",
@@ -373,6 +375,7 @@
 "hewlettpackardenterprise|firmwareengineeringsecurityintern": "2026-12-22",
 "hfsinclair|itdataanalyticsintern": "2026-12-22",
 "highmarkhealth|cyberriskmanagementanalystundergraduateintern": "2026-12-22",
+"highmarkhealth|infrastructurecomputeoperationsengenundergraduateintern": "2026-12-25",
 "highmarkhealth|networkcybersecurityengineerundergraduateintern": "2026-12-22",
 "hii|devopsengineerintern": "2026-12-22",
 "honda|informationtechnologydataanalyticsopintern": "2026-12-24",
@@ -1266,6 +1269,7 @@
 "workday:/job/Oak-Park-Heights-MN/IT-Intern_R-8116": "2026-12-22",
 "workday:/job/Overland-Park-OPX/Trade-Desk-Intern_R-4659": "2026-12-22",
 "workday:/job/PA-West-Chester---Dunwoody-Dr/IT-Internship---Summer-2027_REQ778": "2026-12-22",
+"workday:/job/PA-Working-at-Home---Pennsylvania/Summer-2027-Infrastructure-Compute-Operations-enGen-Undergraduate-Intern_J289816": "2026-12-25",
 "workday:/job/PA-Working-at-Home---Pennsylvania/Summer-2027-Network-Cybersecurity-Engineer-Undergraduate-Intern_J287453": "2026-12-22",
 "workday:/job/Palm-Bay-FL/Vulnerability-Researcher-Intern---2027_JR102271": "2026-12-22",
 "workday:/job/Penn-State-University-Park/Cybersecurity-Assurance-Intern_REQ_0000081843-1": "2026-12-22",
@@ -1352,6 +1356,8 @@
 "workday:/job/USA-NC-Cary/IS-Common-Infrastructure-Intern--Summer-2027_JR00047125": "2026-12-22",
 "workday:/job/USA-VA-Chantilly/Summer-2027-Cloud-Services-Internship_RQ233855": "2026-12-22",
 "workday:/job/USA-VA-Falls-Church/Summer-2027-Cloud-Developer-Intern_RQ233797-3": "2026-12-22",
+"workday:/job/United-States---Illinois---Waukegan/XMLNAME-2027-IT-Intern_31159432": "2026-12-25",
+"workday:/job/United-States--Madison--1-Exact-Lane/XMLNAME-2027-IT-Cancer-Diagnostics-Intern_31162235": "2026-12-25",
 "workday:/job/United-States-Wisconsin-Milwaukee/IT-Digital-AI-Intern--Summer-2027-_WD49910": "2026-12-22",
 "workday:/job/WI---Menasha/Cybersecurity-Internship---Summer-2027_R13508-1": "2026-12-24",
 "workday:/job/WI-Madison/Cybersecurity-Intern_R39591": "2026-12-22",
