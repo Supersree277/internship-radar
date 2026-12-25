@@ -1,12 +1,12 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"b40f36857500c8e164c5776be097fca2126c33bb29b21dced79d05a04ab90da7\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"7a549bc819b441f81f09e1b9c7842d2476c5515bae131d6789a8dc9579db8d4b\"",
 "https://raw.githubusercontent.com/officialjackliu/zero2sudo-jobs/main/jobs.json": "\"46e7d808238815015c3ef34880fec62de256bdf9dcda351b00a80509dc7fe886\"",
-"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"a7b6327656b483d1a62218bf652a6f6e18b284bf3e91b643dd5585b188df1fac\"",
+"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"1280e37c8af7a7bad6348f7a59b0b5ad07201976137714bfb0f26c890b9f0908\"",
 "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"84a8fcc08b35654580239b3879dd08e79cc3e45eeec4f9c7bca14c996ae1b4e5\""
 },
 "outbox": [],
-"run": 66,
+"run": 67,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abb|iscommoninfrastructureintern": "2026-12-22",
@@ -957,6 +957,7 @@
 "sierranevada|itservicedeskintern": "2026-12-23",
 "signetjewelers|informationsecuritycomplianceintern": "2026-12-22",
 "signetjewelers|informationsecurityintern": "2026-12-22",
+"signetjewelers|infrastructureinternhybridcharlottenorthcarolina": "2026-12-25",
 "simventions|cybersecurityintern": "2026-12-22",
 "skydio|autonomyengineerinternautonomyinfrastructuresystemsandtools": "2026-12-22",
 "smartrecruiters:3743990014653716": "2026-12-22",
@@ -1313,6 +1314,7 @@
 "workday:/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Intern---AI-ML-Engineer--Autonomous-Vehicle-ML-Infrastructure_JR-202622410": "2026-12-22",
 "workday:/job/Support-Center---Akron-OH/Information-Security-Compliance-Intern--Akron-Hybrid--_REQ_84701": "2026-12-22",
 "workday:/job/Support-Center---Akron-OH/Information-Security-Intern_REQ_84772": "2026-12-22",
+"workday:/job/Support-Center---Akron-OH/Infrastructure-Intern---Hybrid-Charlotte-North-Carolina_REQ_85255": "2026-12-25",
 "workday:/job/TX---Richardson/Early-Careers---Security-Engineering-Senior-Intern_R0059512": "2026-12-22",
 "workday:/job/Taguig-City/XMLNAME--P-G-Leadership-Camp--May-June-2027-Start-Date-Information-Technology-Internship_R000162184": "2026-12-23",
 "workday:/job/Topeka/Cyber-Security-Intern_R2026440": "2026-12-22",
