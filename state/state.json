@@ -1,12 +1,12 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"da2b3891008c3ff30aadaa57c4cf9061c01086683180af63cb81bc617d4db081\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"270b35b18feb2e7fdef2867edd3f42996684a403b27f30735ff4095d9663c8f6\"",
 "https://raw.githubusercontent.com/officialjackliu/zero2sudo-jobs/main/jobs.json": "\"46e7d808238815015c3ef34880fec62de256bdf9dcda351b00a80509dc7fe886\"",
 "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"6fe437ef195a8494942bdf371e7a9d3ba272ee00a0b137b2e8c004b887bdb53c\"",
 "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"8d664587c2d0ad27d0cd313c50a17d4e5c9b082efdaa3b5c9b115748ddbd6714\""
 },
 "outbox": [],
-"run": 73,
+"run": 74,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abbott|itcancerdiagnosticsintern": "2026-12-25",
@@ -360,6 +360,7 @@
 "grittrobotics|mlcloudinfrastructureengineerintern": "2026-12-22",
 "gritt|mlcloudinfrastructureengineerintern": "2026-12-22",
 "group1automotive|itintern": "2026-12-22",
+"halff|gisinterninfrastructuremanagementdataanalytics": "2026-12-25",
 "hasbro|itsoftwareintern": "2026-12-22",
 "hasbro|itsoftwareinternships": "2026-12-22",
 "hcsc|cybersecurityoperationsintern": "2026-12-22",
@@ -479,6 +480,7 @@
 "https://fa-eyem-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1002017": "2026-12-22",
 "https://fda.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3330": "2026-12-22",
 "https://gbpackaging.rec.pro.ukg.net/gre1063greb/jobboard/886bda0f-8c06-4d54-af26-414b5292e820/opportunitydetail": "2026-12-22",
+"https://halff.rec.pro.ukg.net/HAL1501HAIC/JobBoard/44c6b7ed-cc49-4627-8bf6-667350b560ee/OpportunityDetail": "2026-12-25",
 "https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040172": "2026-12-22",
 "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008995": "2026-12-22",
 "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/158455": "2026-12-22",
