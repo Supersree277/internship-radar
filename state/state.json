@@ -1,12 +1,12 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"7a549bc819b441f81f09e1b9c7842d2476c5515bae131d6789a8dc9579db8d4b\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"9257a70378d3d6265879d56715dc51a37e0ef92bb99f01d323366215ae49f429\"",
 "https://raw.githubusercontent.com/officialjackliu/zero2sudo-jobs/main/jobs.json": "\"46e7d808238815015c3ef34880fec62de256bdf9dcda351b00a80509dc7fe886\"",
-"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"1280e37c8af7a7bad6348f7a59b0b5ad07201976137714bfb0f26c890b9f0908\"",
-"https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"84a8fcc08b35654580239b3879dd08e79cc3e45eeec4f9c7bca14c996ae1b4e5\""
+"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"26e6c04b8523ad7ae4b43f9cf9eea76bd18844845c1c62553d4987f8254d0801\"",
+"https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"8d664587c2d0ad27d0cd313c50a17d4e5c9b082efdaa3b5c9b115748ddbd6714\""
 },
 "outbox": [],
-"run": 68,
+"run": 69,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abb|iscommoninfrastructureintern": "2026-12-22",
@@ -722,6 +722,7 @@
 "lawrencelivermorenationallaboratoryllnl|cybersecurityundergraduateinterncyberandcriticalinfrastructureinstitute": "2026-12-22",
 "lawrencelivermorenationallaboratoryllnl|powersystemsundergraduateinterncyberandcriticalinfrastructure": "2026-12-22",
 "lawrencelivermorenationallaboratory|powersystemsundergraduateinterncyberandcriticalinfrastructureinstitute": "2026-12-24",
+"learfield|cybersecuritycomplianceintern": "2026-12-25",
 "legendbiotech|corporateitintern": "2026-12-22",
 "legendbiotech|securityoperationscenterintern": "2026-12-22",
 "leidos|cloudengineeringintern": "2026-12-22",
@@ -1167,6 +1168,7 @@
 "workday:/job/Conshohocken-PA/IT-Software-Development-Intern_R2614039": "2026-12-22",
 "workday:/job/Coralville-Iowa-United-States/IT-Security-Intern_R1316663": "2026-12-22",
 "workday:/job/Dallas-TX---Headquarters/Vulnerability-Management-Engineering-Intern-_JR109639": "2026-12-22",
+"workday:/job/Dallas-TX/Cybersecurity---Compliance-Intern_R101697": "2026-12-25",
 "workday:/job/Dallas-TX/Year-Round-Intern---Application-Security_REQ-4838": "2026-12-22",
 "workday:/job/DallasFt-Worth-TX/College-to-Corporate-IT-Internship---Application-Development---TX-_181846": "2026-12-24",
 "workday:/job/DallasFt-Worth-TX/College-to-Corporate-IT-Internship---Risk---Security---Engineer_181851": "2026-12-22",
