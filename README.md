@@ -14,7 +14,7 @@ It runs on GitHub Actions four times an hour. It never logs in to anything and n
 
 | File | Job |
 |---|---|
-| `sources.py` | Reads Greenhouse, Lever, Ashby, SmartRecruiters and Workday boards, plus the lists. Opens each match to get its real posting date and confirm it's still open |
+| `sources.py` | Reads Greenhouse, Lever, Ashby, SmartRecruiters and Workday boards, plus the lists. Opens each match, including company career pages, to read the description, get the real date and confirm it is still open |
 | `scoring.py` | Sorts roles into types, scores them, skips wrong terms, grad-only roles and active-clearance roles, and drafts the recruiter note |
 | `radar.py` | Runs the steps in order and remembers what it has seen in `state/state.json` |
 | `workday_home.py` | Optional. Checks Workday slowly from your own computer, because Workday refuses most cloud servers |

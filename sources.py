@@ -3,11 +3,14 @@
 Only public endpoints are used. Nothing here logs in to anything.
 """
 import html
+import http.client
 import json
 import re
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
+import zlib
 from datetime import datetime, timezone
 
 UA = "internship-radar (personal internship search; github actions)"
@@ -231,11 +234,76 @@ def expand(url):
     return url
 
 
-def fill_detail(r):
-    """Add description, real posting date and open/closed. Returns False if the job is gone."""
+GONE = re.compile(r"no longer (accepting applications|available)|this (job|position) (has been|is) (closed|filled)|position has either been filled", re.I)
+
+
+def job_posting(page):
+    """Most company career pages carry a machine-readable copy of the job (schema.org JobPosting)."""
+    for m in re.finditer(r"<script[^>]*ld\+json[^>]*>(.*?)</script>", page, re.S | re.I):
+        try:
+            todo = [json.loads(m[1].strip(), strict=False)]
+        except ValueError:
+            continue
+        while todo:
+            x = todo.pop()
+            if isinstance(x, list):
+                todo += x
+            elif isinstance(x, dict):
+                if "JobPosting" in str(x.get("@type")):
+                    return " ".join(text(str(x.get(k) or "")) for k in ("description", "qualifications", "responsibilities"))
+                todo += x.get("@graph") or []
+    return ""
+
+
+def read_page(url):
+    """Description from a company's own career page, or from Oracle's public job feed. '' if it can't be read, None if closed."""
+    p = urllib.parse.urlsplit(url)
+    m = re.search(r"/sites/([^/]+)/(?:.*/)?job/(\d+)", p.path)
+    if "oraclecloud.com" in p.netloc and m:
+        d = get_json(f"https://{p.netloc}/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true"
+                     f"&finder=ById;Id=%22{m[2]}%22,siteNumber={m[1]}")
+        if not d["items"]:
+            return None
+        return " ".join(text(d["items"][0].get(k)) for k in ("ExternalDescriptionStr", "ExternalResponsibilitiesStr", "ExternalQualificationsStr"))
+    with get(url, headers={"Accept": "text/html"}) as resp:
+        body = resp.read(6_000_000)
+    if body[:2] == b"\x1f\x8b":
+        body = zlib.decompressobj(31).decompress(body)
+    page = body.decode("utf-8", "replace")
+    m = re.search(r'"Description":"((?:[^"\\]|\\.)*)"', page) if "ultipro.com" in p.netloc else None
+    found = text(json.loads('"' + m[1] + '"')) if m else job_posting(page)
+    if found:
+        return found
+    seen = text(re.sub(r"<(script|style|noscript|svg|header|footer|nav)\b.*?</\1>", " ", page, flags=re.S | re.I))
+    if GONE.search(seen):
+        return None
+    return seen if len(seen) > 1200 else ""
+
+
+def fill_detail(r, tries=3):
+    """Read the posting, trying again if the site was busy. Returns False if the job is gone."""
+    for i in range(tries):
+        if not fill_once(r):
+            return False
+        if r["desc"] or (r["detail"] or [""])[0] == "workday":  # Workday refuses cloud servers; hammering it won't help
+            break
+        time.sleep(2 * (i + 1))
+    return True
+
+
+def fill_once(r):
     r["url"] = expand(r["url"])
     r["detail"] = r["detail"] or detail_from_url(r["url"])
     if not r["detail"]:
+        try:
+            found = read_page(r["url"])
+        except urllib.error.HTTPError as e:
+            return e.code not in (404, 410)
+        except (OSError, ValueError, KeyError, TypeError, zlib.error, http.client.HTTPException):
+            return True
+        if found is None:
+            return False
+        r["desc"] += found
         return True
     kind, a, b = r["detail"]
     try:
@@ -273,7 +341,7 @@ def fill_detail(r):
             r["locations"] = [(j.get("location") or {}).get("fullLocation") or ""]
         r["verified"] = True
     except urllib.error.HTTPError as e:
-        if e.code in (404, 410):
+        if e.code in (404, 410) or (e.code == 403 and kind == "workday"):  # Workday answers 403 for jobs taken down
             return False
     except (OSError, ValueError, KeyError):
         pass  # network trouble: keep the lead, just unverified

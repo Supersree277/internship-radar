@@ -182,7 +182,7 @@ def main():
         todo.append(r)
 
     with cf.ThreadPoolExecutor(6) as ex:
-        alive = list(ex.map(lambda r: bool(r["desc"] and r["verified"]) or sources.fill_detail(r), todo))
+        alive = list(ex.map(lambda r: bool(len(r["desc"]) > 200 and r["verified"]) or sources.fill_detail(r), todo))
     new, sent = [], set()
     for r, ok in zip(todo, alive):
         k = url_key(r)
@@ -205,6 +205,8 @@ def main():
             x["flags"] = "; ".join(filter(None, [x["flags"], "4th+ role here, pick your best 3"]))
 
     print(f"Checked {checked} boards + 4 lists | {len(raw)} intern postings | {len(new)} new matches", dict(Counter(x["tier"] for x in new)))
+    unread = sum(1 for r in todo if len(r["desc"]) < 200)
+    print(f"Descriptions read: {len(todo) - unread} of {len(todo)}")
     print("Skipped:", dict(skipped.most_common(8)))
     print("Couldn't read:", dict(problems) or "none")
     for x in new[:25]:

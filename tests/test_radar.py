@@ -111,5 +111,15 @@ class Dedupe(unittest.TestCase):
         self.assertFalse(radar.same_job_number(r, ["workday:/job/Spring/Cloud-Intern_91216079"]))
 
 
+class Reading(unittest.TestCase):
+    def test_job_posting_block(self):
+        page = '<script type="application/ld+json">{"@graph":[{"@type":"JobPosting","description":"&lt;p&gt;Watch the SIEM&lt;/p&gt;"}]}</script>'
+        self.assertIn("Watch the SIEM", sources.job_posting(page))
+
+    def test_grad_only(self):
+        self.assertEqual(judge("Security Intern", "Currently pursuing a graduate degree in Computer Science.")[0], "skip")
+        self.assertEqual(judge("Security Intern", "Currently pursuing a Master's or Bachelor's degree.")[0], "keep")
+
+
 if __name__ == "__main__":
     unittest.main()

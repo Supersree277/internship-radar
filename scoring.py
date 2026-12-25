@@ -34,6 +34,15 @@ SKILLS = {"Microsoft Sentinel": r"sentinel", "KQL": r"\bkql\b|kusto", "SIEM": r"
 SKILLS = {k: re.compile(v, re.I) for k, v in SKILLS.items()}
 
 
+GRAD_DESC = re.compile(r"pursuing (?:an? )?(?:graduate degree|M\.?S\.?\b|master|ph\.?\s?d|doctora)[^.;]{0,80}", re.I)
+
+
+def grad_only(d):
+    """True when the posting asks for a master's or PhD student and never mentions undergraduates."""
+    m = GRAD_DESC.search(d)
+    return bool(m) and not re.search(r"bachelor|undergrad|\bB\.?[SA]\.?\b|associate'?s", d, re.I)
+
+
 def categorize(title):
     if OFF_TOPIC.search(title):
         return None
@@ -132,6 +141,8 @@ def judge(r, now=None):
     where = region(r["locations"], r.get("country"))
     if where == "foreign":
         return "skip", "outside US/India"
+    if grad_only(d):
+        return "skip", "graduate-only"
     if needs_active_clearance(d):
         return "skip", "active clearance required"
 
