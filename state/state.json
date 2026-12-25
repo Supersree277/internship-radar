@@ -1,12 +1,12 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"673aa29420a006858d056d018a649627e249e818ace5e636fdc5a9b5cf3f3154\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"da2b3891008c3ff30aadaa57c4cf9061c01086683180af63cb81bc617d4db081\"",
 "https://raw.githubusercontent.com/officialjackliu/zero2sudo-jobs/main/jobs.json": "\"46e7d808238815015c3ef34880fec62de256bdf9dcda351b00a80509dc7fe886\"",
-"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"42964bbf4e09231f36c374d4767c69ead2b2388759388470f67726816f8212a8\"",
+"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"6fe437ef195a8494942bdf371e7a9d3ba272ee00a0b137b2e8c004b887bdb53c\"",
 "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"8d664587c2d0ad27d0cd313c50a17d4e5c9b082efdaa3b5c9b115748ddbd6714\""
 },
 "outbox": [],
-"run": 72,
+"run": 73,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abbott|itcancerdiagnosticsintern": "2026-12-25",
@@ -885,6 +885,7 @@
 "philips|itinfrastructureintern": "2026-12-22",
 "pkfod|cybersecurityintern": "2026-12-22",
 "plains|cybersecurityandriskintern": "2026-12-22",
+"plexus|itdatascienceintern": "2026-12-25",
 "proarch|cybersecurityinternsecurityconsulting": "2026-12-22",
 "proctergamblepg|itinternship": "2026-12-23",
 "proctergamblepg|itprojectproductmanagerinternship": "2026-12-23",
@@ -1260,6 +1261,7 @@
 "workday:/job/NJM---Trenton/IT-Workday-Technical-Intern_R2008201-1": "2026-12-22",
 "workday:/job/NY-NYC-Ave-of-Americas/Underwriting-Intern---Cyber_JR-001164": "2026-12-23",
 "workday:/job/Nashville-Tennessee/XMLNAME-2027-Summer-Intern---Information-Technology_R0000387802": "2026-12-22",
+"workday:/job/Neenah-WI/Intern---IT-Data-Science--Summer-2027-_R041586": "2026-12-25",
 "workday:/job/New-Jersey---Rockaway-100-Enterprise-Drive/Summer-2027-E-Risk-Cyber-Underwriting-Intern_101777": "2026-12-24",
 "workday:/job/New-York---Lower-Manhattan/Intern--Identity-and-Access-Management_JR100247": "2026-12-22",
 "workday:/job/New-York---Lower-Manhattan/Intern--Technology-DevOps_JR100248": "2026-12-22",
