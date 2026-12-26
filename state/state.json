@@ -1,12 +1,12 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"afa3d738ab1c4be30d3a29e689034765721c88598ea290f0efefe09a1db7765d\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"f19f68b65455343bd6a76b2d81a3e84a843fc475462240549f2aca04fd383741\"",
 "https://raw.githubusercontent.com/officialjackliu/zero2sudo-jobs/main/jobs.json": "\"46e7d808238815015c3ef34880fec62de256bdf9dcda351b00a80509dc7fe886\"",
 "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"329dd16feb96f39504052131a6c2a501bc5df6d75795f17ca1be9172c48eb87a\"",
 "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"e8fe2262e1488438634f94d2cbe4073912a14b918888456a6dc37748459222a2\""
 },
 "outbox": [],
-"run": 85,
+"run": 86,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abbott|itcancerdiagnosticsintern": "2026-12-25",
@@ -608,6 +608,7 @@
 "https://motional.com/open-positions/?gh_jid=8238599003": "2026-12-22",
 "https://motional.com/open-positions/?gh_jid=8240616003": "2026-12-22",
 "https://myjobs.adp.com/greatwestcareers/cx/job-details": "2026-12-25",
+"https://myjobs.adp.com/kimballcareers/cx/job-details": "2026-12-26",
 "https://paycomonline.net/v4/ats/web.php/portal/28cb68680890f39122801e347795b90c/jobs/227244": "2026-12-22",
 "https://paycomonline.net/v4/ats/web.php/portal/640b16f68b20924bffde4afdc27cd0a0/jobs/521486": "2026-12-22",
 "https://paypal.eightfold.ai/careers/job/274922982812": "2026-12-22",
@@ -726,6 +727,7 @@
 "keysighttechnologies|devsecopsintern": "2026-12-22",
 "keysighttechnologies|rdsoftwareengineerqadevopsintern": "2026-12-22",
 "kiewit|cloudsecurityinterntechnologygroup": "2026-12-22",
+"kimballinternational|informationtechnologyintegrationengineerintern": "2026-12-26",
 "kindermorgan|informationtechnologyinternapplicationdevelopment": "2026-12-22",
 "koniagcybersolutions|cybersecurityintern": "2026-12-24",
 "koniagcyber|cybersecurityintern": "2026-12-23",
@@ -936,6 +938,7 @@
 "reflectorbital|itsupportspecialistintern": "2026-12-22",
 "regalrexnord|informationtechnologyintern": "2026-12-23",
 "regalrexnord|informationtechnologyop": "2026-12-22",
+"regeneronpharmaceuticals|itsystemsinterniops": "2026-12-26",
 "regent|cybersecurityitoperationsintern": "2026-12-22",
 "revelyst|itaiprocessinnovationinternbusinessintelligence": "2026-12-22",
 "rfsmart|servicedeliveryintern": "2026-12-22",
@@ -1315,6 +1318,7 @@
 "workday:/job/Pittsburgh-PA/Cyber-Range-Development-Intern_2025291-1": "2026-12-25",
 "workday:/job/Plano-TX/Cybersecurity-Intern_R-100776": "2026-12-22",
 "workday:/job/Quincy-Massachusetts/Cyber-Security-Operations-Center-Analyst--Full-time-Internship--Jan---June-2027-_R-801091": "2026-12-22",
+"workday:/job/RENSSELAER/XMLNAME-2027-Summer-Intern-IT---Systems--IOPS-_R51822-1": "2026-12-26",
 "workday:/job/RTP-North-Carolina-US/Site-Reliability-Engineer-I--Intern----United-States_2029867": "2026-12-22",
 "workday:/job/Raleigh-NC/Cyber-Security-Internship_JR100410": "2026-12-22",
 "workday:/job/Raleigh-NC/Intern--IS-Infrastructure_JR023723": "2026-12-22",
