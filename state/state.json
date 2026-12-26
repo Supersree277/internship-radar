@@ -3,10 +3,10 @@
 "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"fefe6ef1c4f07a22745fca8a856fab329e6677827e9ffe9ed7a4e994be96cf80\"",
 "https://raw.githubusercontent.com/officialjackliu/zero2sudo-jobs/main/jobs.json": "\"46e7d808238815015c3ef34880fec62de256bdf9dcda351b00a80509dc7fe886\"",
 "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"5186a2a9c504f6db110d8c04e658897359d26789cdd2c91411aae118bb589c05\"",
-"https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"8a2d20d76a1d3c6501eafeebd52c9fabf67378581c1eedb787627ab0d202d088\""
+"https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"4868b42f7d7bba974fba585a05b704a6243c35092e6f9e1766001ca8807d46e3\""
 },
 "outbox": [],
-"run": 91,
+"run": 92,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abbott|itcancerdiagnosticsintern": "2026-12-25",
@@ -203,6 +203,7 @@
 "encoreglobal|itdataanalystintern": "2026-12-22",
 "encoreglobal|itsecurityintern": "2026-12-22",
 "encore|itdataanalystintern": "2026-12-22",
+"endeavour|edgedenergyinfrastructureengineeringintern": "2026-12-26",
 "entegris|commercialitintern": "2026-12-23",
 "entegris|cyberthreatanalystop": "2026-12-22",
 "entegris|itdigitaloperationssupplychaindataop": "2026-12-24",
@@ -290,6 +291,7 @@
 "greenhouse:4482958009": "2026-12-22",
 "greenhouse:4505668009": "2026-12-22",
 "greenhouse:4529162009": "2026-12-22",
+"greenhouse:4534389009": "2026-12-26",
 "greenhouse:4551802009": "2026-12-22",
 "greenhouse:4731459006": "2026-12-22",
 "greenhouse:4734092006": "2026-12-22",
