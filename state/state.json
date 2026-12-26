@@ -1,12 +1,12 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"40cbde8462f43d0e4d31bfba8be5742c3d55989adedb04d5923b968880d22940\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"afa3d738ab1c4be30d3a29e689034765721c88598ea290f0efefe09a1db7765d\"",
 "https://raw.githubusercontent.com/officialjackliu/zero2sudo-jobs/main/jobs.json": "\"46e7d808238815015c3ef34880fec62de256bdf9dcda351b00a80509dc7fe886\"",
-"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"60ae7f2d6bf8190819eabb6ff5511836fcb632f993e5a0240e2b982f1550e178\"",
-"https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"427fa7a26c69471fd68f9b898f7d9bcaabbe98a6d2c046068d37f66d65253702\""
+"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"329dd16feb96f39504052131a6c2a501bc5df6d75795f17ca1be9172c48eb87a\"",
+"https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"e8fe2262e1488438634f94d2cbe4073912a14b918888456a6dc37748459222a2\""
 },
 "outbox": [],
-"run": 84,
+"run": 85,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abbott|itcancerdiagnosticsintern": "2026-12-25",
@@ -238,6 +238,7 @@
 "firstpremierbank|premieritnetworkingoperationsinternship": "2026-12-22",
 "firstpremierbank|premieritnetworkoperationcenterinternship": "2026-12-22",
 "firstpremierbank|premierservicedeskinternship": "2026-12-22",
+"firstquality|internoropinformationtechnology": "2026-12-26",
 "fiserv|cybersecurityinternship": "2026-12-24",
 "frost|securityanalystintern": "2026-12-22",
 "galaxy|digitalinfrastructureinternnyc": "2026-12-22",
@@ -1377,6 +1378,7 @@
 "workday:/job/US-MA-CAMBRIDGE-BBN05--10--50-Moulton-St--MOULTON-B5/Summer-2027-Cyber-Intern---Onsite_01879253": "2026-12-22",
 "workday:/job/US-MA-Wilmington/Information-Technology-Intern_R269552": "2026-12-22",
 "workday:/job/US-RI-MIDDLETOWN-201--127-John-Clarke-Rd--BBN-MIDDLETOWN-Ste-3/System-Administrator-Intern--Summer-2027-_01879679": "2026-12-22",
+"workday:/job/US-SC-Anderson/INTERN-OR-CO-OP---Information-Technology_R10403": "2026-12-26",
 "workday:/job/US-TX-Houston/Spring-2027-Internship---Cybersecurity_R0176150": "2026-12-22",
 "workday:/job/US-Tech-InfraOps-729/Network-Engineering-Intern_JR110653": "2026-12-23",
 "workday:/job/US-VA-Ashburn-3-DC2/Summer-2027-Internship--Software-Engineering---DevOps_R2026-2591": "2026-12-22",
