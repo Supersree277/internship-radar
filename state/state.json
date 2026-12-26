@@ -1,12 +1,12 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"f19f68b65455343bd6a76b2d81a3e84a843fc475462240549f2aca04fd383741\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"e46e2290b4bc82a969294067b9c2918cc812789b882407fe1ec48536d4ba8e17\"",
 "https://raw.githubusercontent.com/officialjackliu/zero2sudo-jobs/main/jobs.json": "\"46e7d808238815015c3ef34880fec62de256bdf9dcda351b00a80509dc7fe886\"",
 "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"329dd16feb96f39504052131a6c2a501bc5df6d75795f17ca1be9172c48eb87a\"",
 "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"e8fe2262e1488438634f94d2cbe4073912a14b918888456a6dc37748459222a2\""
 },
 "outbox": [],
-"run": 87,
+"run": 88,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abbott|itcancerdiagnosticsintern": "2026-12-25",
@@ -974,6 +974,7 @@
 "schneiderelectric|securityanalystop": "2026-12-22",
 "schonfeld|cybersecurityoperationsintern": "2026-12-22",
 "sedaro|devopsintern": "2026-12-22",
+"selectiveinsurance|itdataengineeringintern": "2026-12-26",
 "semgrep|softwareengineerinterncloudplatform": "2026-12-22",
 "sephora|aiplatforminfrastructureinterntechnology": "2026-12-22",
 "servcopacific|cybersecurityanalystintern": "2026-12-22",
@@ -1180,6 +1181,7 @@
 "workday:/job/Chandler-AZ/Security-Verification-Validation-Engineer-Intern--BS---Summer-2027_2604148": "2026-12-22",
 "workday:/job/Charlotte-NC/College-to-Corporate-IT-Internship---Risk---Security---Analyst---NC-_181764": "2026-12-22",
 "workday:/job/Charlotte-NC/College-to-Corporate-IT-Internship-Application-Development--NC-_182781": "2026-12-22",
+"workday:/job/Charlotte-NC/IT-Information-Management-Summer-Internship---Charlotte--NC--Hybrid-_JR100029": "2026-12-26",
 "workday:/job/Charter-Dura-Bar---Woodstock-IL/IT-Support-Technician-Intern--Year-Round-_R07769": "2026-12-23",
 "workday:/job/Chaska-MN/Cyber-Threat-Analyst-Co-Op_REQ-14505": "2026-12-22",
 "workday:/job/Chattanooga-Tennessee-USA/IT-Intern--Summer-2027-_836795": "2026-12-22",
