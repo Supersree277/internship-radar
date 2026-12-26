@@ -1,12 +1,12 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"b836d7b63db9332b318454755df4c396a07d40bb04230632dc83e3830e14297d\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"fefe6ef1c4f07a22745fca8a856fab329e6677827e9ffe9ed7a4e994be96cf80\"",
 "https://raw.githubusercontent.com/officialjackliu/zero2sudo-jobs/main/jobs.json": "\"46e7d808238815015c3ef34880fec62de256bdf9dcda351b00a80509dc7fe886\"",
-"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"8650ecba83c3c0328fc3df3b53019ebbff41a144301d53b116b537fc184654c9\"",
+"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"5186a2a9c504f6db110d8c04e658897359d26789cdd2c91411aae118bb589c05\"",
 "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"8a2d20d76a1d3c6501eafeebd52c9fabf67378581c1eedb787627ab0d202d088\""
 },
 "outbox": [],
-"run": 90,
+"run": 91,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abbott|itcancerdiagnosticsintern": "2026-12-25",
@@ -676,6 +676,7 @@
 "https://www.janestreet.com/join-jane-street/position/8632723002": "2026-12-22",
 "https://www.metacareers.com/profile/job_details/1079627324896327": "2026-12-24",
 "https://www.optimumcareers.com/job/Bethpage-Intern-Cybersecurity-Operations-NY-11714/1450787600": "2026-12-22",
+"https://www.paycomonline.net/v4/ats/web.php/portal/e8325f5d37d043c6762058039b63b706/jobs/196470": "2026-12-26",
 "https://www.pega.com/about/careers/24272/cloud-engineering-intern": "2026-12-24",
 "https://www.tesla.com/careers/search/job/277843": "2026-12-22",
 "https://www.tesla.com/careers/search/job/281462": "2026-12-22",
@@ -929,6 +930,7 @@
 "ptc|onshapesitereliabilityengineeringintern": "2026-12-22",
 "ptc|sitereliabilityengineeringinternonshape": "2026-12-22",
 "publicserviceenterprisegroup|itinterneapsintegration": "2026-12-24",
+"publisherscirculationfulfillment|itinternsoftwaredevelopment": "2026-12-26",
 "punchthroughdesign|cloudsoftwareengineerintern": "2026-12-22",
 "qts|internshipinformationsecurityoperationsanalyst": "2026-12-22",
 "qts|softwareengineeringdevopsintern": "2026-12-22",
