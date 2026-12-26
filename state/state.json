@@ -1,12 +1,12 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"e46e2290b4bc82a969294067b9c2918cc812789b882407fe1ec48536d4ba8e17\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"838c3dc0660405e98c16ae6553c6061173397bc58595428b65ea7942064c8fa7\"",
 "https://raw.githubusercontent.com/officialjackliu/zero2sudo-jobs/main/jobs.json": "\"46e7d808238815015c3ef34880fec62de256bdf9dcda351b00a80509dc7fe886\"",
-"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"329dd16feb96f39504052131a6c2a501bc5df6d75795f17ca1be9172c48eb87a\"",
-"https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"e8fe2262e1488438634f94d2cbe4073912a14b918888456a6dc37748459222a2\""
+"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"8650ecba83c3c0328fc3df3b53019ebbff41a144301d53b116b537fc184654c9\"",
+"https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"8a2d20d76a1d3c6501eafeebd52c9fabf67378581c1eedb787627ab0d202d088\""
 },
 "outbox": [],
-"run": 88,
+"run": 89,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abbott|itcancerdiagnosticsintern": "2026-12-25",
@@ -156,6 +156,7 @@
 "corcepttherapeutics|oncologydatastrategydigitalinfrastructureintern": "2026-12-22",
 "corning|hpcdevopsengineerinternsciencetechnology": "2026-12-22",
 "corsair|sitereliabilityengineeringintern": "2026-12-22",
+"costargroup|securityengineerinternrichmondva": "2026-12-26",
 "costco|cdsinternotiotsecurityengineering": "2026-12-22",
 "costco|digitalservicesinterninfosecaiml": "2026-12-22",
 "costco|softwareengineerinternitretailmedia": "2026-12-22",
@@ -1390,6 +1391,7 @@
 "workday:/job/US-TX-Houston/Spring-2027-Internship---Cybersecurity_R0176150": "2026-12-22",
 "workday:/job/US-Tech-InfraOps-729/Network-Engineering-Intern_JR110653": "2026-12-23",
 "workday:/job/US-VA-Ashburn-3-DC2/Summer-2027-Internship--Software-Engineering---DevOps_R2026-2591": "2026-12-22",
+"workday:/job/US-VA-Richmond/Security-Engineer-Intern---Richmond--VA_R39726": "2026-12-26",
 "workday:/job/USA---California---Santa-Clara/Software-Engineering-Intern--Cloud-Platform--Summer-2027-_JR-2604034": "2026-12-22",
 "workday:/job/USA---NJ---Camden/Information-Technology-Internship-Program---Summer-2027_Req-68193": "2026-12-24",
 "workday:/job/USA---Ohio---Westlake/ETS---Platform-Engineering-Intern_REQ52821": "2026-12-22",
