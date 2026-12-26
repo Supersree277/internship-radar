@@ -1,12 +1,12 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"d2967e3567837331941f2f495a1024779e2dcdce31fb9d599840fa5df41e645d\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"76bda5d6298ed872db47000563b6146ee152d399111ac01ec07288e8455253ea\"",
 "https://raw.githubusercontent.com/officialjackliu/zero2sudo-jobs/main/jobs.json": "\"46e7d808238815015c3ef34880fec62de256bdf9dcda351b00a80509dc7fe886\"",
-"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"8c4de6f86397aca2dfb241b07fa632d07d7bbe9c596a2f99cff67e140c9a7251\"",
+"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"58dfa635affaa48e22caad94fdadc36944c73144025ab3dc509332019406ee11\"",
 "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"427fa7a26c69471fd68f9b898f7d9bcaabbe98a6d2c046068d37f66d65253702\""
 },
 "outbox": [],
-"run": 82,
+"run": 83,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abbott|itcancerdiagnosticsintern": "2026-12-25",
@@ -140,6 +140,7 @@
 "clydecompanies|cybersecurityintern": "2026-12-22",
 "cmegroup|cyberdefensemonitoringintern": "2026-12-22",
 "cmu|cyberrangedevelopmentintern": "2026-12-25",
+"cohesity|securitygovernanceriskintern": "2026-12-26",
 "coinbase|securityengineerintern": "2026-12-22",
 "colliers|informationtechnologyapplicationdevelopmentintern": "2026-12-22",
 "colonialpipelinecompany|cyberintern": "2026-12-22",
@@ -1190,6 +1191,7 @@
 "workday:/job/Cincinnati-OH-USA/IT-Summer-Internship-Program-Event-Coordinator-Intern---Summer-2027_R9889": "2026-12-23",
 "workday:/job/Ciudad-de-Panama/IT-Infrastructure-Intern_586528": "2026-12-22",
 "workday:/job/Clarksburg-WV/System-Administration-Cybersecurity-Intern_R-00197267": "2026-12-22",
+"workday:/job/Cohesity---Heathrow/Security-Governance---Risk-Intern_R04596-1": "2026-12-26",
 "workday:/job/Columbus-OH/Cybersecurity-Intern---Summer-2027_R21158": "2026-12-22",
 "workday:/job/Columbus-OH/Summer-2027-Internship---Columbus--OH---Platform-Engineering_R14024": "2026-12-22",
 "workday:/job/Conshohocken-PA/IT-Software-Development-Intern_R2614039": "2026-12-22",
