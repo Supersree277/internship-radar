@@ -1,12 +1,12 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"76bda5d6298ed872db47000563b6146ee152d399111ac01ec07288e8455253ea\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"40cbde8462f43d0e4d31bfba8be5742c3d55989adedb04d5923b968880d22940\"",
 "https://raw.githubusercontent.com/officialjackliu/zero2sudo-jobs/main/jobs.json": "\"46e7d808238815015c3ef34880fec62de256bdf9dcda351b00a80509dc7fe886\"",
-"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"58dfa635affaa48e22caad94fdadc36944c73144025ab3dc509332019406ee11\"",
+"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"60ae7f2d6bf8190819eabb6ff5511836fcb632f993e5a0240e2b982f1550e178\"",
 "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"427fa7a26c69471fd68f9b898f7d9bcaabbe98a6d2c046068d37f66d65253702\""
 },
 "outbox": [],
-"run": 83,
+"run": 84,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abbott|itcancerdiagnosticsintern": "2026-12-25",
@@ -190,6 +190,7 @@
 "dynamiccatholic|softwaredeveloperinterncommercecloud": "2026-12-22",
 "echodyne|internsecurity": "2026-12-22",
 "ehc|itsecurityintern": "2026-12-22",
+"elanco|junioritengineerinformationtechnologyintern": "2026-12-26",
 "electionsystemssoftware|devopsintern": "2026-12-22",
 "emcinsurance|cybersecurityintern": "2026-12-22",
 "emersoncollective|interntechnologycyberoperations": "2026-12-22",
@@ -1243,6 +1244,7 @@
 "workday:/job/India-Jonas-Collections-and-Recovery-Inc/Cybersecurity-GRC-Intern_R47560": "2026-12-24",
 "workday:/job/India-Jonas-Collections-and-Recovery-Inc/Security-Operations-Intern_R47658": "2026-12-24",
 "workday:/job/Indianapolis-IN/IT-Security-Analyst-Internship---Summer-2027_R008295": "2026-12-22",
+"workday:/job/Indianapolis-IN/Junior-IT-Engineer---Information-Technology-Intern--Summer-2027-_R0026986-1": "2026-12-26",
 "workday:/job/Indianapolis/Data-Platform-Engineer-Intern_R646": "2026-12-22",
 "workday:/job/Iowa/Cybersecurity-Intern_R6590": "2026-12-22",
 "workday:/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Data-Platform-Engineering_R028358": "2026-12-22",
