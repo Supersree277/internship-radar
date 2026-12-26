@@ -1,12 +1,12 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"838c3dc0660405e98c16ae6553c6061173397bc58595428b65ea7942064c8fa7\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"b836d7b63db9332b318454755df4c396a07d40bb04230632dc83e3830e14297d\"",
 "https://raw.githubusercontent.com/officialjackliu/zero2sudo-jobs/main/jobs.json": "\"46e7d808238815015c3ef34880fec62de256bdf9dcda351b00a80509dc7fe886\"",
 "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"8650ecba83c3c0328fc3df3b53019ebbff41a144301d53b116b537fc184654c9\"",
 "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"8a2d20d76a1d3c6501eafeebd52c9fabf67378581c1eedb787627ab0d202d088\""
 },
 "outbox": [],
-"run": 89,
+"run": 90,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abbott|itcancerdiagnosticsintern": "2026-12-25",
@@ -224,6 +224,8 @@
 "fabri|devopsitcybersecurityintern": "2026-12-22",
 "faithtechnologies|cybersecurityinternship": "2026-12-24",
 "fanniemae|cybersecurityprograminternenterprise": "2026-12-24",
+"farmbureaufinancialservices|informationtechnologyintern": "2026-12-26",
+"farmbureaufinancialservices|informationtechnologyinterndatamanagement": "2026-12-26",
 "farmcreditbankoftexas|dataengineerinternclouddataplatformmlai": "2026-12-22",
 "federalhomeloanbankofdesmoines|itbackofficeop": "2026-12-22",
 "federalhomeloanbankofindianapolis|dataplatformengineerintern": "2026-12-22",
@@ -487,6 +489,8 @@
 "https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11186": "2026-12-22",
 "https://fa-ewkd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/44965": "2026-12-22",
 "https://fa-eyem-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1002017": "2026-12-22",
+"https://fbfs.csod.com/ux/ats/careersite/1/requisition/6816/application": "2026-12-26",
+"https://fbfs.csod.com/ux/ats/careersite/1/requisition/6827/application": "2026-12-26",
 "https://fda.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3330": "2026-12-22",
 "https://gbpackaging.rec.pro.ukg.net/gre1063greb/jobboard/886bda0f-8c06-4d54-af26-414b5292e820/opportunitydetail": "2026-12-22",
 "https://halff.rec.pro.ukg.net/HAL1501HAIC/JobBoard/44c6b7ed-cc49-4627-8bf6-667350b560ee/OpportunityDetail": "2026-12-25",
