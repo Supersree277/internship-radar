@@ -2,11 +2,11 @@
 "etags": {
 "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"c7fe77531a0f1419a60c610bba1cd1bd052c44ceb43a7e0d497fcebb13c3cefd\"",
 "https://raw.githubusercontent.com/officialjackliu/zero2sudo-jobs/main/jobs.json": "\"46e7d808238815015c3ef34880fec62de256bdf9dcda351b00a80509dc7fe886\"",
-"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"2f5b874d7c97fd6d40592bc843aedeebd9450f0057be73921a81ec2ee4c0fe38\"",
+"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"0d107920d8178b2570707b5e9a6a9437cea96c47ba65e4292d7783427d61b726\"",
 "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"f508ec0eeb27c7343a59eca7a85f69b25243c3e20fc94a9f4bf73256cbe3ea5c\""
 },
 "outbox": [],
-"run": 99,
+"run": 100,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abbott|itcancerdiagnosticsintern": "2026-12-25",
@@ -165,6 +165,7 @@
 "costco|softwareengineerinternitretailmedia": "2026-12-22",
 "crane|dataanalyticsinternitprograms": "2026-12-22",
 "crocsandheydude|cybersecurityintern": "2026-12-22",
+"crowdstrike|threatintelligencelaunchintern": "2026-12-27",
 "crypticvector|cyberengineeringintern": "2026-12-22",
 "cummins|informationtechnologyintern": "2026-12-24",
 "cyberix|cybersecurityintern": "2026-12-22",
@@ -1417,6 +1418,7 @@
 "workday:/job/US-Tech-InfraOps-729/Network-Engineering-Intern_JR110653": "2026-12-23",
 "workday:/job/US-VA-Ashburn-3-DC2/Summer-2027-Internship--Software-Engineering---DevOps_R2026-2591": "2026-12-22",
 "workday:/job/US-VA-Richmond/Security-Engineer-Intern---Richmond--VA_R39726": "2026-12-26",
+"workday:/job/USA---Arlington-VA/Threat-Intelligence-Launch-Intern--Summer-2027-_R30616": "2026-12-27",
 "workday:/job/USA---California---Santa-Clara/Software-Engineering-Intern--Cloud-Platform--Summer-2027-_JR-2604034": "2026-12-22",
 "workday:/job/USA---NJ---Camden/Information-Technology-Internship-Program---Summer-2027_Req-68193": "2026-12-24",
 "workday:/job/USA---Ohio---Westlake/ETS---Platform-Engineering-Intern_REQ52821": "2026-12-22",
