@@ -1,12 +1,12 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"23002f2f58d165cc846f646bf3b687825206ddadadabc0eb607b9ae960d1c8a1\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"5b6261e2f9d4188a1b84053f8de01ec29b99fd4b5d47b8a22fc3e38795ec929a\"",
 "https://raw.githubusercontent.com/officialjackliu/zero2sudo-jobs/main/jobs.json": "\"46e7d808238815015c3ef34880fec62de256bdf9dcda351b00a80509dc7fe886\"",
-"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"2d64fb5862ea45dee1ba5f3bffee2d9a2ac72c4d7294f2890b76db99e7f9c177\"",
-"https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"522210e0ac3c43747cef0ba7ccc0ed3f92c811a9ae24da62a6768cbc244b65ce\""
+"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"2acc2279b3825fad52986fef00b99d6247e169599d67a0a9dca59a6b6b37f2fa\"",
+"https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"481e3777fe4769f730ec0a391668cc2f22c1f810aaf1514a3f1c7e429d78807d\""
 },
 "outbox": [],
-"run": 102,
+"run": 103,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abbott|itcancerdiagnosticsintern": "2026-12-25",
@@ -458,6 +458,8 @@
 "https://careers.keysight.com/jobs/55072": "2026-12-22",
 "https://careers.kindermorgan.com/jobs/6032": "2026-12-22",
 "https://careers.l3harris.com/en/job/salt-lake-city/intern-information-security-systems-engineer-salt-lake-city-ut/4832/101765422480": "2026-12-22",
+"https://careers.ll.mit.edu/job/Lexington-Cyber-Security-Co-op-%28WinterSpring-2027%29-Group-11-10-MA-02420/1425058400": "2026-12-27",
+"https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-CI-Cybersecurity%2C-Energy-Systems-%28Group-47%29-MA-02420/1444705900": "2026-12-27",
 "https://careers.medpace.com/jobs/14180": "2026-12-22",
 "https://careers.mitre.org/us/en/job/R117314/Internships-in-Cybersecurity-and-Information-Security": "2026-12-22",
 "https://careers.mitre.org/us/en/job/R117380/Embedded-Security-Intern-Electronics-Prototype": "2026-12-22",
@@ -851,6 +853,8 @@
 "mill|datainfrastructureintern": "2026-12-22",
 "minitab|cybersecurityintern": "2026-12-22",
 "minitab|devopssoftwareengineeringintern": "2026-12-22",
+"mitlincolnlaboratory|cybersecurityop": "2026-12-27",
+"mitlincolnlaboratory|researchprograminterncicybersecurityenergysystems": "2026-12-27",
 "mitre|criticalinfrastructureprotectionintern": "2026-12-22",
 "mitre|cyberoperationsengineerintern": "2026-12-22",
 "mitre|cybersecurityandinformationsecurityintern": "2026-12-22",
