@@ -1,12 +1,12 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"34f37c537448e99e673e6a8698691d3fcf6af7020e406d53add13de9738c5b29\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"b060bd082f7c99a18a3c3b6e10e5f250c8c6761f766b0497797b46cf7e75808f\"",
 "https://raw.githubusercontent.com/officialjackliu/zero2sudo-jobs/main/jobs.json": "\"46e7d808238815015c3ef34880fec62de256bdf9dcda351b00a80509dc7fe886\"",
 "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"3d3dc25a8d29145823f6152656329fd15e510218ab1fce6627dc0a6e02bade37\"",
 "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"71e25e1e9d9f5e448f81ed854b08e9851e88c2086c9611286d75ba406a2343f7\""
 },
 "outbox": [],
-"run": 97,
+"run": 98,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abbott|itcancerdiagnosticsintern": "2026-12-25",
@@ -598,6 +598,7 @@
 "https://joinbytedance.com/search/7678555814927730949": "2026-12-22",
 "https://joinbytedance.com/search/7721601232116353333": "2026-12-24",
 "https://kiewitcareers.kiewit.com/job/Omaha-Cloud-Security-Intern-Kiewit-Technology-Group-%28Spring-2027%29-NE-68046/1453478600": "2026-12-22",
+"https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82827/application": "2026-12-27",
 "https://lifeattiktok.com/search/7667934792727906565": "2026-12-22",
 "https://lifeattiktok.com/search/7667935633764370741": "2026-12-22",
 "https://lifeattiktok.com/search/7667935739300317493": "2026-12-22",
@@ -739,6 +740,7 @@
 "junipernetworks|hpcaisystemadminhwswserviceengineerintern": "2026-12-22",
 "junipernetworks|infrastructuredeploymentautomationintern": "2026-12-22",
 "junipernetworks|networkingcybersecurityintern": "2026-12-22",
+"kentuckypersonnelcabinet|teamkentuckyinternshipprogrampublicprotectionofficeofinformationtechnology": "2026-12-27",
 "keysighttechnologies|devopsintern": "2026-12-22",
 "keysighttechnologies|devsecopsintern": "2026-12-22",
 "keysighttechnologies|rdsoftwareengineerqadevopsintern": "2026-12-22",
