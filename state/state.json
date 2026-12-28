@@ -1,12 +1,12 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"30bdfbd96d370ac944f4acb1ea21dfdbd1f6242d066acbabcc4a52cbcf152654\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"cd70dcba48ea98822eebe186c4b6a7bb160a4cebcb3a4dd6befe70f680074af1\"",
 "https://raw.githubusercontent.com/officialjackliu/zero2sudo-jobs/main/jobs.json": "\"46e7d808238815015c3ef34880fec62de256bdf9dcda351b00a80509dc7fe886\"",
-"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"ebce49311c98b40ed5386f482bd3f214e05bfc538f06cdde49d5d52fa9c9740e\"",
+"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"bcf008735206bbfabc88f61fddeccf089091bfffd93c85c89a57e5b6b4d301dc\"",
 "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"4377aec3756e573e2b14af27de59ba13545072cf83eb23a46c579b43a3b2bcfb\""
 },
 "outbox": [],
-"run": 113,
+"run": 114,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abbott|itcancerdiagnosticsintern": "2026-12-25",
@@ -397,6 +397,7 @@
 "hcsc|infrastructureengineerintern": "2026-12-22",
 "heartflow|informationsecurityanalystintern": "2026-12-22",
 "heartflow|platformengineeringintern": "2026-12-22",
+"heidelbergmaterials|itintern": "2026-12-28",
 "hewlettpackardenterprise|clouddeveloperintern": "2026-12-22",
 "hewlettpackardenterprise|cloudsecurityengagementintern": "2026-12-22",
 "hewlettpackardenterprise|firmwareengineeringsecurityintern": "2026-12-22",
@@ -1308,6 +1309,7 @@
 "workday:/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Data-Platform-Engineering_R028358": "2026-12-22",
 "workday:/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Site-Reliability-Engineering_R028427": "2026-12-22",
 "workday:/job/Irvine-CA/IT--Business-Intelligence--AI-Process-Innovation-Intern_R0013666": "2026-12-22",
+"workday:/job/Irving-TX/IT-Intern_JR10019234": "2026-12-28",
 "workday:/job/Kalamazoo---Kilgore-Road/IT-OT-Security-Intern_JR00021980-1": "2026-12-25",
 "workday:/job/Lansing-MI/IT-Document-Automation-Developer-Internship---Summer-2027_R_14471": "2026-12-22",
 "workday:/job/Lansing-MI/IT-Security-Engineer-Internship---Summer-2027_R_14477": "2026-12-22",
