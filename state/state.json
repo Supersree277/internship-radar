@@ -1,12 +1,12 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"517d5c6adc4b042dc78c369a16142905356159fe3d90ac3a1088281b7a5b03c6\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"57822fa6a585ac3b5a10508b509d6fa009f46b3d46228be423f87982b82226c3\"",
 "https://raw.githubusercontent.com/officialjackliu/zero2sudo-jobs/main/jobs.json": "\"46e7d808238815015c3ef34880fec62de256bdf9dcda351b00a80509dc7fe886\"",
-"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"40cba4cd7f483aedcdcfd729b5a8f69ce78d31e1abb94244960d95a6a3299c9c\"",
+"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"aed1444c784cc26c3371fbf341096fb1b2a1d774513594dc5ea0f75d1df57424\"",
 "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"12b099022cc1489772c8d59bbb3785c043a1f97209af8bb8ebe70e9c7d912923\""
 },
 "outbox": [],
-"run": 106,
+"run": 107,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abbott|itcancerdiagnosticsintern": "2026-12-25",
@@ -117,6 +117,7 @@
 "canadiansolar|itintern": "2026-12-23",
 "capitalbluecross|cybersecurityintern": "2026-12-22",
 "capitalbluecross|itbusinessengineeringintern": "2026-12-22",
+"caresource|internshipitencountermodernizationandautomation": "2026-12-28",
 "caresource|internshipprogramcybersecurity": "2026-12-24",
 "carnegiemellonuniversity|aisecurityresearchintern": "2026-12-25",
 "carnegiemellonuniversity|cyberrangedevelopmentintern": "2026-12-22",
@@ -1373,6 +1374,7 @@
 "workday:/job/Remote-MO/XMLNAME-2027-Firewall-Security-Engineer-Intern--Undergraduate-_1667745-1": "2026-12-22",
 "workday:/job/Remote-MO/XMLNAME-2027-Security-Engineering-Intern---AI---Automation--Undergraduate-_1667743": "2026-12-22",
 "workday:/job/Remote/XMLNAME-2027-Summer-Internship-Program---Cybersecurity_R14178": "2026-12-24",
+"workday:/job/Remote/XMLNAME-2027-Summer-Internship-Program---IT-Encounter-modernization-and-Automation_R14786": "2026-12-28",
 "workday:/job/Reston-VA/Enterprise---Cybersecurity-Program---Intern_JR2812-1": "2026-12-24",
 "workday:/job/Reston-VA/XMLNAME-2027-Summer-Intern--Cloud-Engineer--AWS-Azure---Reston--VA-_R2603554": "2026-12-22",
 "workday:/job/Rosemont-IL/IT-Intern_JR-025323": "2026-12-22",
