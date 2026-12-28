@@ -1,12 +1,12 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"e6d8a1dd22e7e471552e87df23e4974a895ea4bd21168a2333bb208fe0ff4e05\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"5fb4cb87d6b5a3ce2da8e96148edea0772f4aa87061e05e803e7c75413106599\"",
 "https://raw.githubusercontent.com/officialjackliu/zero2sudo-jobs/main/jobs.json": "\"46e7d808238815015c3ef34880fec62de256bdf9dcda351b00a80509dc7fe886\"",
-"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"ab4d4c0fb475c102730e7f7471965d7a49938adf4270f94bdfee1602be4f36a7\"",
-"https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"aaf06ae3b4f2bd7da74336f94d01b3c1591c32f9ab6185746c48e888c212567f\""
+"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"0e5a832a65644d4d003d9e8856caf826644bc27ea2ed18de28e0613fbf766beb\"",
+"https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"12b099022cc1489772c8d59bbb3785c043a1f97209af8bb8ebe70e9c7d912923\""
 },
 "outbox": [],
-"run": 104,
+"run": 105,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abbott|itcancerdiagnosticsintern": "2026-12-25",
@@ -216,6 +216,8 @@
 "envistaforensics|digitalforensicsintern": "2026-12-22",
 "epwealthadvisors|cybersecurityintern": "2026-12-22",
 "epwealthadvisors|itservicedeskintern": "2026-12-22",
+"ercot|internitdigitaltechnologyadministration": "2026-12-28",
+"ercot|internitenterprisedataaiadministration": "2026-12-28",
 "ericsson|cybersecurityanalystintern": "2026-12-22",
 "ericsson|cybersecurityintern": "2026-12-22",
 "ericsson|securityanalystintern": "2026-12-22",
@@ -1408,6 +1410,8 @@
 "workday:/job/Support-Center---Akron-OH/Infrastructure-Intern---Hybrid-Charlotte-North-Carolina_REQ_85255": "2026-12-25",
 "workday:/job/TX---Richardson/Early-Careers---Security-Engineering-Senior-Intern_R0059512": "2026-12-22",
 "workday:/job/Taguig-City/XMLNAME--P-G-Leadership-Camp--May-June-2027-Start-Date-Information-Technology-Internship_R000162184": "2026-12-23",
+"workday:/job/Taylor-TX/Intern---IT--Digital-Technology-Administration_R2476": "2026-12-28",
+"workday:/job/Taylor-TX/Intern---IT--Enterprise-Data---AI-Administration_R2478": "2026-12-28",
 "workday:/job/Topeka/Cyber-Security-Intern_R2026440": "2026-12-22",
 "workday:/job/Topeka/Cyber-security-IAM-intern_R2026439": "2026-12-22",
 "workday:/job/Toronto---Bay-St/Co-op-or-Intern--Technical-Consulting--Data-Engineering--DevOps-Engineering--Full-Stack-Development----May-2027_JR7558": "2026-12-24",
