@@ -2,11 +2,11 @@
 "etags": {
 "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"17e25f885567695535a5fa3ae4c993f90e60d236c1b7df3e1bc12b309705b9b4\"",
 "https://raw.githubusercontent.com/officialjackliu/zero2sudo-jobs/main/jobs.json": "\"46e7d808238815015c3ef34880fec62de256bdf9dcda351b00a80509dc7fe886\"",
-"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"737dcc526933ec316daec534fc11656535c01f96777c0821968b4d33c5490ecd\"",
+"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"31ee589bc2c689d4e8866edf3a713a68edfe1cf3519cbdc4805a992cca5c3633\"",
 "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"12b099022cc1489772c8d59bbb3785c043a1f97209af8bb8ebe70e9c7d912923\""
 },
 "outbox": [],
-"run": 111,
+"run": 112,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abbott|itcancerdiagnosticsintern": "2026-12-25",
@@ -169,6 +169,7 @@
 "costco|digitalservicesinterninfosecaiml": "2026-12-22",
 "costco|softwareengineerinternitretailmedia": "2026-12-22",
 "coxhealth|generalinternitsoftwareengineer": "2026-12-28",
+"coxhealth|itsoftwareengineerintern": "2026-12-28",
 "crane|dataanalyticsinternitprograms": "2026-12-22",
 "crocsandheydude|cybersecurityintern": "2026-12-22",
 "crowdstrike|threatintelligencelaunchintern": "2026-12-27",
