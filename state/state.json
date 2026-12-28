@@ -1,12 +1,12 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"d2a5d4e03dc0f063fcde0dbd498a54fa0ceb4c9a7e8ddc81b1b5cf20e4c8c18a\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"1090e9d85e08ecc999928fc472d6a26051a7ed009f6896070016628b3c89f4b2\"",
 "https://raw.githubusercontent.com/officialjackliu/zero2sudo-jobs/main/jobs.json": "\"46e7d808238815015c3ef34880fec62de256bdf9dcda351b00a80509dc7fe886\"",
 "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"7b8ff4b7ebcfda4a868e6cf0c02bb5a77dbd92c08ee6e9c44f835bc52c2f8410\"",
 "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"12b099022cc1489772c8d59bbb3785c043a1f97209af8bb8ebe70e9c7d912923\""
 },
 "outbox": [],
-"run": 109,
+"run": 110,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abbott|itcancerdiagnosticsintern": "2026-12-25",
@@ -80,6 +80,7 @@
 "bluecrossandblueshieldofkansas|cybersecurityintern": "2026-12-22",
 "blueskyinnovators|devsecopsandcybersecurityinterncci": "2026-12-22",
 "blueskyinnovators|devsecopsandcybersecurityinternccisecretclearanceeligible": "2026-12-22",
+"boehringeringelheim|itadvancedapplicationsopai": "2026-12-28",
 "boozallen|enterprisecybersecuritydataandbusinessintelligenceanalystintern": "2026-12-22",
 "boozallen|enterprisecybersecurityexecutionintern": "2026-12-25",
 "borgwarner|ittechnicianintern": "2026-12-27",
@@ -542,6 +543,7 @@
 "https://jobs.ashbyhq.com/webfx/420a5199-10ba-487c-88c5-49d254971068": "2026-12-22",
 "https://jobs.auburn.edu/jobs/9874": "2026-12-22",
 "https://jobs.bmwgroup.com/job/Greenville-IT-Innovation-&-Research-Intern-(Summer-2027)-Sout/1463127333": "2026-12-22",
+"https://jobs.boehringer-ingelheim.com/job/Athens,-GA-Co-op-IT-Advanced-Applications,-AI-2-roles-Unit/1436452133": "2026-12-28",
 "https://jobs.bytedance.com/en/position/7668315137242351925/detail": "2026-12-22",
 "https://jobs.bytedance.com/en/position/7668489218234157365/detail": "2026-12-22",
 "https://jobs.bytedance.com/en/position/7669973602626308357/detail": "2026-12-22",
@@ -607,6 +609,7 @@
 "https://joinbytedance.com/search/7678104426079799557": "2026-12-22",
 "https://joinbytedance.com/search/7678555814927730949": "2026-12-22",
 "https://joinbytedance.com/search/7721601232116353333": "2026-12-24",
+"https://kdrp.eightfold.ai/careers/job/1305713747044": "2026-12-28",
 "https://kiewitcareers.kiewit.com/job/Omaha-Cloud-Security-Intern-Kiewit-Technology-Group-%28Spring-2027%29-NE-68046/1453478600": "2026-12-22",
 "https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82827/application": "2026-12-27",
 "https://lifeattiktok.com/search/7667934792727906565": "2026-12-22",
@@ -751,6 +754,7 @@
 "junipernetworks|infrastructuredeploymentautomationintern": "2026-12-22",
 "junipernetworks|networkingcybersecurityintern": "2026-12-22",
 "kentuckypersonnelcabinet|teamkentuckyinternshipprogrampublicprotectionofficeofinformationtechnology": "2026-12-27",
+"keurigdrpepper|mobileappdevelopmentopmobileappdevelopmentinformationtechnology": "2026-12-28",
 "keysighttechnologies|devopsintern": "2026-12-22",
 "keysighttechnologies|devsecopsintern": "2026-12-22",
 "keysighttechnologies|rdsoftwareengineerqadevopsintern": "2026-12-22",
