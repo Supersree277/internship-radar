@@ -1,12 +1,12 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"57822fa6a585ac3b5a10508b509d6fa009f46b3d46228be423f87982b82226c3\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"2fd74d4491f2de3586b874b5742f6d81dbc4809f48a95e01212baf6579dc07bc\"",
 "https://raw.githubusercontent.com/officialjackliu/zero2sudo-jobs/main/jobs.json": "\"46e7d808238815015c3ef34880fec62de256bdf9dcda351b00a80509dc7fe886\"",
-"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"aed1444c784cc26c3371fbf341096fb1b2a1d774513594dc5ea0f75d1df57424\"",
+"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"78f7debe1545351d7a484b95cc9167b769ccd860a42e8ae80b22c4650c88ecc3\"",
 "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"12b099022cc1489772c8d59bbb3785c043a1f97209af8bb8ebe70e9c7d912923\""
 },
 "outbox": [],
-"run": 107,
+"run": 108,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abbott|itcancerdiagnosticsintern": "2026-12-25",
@@ -119,6 +119,7 @@
 "capitalbluecross|itbusinessengineeringintern": "2026-12-22",
 "caresource|internshipitencountermodernizationandautomation": "2026-12-28",
 "caresource|internshipprogramcybersecurity": "2026-12-24",
+"caresource|itencountermodernizationandautomationintern": "2026-12-28",
 "carnegiemellonuniversity|aisecurityresearchintern": "2026-12-25",
 "carnegiemellonuniversity|cyberrangedevelopmentintern": "2026-12-22",
 "cas|infrastructureengineerinterntechnology": "2026-12-22",
