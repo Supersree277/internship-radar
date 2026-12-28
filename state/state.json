@@ -1,12 +1,12 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"1090e9d85e08ecc999928fc472d6a26051a7ed009f6896070016628b3c89f4b2\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"17e25f885567695535a5fa3ae4c993f90e60d236c1b7df3e1bc12b309705b9b4\"",
 "https://raw.githubusercontent.com/officialjackliu/zero2sudo-jobs/main/jobs.json": "\"46e7d808238815015c3ef34880fec62de256bdf9dcda351b00a80509dc7fe886\"",
-"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"7b8ff4b7ebcfda4a868e6cf0c02bb5a77dbd92c08ee6e9c44f835bc52c2f8410\"",
+"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"737dcc526933ec316daec534fc11656535c01f96777c0821968b4d33c5490ecd\"",
 "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"12b099022cc1489772c8d59bbb3785c043a1f97209af8bb8ebe70e9c7d912923\""
 },
 "outbox": [],
-"run": 110,
+"run": 111,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abbott|itcancerdiagnosticsintern": "2026-12-25",
@@ -646,6 +646,7 @@
 "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4553481": "2026-12-22",
 "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4643761": "2026-12-22",
 "https://recruiting.ultipro.com/NCE1000NCEM/JobBoard/43e4a9c7-9321-42e7-8795-035a140772d9/OpportunityDetail": "2026-12-22",
+"https://recruiting.ultipro.com/RDV1000RDVC/JobBoard/77c03b95-8610-4af8-9b9b-1cfed32aa9ed/OpportunityDetail": "2026-12-28",
 "https://recruiting.ultipro.com/SOU1058STHFB/JobBoard/b8b7c928-dd5d-4f4f-8102-d638e3535b37/OpportunityDetail": "2026-12-25",
 "https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail": "2026-12-25",
 "https://recruiting.ultipro.com/air1013atsg/JobBoard/19b24670-858f-4e9c-83fe-19af689cc30f/OpportunityDetail": "2026-12-22",
@@ -754,6 +755,7 @@
 "junipernetworks|infrastructuredeploymentautomationintern": "2026-12-22",
 "junipernetworks|networkingcybersecurityintern": "2026-12-22",
 "kentuckypersonnelcabinet|teamkentuckyinternshipprogrampublicprotectionofficeofinformationtechnology": "2026-12-27",
+"keurigdrpepper|mobileappdevelopmentopinformationtechnology": "2026-12-28",
 "keurigdrpepper|mobileappdevelopmentopmobileappdevelopmentinformationtechnology": "2026-12-28",
 "keysighttechnologies|devopsintern": "2026-12-22",
 "keysighttechnologies|devsecopsintern": "2026-12-22",
@@ -974,6 +976,7 @@
 "raft|devopsengineeringintern": "2026-12-22",
 "ralliant|softwareplatformengineerintern": "2026-12-22",
 "randaapparelaccessories|itproductprojectmanagementintern": "2026-12-25",
+"rdv|itdataanalystintern": "2026-12-28",
 "reflectorbital|itsupportspecialistintern": "2026-12-22",
 "regalrexnord|informationtechnologyintern": "2026-12-23",
 "regalrexnord|informationtechnologyop": "2026-12-22",
