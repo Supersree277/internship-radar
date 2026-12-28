@@ -1,12 +1,12 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"cd70dcba48ea98822eebe186c4b6a7bb160a4cebcb3a4dd6befe70f680074af1\"",
-"https://raw.githubusercontent.com/officialjackliu/zero2sudo-jobs/main/jobs.json": "\"46e7d808238815015c3ef34880fec62de256bdf9dcda351b00a80509dc7fe886\"",
-"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"bcf008735206bbfabc88f61fddeccf089091bfffd93c85c89a57e5b6b4d301dc\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"0da8039932617d37fb5d9999ba8446045d7c0d314d485a6b39d1a01e4070dfe7\"",
+"https://raw.githubusercontent.com/officialjackliu/zero2sudo-jobs/main/jobs.json": "\"465e528b435cf3fe26ac0326e3c9a22660d4a8c88d6bf5d6a045c39f0b7024cd\"",
+"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"712e097e28b476f0018c44aeb18c0ba479365dd184d97a86f7ab7ffe66c50c3d\"",
 "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"4377aec3756e573e2b14af27de59ba13545072cf83eb23a46c579b43a3b2bcfb\""
 },
 "outbox": [],
-"run": 114,
+"run": 115,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abbott|itcancerdiagnosticsintern": "2026-12-25",
@@ -563,6 +563,7 @@
 "https://jobs.intuit.com/job/mountain-view/summer-2027-software-engineering-intern-cybersecurity/27595/100620927616": "2026-12-22",
 "https://jobs.jobvite.com/mahealthcare/job/ok9dBfw1": "2026-12-22",
 "https://jobs.jobvite.com/mahealthcare/job/oxadBfwf": "2026-12-22",
+"https://jobs.jobvite.com/tylertech/job/o5APAfwO": "2026-12-28",
 "https://jobs.keysight.com/jobs/54602": "2026-12-22",
 "https://jobs.lever.co/Xpansiv%20/08b36c40-254b-4579-b2f2-19463e6ed2c3": "2026-12-28",
 "https://jobs.lever.co/dynamiccatholic/e94fa581-892c-4958-9515-0221f862ce57": "2026-12-22",
@@ -789,6 +790,7 @@
 "leidos|cybersecurityintern": "2026-12-22",
 "leidos|sitereliabilityengineeringmetricsanalystintern": "2026-12-22",
 "leidos|systemadministrationcybersecurityintern": "2026-12-22",
+"lennar|securityengineerintern": "2026-12-28",
 "lever:05b4d15a-6515-4600-8dbe-c20b4cce8d27": "2026-12-22",
 "lever:2ad5ba33-3c2a-4e51-a5ab-e5632adb0e0d": "2026-12-22",
 "lever:37964982-9b4c-471e-a1d8-fb8f45d7f116": "2026-12-22",
@@ -1136,6 +1138,7 @@
 "trustage|itinnovationaitechnologyinternship": "2026-12-22",
 "trustage|itinterninnovationaitechnology": "2026-12-22",
 "twosixtechnologies|securityoperationsintern": "2026-12-22",
+"tylertechnologies|devopsengineerintern": "2026-12-28",
 "ulsolutions|cybersecurityintern": "2026-12-22",
 "umb|itquantumintern": "2026-12-22",
 "unitedparcelserviceups|informationsecurityintern": "2026-12-22",
@@ -1309,6 +1312,7 @@
 "workday:/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Data-Platform-Engineering_R028358": "2026-12-22",
 "workday:/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Site-Reliability-Engineering_R028427": "2026-12-22",
 "workday:/job/Irvine-CA/IT--Business-Intelligence--AI-Process-Innovation-Intern_R0013666": "2026-12-22",
+"workday:/job/Irving-TX-Job-Posting-Location/Intern---Security-Engineer_R26_0000004446": "2026-12-28",
 "workday:/job/Irving-TX/IT-Intern_JR10019234": "2026-12-28",
 "workday:/job/Kalamazoo---Kilgore-Road/IT-OT-Security-Intern_JR00021980-1": "2026-12-25",
 "workday:/job/Lansing-MI/IT-Document-Automation-Developer-Internship---Summer-2027_R_14471": "2026-12-22",
