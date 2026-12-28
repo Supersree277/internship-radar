@@ -1,12 +1,12 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"2fd74d4491f2de3586b874b5742f6d81dbc4809f48a95e01212baf6579dc07bc\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"d2a5d4e03dc0f063fcde0dbd498a54fa0ceb4c9a7e8ddc81b1b5cf20e4c8c18a\"",
 "https://raw.githubusercontent.com/officialjackliu/zero2sudo-jobs/main/jobs.json": "\"46e7d808238815015c3ef34880fec62de256bdf9dcda351b00a80509dc7fe886\"",
-"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"78f7debe1545351d7a484b95cc9167b769ccd860a42e8ae80b22c4650c88ecc3\"",
+"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"7b8ff4b7ebcfda4a868e6cf0c02bb5a77dbd92c08ee6e9c44f835bc52c2f8410\"",
 "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"12b099022cc1489772c8d59bbb3785c043a1f97209af8bb8ebe70e9c7d912923\""
 },
 "outbox": [],
-"run": 108,
+"run": 109,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abbott|itcancerdiagnosticsintern": "2026-12-25",
@@ -167,6 +167,7 @@
 "costco|cdsinternotiotsecurityengineering": "2026-12-22",
 "costco|digitalservicesinterninfosecaiml": "2026-12-22",
 "costco|softwareengineerinternitretailmedia": "2026-12-22",
+"coxhealth|generalinternitsoftwareengineer": "2026-12-28",
 "crane|dataanalyticsinternitprograms": "2026-12-22",
 "crocsandheydude|cybersecurityintern": "2026-12-22",
 "crowdstrike|threatintelligencelaunchintern": "2026-12-27",
@@ -1404,6 +1405,7 @@
 "workday:/job/Spring-Texas-United-States-of-America/Cloud-Engineer-Intern_1213629": "2026-12-22",
 "workday:/job/Spring-Texas-United-States-of-America/Cloud-Security-Engagement-Intern_1216079": "2026-12-22",
 "workday:/job/Springfield-MO-Bass-Pro-Shops-Base-Camp/IT-Developer-Intern-Summer-2027_R267441-1": "2026-12-22",
+"workday:/job/Springfield-MO/General-Intern---IT-Software-Engineer_R21293-1": "2026-12-28",
 "workday:/job/St-PetersburgTampa-FL/Cybersecurity-Incident-Response--CIRT----Internship_J2473107-1": "2026-12-22",
 "workday:/job/Sunnyvale-CA/AI-Platform-Engineer-Intern---Enterprise-AI-Enablement_R15092": "2026-12-22",
 "workday:/job/Sunnyvale-CA/Software-Engineering-Intern--Agentic-Security_R15072": "2026-12-22",
