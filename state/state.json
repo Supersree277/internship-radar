@@ -1,12 +1,12 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"96dca82d0e7c3f5f159fdfb5718ce5b5d3bf1f06e8d7ff52a347969ab9991626\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"6a157950ec28765f8a03533433d05c763b9462788e9b11c6695680e195ebe1a3\"",
 "https://raw.githubusercontent.com/officialjackliu/zero2sudo-jobs/main/jobs.json": "\"465e528b435cf3fe26ac0326e3c9a22660d4a8c88d6bf5d6a045c39f0b7024cd\"",
-"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"b5a538f9918f60138cfb661e26d86fcd81024527c47cb53e4af795a64985d1c8\"",
+"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"5f89ad472690a6506beefcf912302b7b2ba9e6efbed7b553bc1ea7749b76bf1f\"",
 "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"3c7a4ad33f4d143907dcff807a642d462f917230d692f6ac17751c2e2801d8ba\""
 },
 "outbox": [],
-"run": 117,
+"run": 118,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abbott|itcancerdiagnosticsintern": "2026-12-25",
@@ -280,6 +280,7 @@
 "generalmatter|internshipinformationsecurityengineer": "2026-12-22",
 "generalmatter|internshipinformationtechnology": "2026-12-22",
 "generalmotors|aimlengineerinternautonomousvehiclemlinfrastructure": "2026-12-22",
+"generalmotors|interncybersecurityeducationawarenessprogramintern": "2026-12-29",
 "genuinepartscompany|grccybersecurityanalystintern": "2026-12-23",
 "genuinepartscompany|technologyinterncybersecurity": "2026-12-22",
 "germanamericanbank|informationsecurityintern": "2026-12-22",
@@ -1478,6 +1479,7 @@
 "workday:/job/WI-Madison/Cybersecurity-Intern_R39591": "2026-12-22",
 "workday:/job/WI-Milwaukee/Internship---IT-Data---Analytics--Year-Round-_R20261012-1": "2026-12-22",
 "workday:/job/WI-Milwaukee/Internship---IT-Operations-Automation---AI--Year-Round-_R2026986-1": "2026-12-22",
+"workday:/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Cybersecurity-Education---Awareness-Program-Intern_JR-202624606": "2026-12-29",
 "workday:/job/Washington-DC-USA/Electronic-Security-Intern_R7378": "2026-12-22",
 "workday:/job/Waukesha-WI---USA/Intern-IT---Desk-Support_JR19287": "2026-12-24",
 "workday:/job/Westford-Massachusetts-United-States-of-America/Networking---Cybersecurity-Intern_1214057": "2026-12-22",
