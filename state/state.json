@@ -1,12 +1,12 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"0da8039932617d37fb5d9999ba8446045d7c0d314d485a6b39d1a01e4070dfe7\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"2a3031236f3a52638df4e22dd71e4c3234cc7998adbe33f60559d4e4d334e695\"",
 "https://raw.githubusercontent.com/officialjackliu/zero2sudo-jobs/main/jobs.json": "\"465e528b435cf3fe26ac0326e3c9a22660d4a8c88d6bf5d6a045c39f0b7024cd\"",
-"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"712e097e28b476f0018c44aeb18c0ba479365dd184d97a86f7ab7ffe66c50c3d\"",
+"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"2cf0b4662bafbb1b76f38c73d6142ac3f957e97826ff5fd2ac26470df7752031\"",
 "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"4377aec3756e573e2b14af27de59ba13545072cf83eb23a46c579b43a3b2bcfb\""
 },
 "outbox": [],
-"run": 115,
+"run": 116,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abbott|itcancerdiagnosticsintern": "2026-12-25",
@@ -680,6 +680,7 @@
 "https://sandia.jobs/albuquerque-nm/intern-rd-undergraduate-year-round-cyber-security-initiatives-onsite/B2991CB4202A489AAB34CC2643D807C1/job": "2026-12-22",
 "https://sedarotech.bamboohr.com/careers/96": "2026-12-22",
 "https://siemens.avature.net/en_US/externaljobs/JobDetail/532871": "2026-12-25",
+"https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad": "2026-12-29",
 "https://tesla.com/careers/search/job/289254": "2026-12-24",
 "https://us-erac.icims.com/jobs/567651/job": "2026-12-22",
 "https://usajobs.gov/job/892231800": "2026-12-22",
@@ -1142,6 +1143,7 @@
 "ulsolutions|cybersecurityintern": "2026-12-22",
 "umb|itquantumintern": "2026-12-22",
 "unitedparcelserviceups|informationsecurityintern": "2026-12-22",
+"unitedstatessteel|itsoftwareintern": "2026-12-29",
 "universalhealthservices|informationsecurityanalystintern": "2026-12-22",
 "universityofarkansas|clouddataintegrationandinfrastructureanalyticsintern": "2026-12-22",
 "universityofarkansas|studentclouddataintegrationandinfrastructureanalyticsintern": "2026-12-22",
