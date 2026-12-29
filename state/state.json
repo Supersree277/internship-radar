@@ -1,12 +1,12 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"2a3031236f3a52638df4e22dd71e4c3234cc7998adbe33f60559d4e4d334e695\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"96dca82d0e7c3f5f159fdfb5718ce5b5d3bf1f06e8d7ff52a347969ab9991626\"",
 "https://raw.githubusercontent.com/officialjackliu/zero2sudo-jobs/main/jobs.json": "\"465e528b435cf3fe26ac0326e3c9a22660d4a8c88d6bf5d6a045c39f0b7024cd\"",
-"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"2cf0b4662bafbb1b76f38c73d6142ac3f957e97826ff5fd2ac26470df7752031\"",
-"https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"4377aec3756e573e2b14af27de59ba13545072cf83eb23a46c579b43a3b2bcfb\""
+"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"b5a538f9918f60138cfb661e26d86fcd81024527c47cb53e4af795a64985d1c8\"",
+"https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"3c7a4ad33f4d143907dcff807a642d462f917230d692f6ac17751c2e2801d8ba\""
 },
 "outbox": [],
-"run": 116,
+"run": 117,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abbott|itcancerdiagnosticsintern": "2026-12-25",
@@ -153,6 +153,7 @@
 "colliers|informationtechnologyapplicationdevelopmentintern": "2026-12-22",
 "colonialpipelinecompany|cyberintern": "2026-12-22",
 "commonwealthofmassachusetts|itapplicationbusinessanalystdeveloperop": "2026-12-22",
+"conning|informationtechnologyintern": "2026-12-29",
 "conocophillips|informationtechnologyintern": "2026-12-24",
 "constellationenergy|informationtechnologysoftwaredevelopmentintern": "2026-12-22",
 "constellationenergy|itdataengineeringintern": "2026-12-22",
@@ -1293,6 +1294,7 @@
 "workday:/job/Grafton-Wisconsin-United-States/Information-Technology-Summer-Intern_R26_04545-1": "2026-12-23",
 "workday:/job/Grand-Rapids-MI/IT-Intern---Summer-2027_JB103360": "2026-12-22",
 "workday:/job/Greensboro-NC/Summer-Intern--Information-Security_R-20261218-0014": "2026-12-22",
+"workday:/job/Hartford-CT/Information-Technology--IT--Intern--Summer-2027-_JR1134": "2026-12-29",
 "workday:/job/Headquarters-Winston-Salem-NC/Information-Security-Internships--Summer-2027_JY2627635": "2026-12-22",
 "workday:/job/Holland-Michigan-United-States/Information-Technology-Internship_R0152887": "2026-12-26",
 "workday:/job/Honolulu/XMLNAME-2027-Summer-Intern---Cybersecurity-Analyst_R4080": "2026-12-22",
