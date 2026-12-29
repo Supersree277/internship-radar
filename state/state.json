@@ -1,12 +1,12 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"6a157950ec28765f8a03533433d05c763b9462788e9b11c6695680e195ebe1a3\"",
-"https://raw.githubusercontent.com/officialjackliu/zero2sudo-jobs/main/jobs.json": "\"465e528b435cf3fe26ac0326e3c9a22660d4a8c88d6bf5d6a045c39f0b7024cd\"",
-"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"5f89ad472690a6506beefcf912302b7b2ba9e6efbed7b553bc1ea7749b76bf1f\"",
-"https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"3c7a4ad33f4d143907dcff807a642d462f917230d692f6ac17751c2e2801d8ba\""
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"bafa54fca92e57f89148591b894a2341227fb545b502b49993ce77eda6981286\"",
+"https://raw.githubusercontent.com/officialjackliu/zero2sudo-jobs/main/jobs.json": "\"864881819ce154c1a0b8bc72539ebc872561ac41e1735c4049b11f932fbd7544\"",
+"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"00063125338a8ded01b90d96994719381e97fbc7c6d9cf29d7bd5f1440844051\"",
+"https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"a28b593a0cc29f72413ad302cfe809fa8810159a787c371dd176177368598766\""
 },
 "outbox": [],
-"run": 118,
+"run": 119,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abbott|itcancerdiagnosticsintern": "2026-12-25",
@@ -173,6 +173,7 @@
 "coxhealth|itsoftwareengineerintern": "2026-12-28",
 "crane|dataanalyticsinternitprograms": "2026-12-22",
 "crocsandheydude|cybersecurityintern": "2026-12-22",
+"crowdstrike|informationsecuritylaunchintern": "2026-12-29",
 "crowdstrike|threatintelligencelaunchintern": "2026-12-27",
 "crypticvector|cyberengineeringintern": "2026-12-22",
 "cummins|informationtechnologyintern": "2026-12-24",
@@ -1463,6 +1464,7 @@
 "workday:/job/USA---California---Santa-Clara/Software-Engineering-Intern--Cloud-Platform--Summer-2027-_JR-2604034": "2026-12-22",
 "workday:/job/USA---NJ---Camden/Information-Technology-Internship-Program---Summer-2027_Req-68193": "2026-12-24",
 "workday:/job/USA---Ohio---Westlake/ETS---Platform-Engineering-Intern_REQ52821": "2026-12-22",
+"workday:/job/USA---Sunnyvale-CA/Information-Security-Launch-Intern--Summer-2027-_R30617": "2026-12-29",
 "workday:/job/USA-CA-Pleasanton/Cybersecurity-Engineer-Intern_JR-0110809": "2026-12-22",
 "workday:/job/USA-Eden-Prairie-Minnesota-55344/Product-Security-Engineering-Intern_JR100318": "2026-12-22",
 "workday:/job/USA-GPC-Windy-Hill/Technology-Intern---Cybersecurity---Summer-2027_R26_0000040766": "2026-12-22",
