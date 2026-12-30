@@ -1,12 +1,12 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"36fc8d51ac63478b06a7a48cd16266b310b2944425826f034addf28a0a543bff\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"a36ffe386c221931a945e65af906be6ed3e1ed834d43cf2520b2ed954b4ca08a\"",
 "https://raw.githubusercontent.com/officialjackliu/zero2sudo-jobs/main/jobs.json": "\"864881819ce154c1a0b8bc72539ebc872561ac41e1735c4049b11f932fbd7544\"",
 "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"53ad4d9b0aaabb9d3ffb2a037d1d64428237e0a5818ffc446c13b5f9bd1d3ec5\"",
 "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"35dfba65e531cf8275a4fe349febe5a47ff17fac0fd36fc61e7aafcb5298cd2c\""
 },
 "outbox": [],
-"run": 123,
+"run": 124,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abbott|itcancerdiagnosticsintern": "2026-12-25",
@@ -184,6 +184,7 @@
 "danaher|itdataanalystintern": "2026-12-22",
 "danaher|itsecurityintern": "2026-12-22",
 "datasystemsanalysts|criticalinfrastructureprotectionengineerop": "2026-12-22",
+"dcwater|internitdataandanalytics": "2026-12-30",
 "dedaluslabs|platformengineerinternop": "2026-12-22",
 "dickssportinggoods|cybersecuritycorporateinternship": "2026-12-26",
 "disney|networkengineeringinternship": "2026-12-24",
@@ -508,6 +509,7 @@
 "https://ehpv.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/27404": "2026-12-22",
 "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/intern/job/2092": "2026-12-22",
 "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/intern/job/2093": "2026-12-22",
+"https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2390": "2026-12-30",
 "https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2274": "2026-12-22",
 "https://extantaero.bamboohr.com/careers/209": "2026-12-30",
 "https://fa-eotc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/66346": "2026-12-22",
