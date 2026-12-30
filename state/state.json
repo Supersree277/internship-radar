@@ -2,11 +2,11 @@
 "etags": {
 "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"a36ffe386c221931a945e65af906be6ed3e1ed834d43cf2520b2ed954b4ca08a\"",
 "https://raw.githubusercontent.com/officialjackliu/zero2sudo-jobs/main/jobs.json": "\"864881819ce154c1a0b8bc72539ebc872561ac41e1735c4049b11f932fbd7544\"",
-"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"53ad4d9b0aaabb9d3ffb2a037d1d64428237e0a5818ffc446c13b5f9bd1d3ec5\"",
+"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"96e6c1a98b23a6a9ef13425f03fbc5120c98f50219e8a099ff3cf42b68777160\"",
 "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"35dfba65e531cf8275a4fe349febe5a47ff17fac0fd36fc61e7aafcb5298cd2c\""
 },
 "outbox": [],
-"run": 124,
+"run": 125,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abbott|itcancerdiagnosticsintern": "2026-12-25",
@@ -185,6 +185,7 @@
 "danaher|itsecurityintern": "2026-12-22",
 "datasystemsanalysts|criticalinfrastructureprotectionengineerop": "2026-12-22",
 "dcwater|internitdataandanalytics": "2026-12-30",
+"dcwater|itdataandanalyticsintern": "2026-12-30",
 "dedaluslabs|platformengineerinternop": "2026-12-22",
 "dickssportinggoods|cybersecuritycorporateinternship": "2026-12-26",
 "disney|networkengineeringinternship": "2026-12-24",
