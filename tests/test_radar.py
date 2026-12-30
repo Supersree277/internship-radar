@@ -28,6 +28,16 @@ class Scoring(unittest.TestCase):
                   "Marketing Intern", "Security Guard Intern", "Software Engineer Intern"]:
             self.assertEqual(judge(t)[0], "skip", t)
 
+    def test_us_towns_with_foreign_names(self):
+        for loc in ["Vienna, VA", "Dublin, OH", "Dublin, CA", "Paris, TX", "Vancouver, WA", "Melbourne, FL", "Melbourne, Florida",
+                    "Waterloo, IA", "Warsaw, IN", "Berlin, CT", "New London, CT", "Little Canada, MN", "Vienna, VA, USA",
+                    "Ontario, CA", "Riverside-San Bernardino-Ontario, CA, CA"]:
+            self.assertEqual(scoring.region([loc]), "us", loc)
+        for loc in ["Vienna, Austria", "Dublin, Ireland", "Paris", "Berlin, DE", "Toronto, CA", "Toronto, Ontario, CA", "Hamilton, Ontario, CA",
+                    "Vancouver, BC", "Waterloo, ON", "Tel Aviv, IL", "Jakarta, ID", "Madrid, MD, ES", "London, UK"]:
+            self.assertEqual(scoring.region([loc]), "foreign", loc)
+        self.assertEqual(scoring.region(["Bangalore, IN"]), "india")
+
     def test_wrong_term_and_degree(self):
         for t in ["Cybersecurity Intern - Fall 2026", "Cybersecurity Intern Summer 2026", "PhD Security Intern"]:
             self.assertEqual(judge(t)[0], "skip", t)

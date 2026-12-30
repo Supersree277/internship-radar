@@ -22,7 +22,18 @@ UNDERGRAD = re.compile(r"bachelor|undergrad|\bb\.?s\.?\b", re.I)
 
 FOREIGN = re.compile(r"\b(canada|toronto|vancouver|montreal|ottawa|waterloo|ontario|quebec|calgary|united kingdom|uk|england|london|scotland|ireland|dublin|belfast|germany|berlin|munich|france|paris|spain|madrid|barcelona|italy|netherlands|amsterdam|belgium|switzerland|zurich|poland|warsaw|krakow|romania|bucharest|sweden|stockholm|denmark|copenhagen|norway|finland|portugal|lisbon|czech\w*|prague|austria|vienna|hungary|budapest|greece|serbia|belgrade|ukraine|turkey|israel|tel aviv|singapore|japan|tokyo|china|shanghai|beijing|hong kong|taiwan|taipei|korea|seoul|australia|sydney|melbourne|new zealand|brazil|sao paulo|mexico(?! city, mo)|argentina|colombia|costa rica|chile|philippines|manila|malaysia|kuala lumpur|vietnam|thailand|bangkok|indonesia|jakarta|uae|dubai|saudi\w*|riyadh|egypt|south africa|nigeria|kenya|CAN|kanata|mississauga|emea|apac|latam|luxembourg|estonia|lithuania|bulgaria|sofia|cyprus)\b", re.I)
 INDIA = re.compile(r"\b(india|bengaluru|bangalore|hyderabad|pune|mumbai|chennai|gurgaon|gurugram|noida|new delhi)\b", re.I)
-US = re.compile(r"united states|\bU\.?S\.?A?\b|, (A[KLRZ]|C[AOT]|D[CE]|FL|GA|HI|I[ADLN]|K[SY]|LA|M[ADEINOST]|N[CDEHJMVY]|O[HKR]|PA|RI|S[CD]|T[NX]|UT|V[AT]|W[AIVY])\b")
+STATE = r"(?:A[KLRZ]|C[AOT]|D[CE]|FL|GA|HI|I[ADLN]|K[SY]|LA|M[ADEINOST]|N[CDEHJMVY]|O[HKR]|PA|RI|S[CD]|T[NX]|UT|V[AT]|W[AIVY])"
+US = re.compile(r"united states|\bU\.?S\.?A?\b|, " + STATE + r"\b")
+STATE_NAME = (r"(?:Alabama|Alaska|Arizona|Arkansas|California|Colorado|Connecticut|Delaware|Florida|Georgia|Hawaii|Idaho|Illinois|Indiana|Iowa|Kansas|"
+              r"Kentucky|Louisiana|Maine|Maryland|Massachusetts|Michigan|Minnesota|Mississippi|Missouri|Montana|Nebraska|Nevada|New Hampshire|New Jersey|"
+              r"New Mexico|New York|North Carolina|North Dakota|Ohio|Oklahoma|Oregon|Pennsylvania|Rhode Island|South Carolina|South Dakota|Tennessee|"
+              r"Texas|Utah|Vermont|Virginia|Washington|West Virginia|Wisconsin|Wyoming)")
+# Some state codes are also country codes, so "Berlin, DE" is Germany and "Toronto, CA" is Canada
+COUNTRY_CODE = (r"\b(?i:canada|toronto|vancouver|montreal|ottawa|waterloo|quebec|calgary|kanata|mississauga), CA\b|, (?i:ontario), CA\b|"
+                r"\b(?i:germany|berlin|munich), DE\b|\b(?i:israel|tel aviv), IL\b|\b(?i:indonesia|jakarta), ID\b|"
+                r"\b(?i:colombia), CO\b|\b(?i:argentina), AR\b")
+# US towns named after foreign places, like "Vienna, VA". "Madrid, MD, ES" ends in a country, so it isn't one.
+US_TOWN = re.compile(r"(?P<abroad>" + COUNTRY_CODE + r")|(?i:" + FOREIGN.pattern + r"), (?:(?P<st>" + STATE + r")\b(?!, (?!US|(?P=st)\b)[A-Z]{2}\b)|" + STATE_NAME + r"\b)")
 
 SEASONS = r"(spring|summer|fall|autumn|winter)"
 HOME = re.compile(r"san francisco|\bsf\b|bay area|san jose|oakland|pleasanton|palo alto|mountain view|sunnyvale|santa clara|menlo park|redwood city|fremont|san mateo|, IN\b|indianapolis|west lafayette|chicago|remote", re.I)
@@ -58,6 +69,7 @@ def region(locations, country=None):
     locs = [x + ", Canada" if re.search(r", (ON|QC|BC|AB|NS|MB|SK)\b", x) else x for x in locs]
     # Some companies write places as "MYS - PETALING JAYA"
     locs = [("India, " if x[:3] == "IND" else "Canada, ") + x if re.match(r"(?!USA)[A-Z]{3} ?- ?[A-Z]", x) else x for x in locs]
+    locs = [US_TOWN.sub(lambda m: m[0] if m["abroad"] else "United States", x) for x in locs]
     if country and not re.search(r"united states|india", country, re.I):
         return "foreign"
     if country and "united states" in country.lower():
