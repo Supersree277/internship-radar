@@ -121,5 +121,25 @@ class Reading(unittest.TestCase):
         self.assertEqual(judge("Security Intern", "Currently pursuing a Master's or Bachelor's degree.")[0], "keep")
 
 
+class Requirements(unittest.TestCase):
+    def test_grad_dates(self):
+        for d, want in (("Must have an expected graduation date of December 202 7 - June 202 8 .", ((2027, 12), (2028, 6))),
+                        ("working towards a Bachelor's degree and graduating in 2030.", ((2030, 1), (2030, 12))),
+                        ("Must graduate December 2027 or later", ((2027, 12), (2099, 12))),
+                        ("If you are graduating with your bachelor's degree in Spring 2027 you must apply elsewhere", None),
+                        ("starting a graduate degree program in Fall 2027", None)):
+            self.assertEqual(scoring.grad_window(d), want, d)
+
+    def test_wrong_grad_year_is_capped_and_labelled(self):
+        v, i = judge("Threat Intelligence Intern Summer 2027", "Python and Linux. Currently enrolled and graduating in 2030." + " x" * 200)
+        self.assertEqual((v, i["tier"]), ("keep", "Weak"))
+        self.assertTrue(any(f.startswith("GRAD DATE DOESN'T FIT: 2030") for f in i["flags"]))
+
+    def test_pay_gpa_and_deadline(self):
+        d = "Minimum 3.0 cumulative GPA. Pay: $40.00 - $45.00 hourly. Our 401k has $50 billion. The deadline to apply is January 5, 2027."
+        _, notes, _ = scoring.requirements(d)
+        self.assertEqual(notes, ["CLOSES January 5, 2027", "3.0 GPA required", "$40-45/hr"])
+
+
 if __name__ == "__main__":
     unittest.main()

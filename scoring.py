@@ -123,6 +123,98 @@ def needs_active_clearance(d):
     return not re.search(r"(ability|able|eligib\w+|willing\w*)\b.{0,60}(obtain|clearance|get)|obtain.{0,30}clearance", d, re.I)
 
 
+# ---------- what the posting asks for ----------
+
+ME = (2028, 5)  # expected graduation
+MONTHS = {m: i for i, m in enumerate("jan feb mar apr may jun jul aug sep oct nov dec".split(), 1)}
+SEASON_END = {"winter": (12, 12), "spring": (4, 6), "summer": (6, 8), "fall": (9, 12), "autumn": (9, 12)}
+WHEN = re.compile(r"(?:\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?|\b(winter|spring|summer|fall|autumn))?(?:\s+of)?,?\s*\b(20(?:2[6-9]|3[0-2]))\b", re.I)
+
+
+def grad_window(d):
+    """(earliest, latest) graduation the posting accepts as (year, month), or None. Only reads clear wording."""
+    d = re.sub(r"\b(20)(\d) (\d)\b", r"\1\2\3", d)  # some sites split years: "202 7"
+    for m in re.finditer(r"([^.;•]{0,60})((?:graduat(?:e|es|ing|ion)|class of)\b[^.;•]{0,130})", d, re.I):
+        before, x = m[1], m[2]
+        if re.search(r"graduate (degree|student|program|school)|not eligible|must apply|need to apply|in (these|the following)", x, re.I) or re.search(r"\bif you\b|students who $", before, re.I):
+            continue
+        found = []
+        for w in WHEN.finditer(x):
+            y = int(w[3])
+            lo, hi = (MONTHS[w[1].lower()],) * 2 if w[1] else SEASON_END[w[2].lower()] if w[2] else (1, 12)
+            if not w[1] and not w[2] and re.search(r"\b(summer|fall|spring) internship|internship$", x[:w.start()], re.I):
+                continue
+            found.append(((y, lo), (y, hi), w))
+        if not found:
+            continue
+        lo, hi = min(f[0] for f in found), max(f[1] for f in found)
+        tail = x[found[-1][2].end():][:25]
+        if re.search(r"or (later|after|beyond)|or later|and (later|beyond)|onwards?", tail, re.I) or re.search(r"no earlier than|on or after|\bafter\b", x[:found[0][2].start()], re.I):
+            hi = (2099, 12)
+        elif re.search(r"or (earlier|before|sooner)", tail, re.I) or re.search(r"no later than|\bby\b|\bbefore\b", x[:found[0][2].start()], re.I):
+            lo = (2000, 1)
+        return lo, hi
+    return None
+
+
+def show_when(w):
+    names = {v: k.title() for k, v in MONTHS.items()}
+    lo, hi = w
+    f = lambda t: f"{names[t[1]]} {t[0]}"
+    if hi[0] == 2099:
+        return f(lo) + " or later"
+    if lo[0] == 2000:
+        return "by " + f(hi)
+    return (str(lo[0]) if lo[0] == hi[0] else f"{lo[0]}-{hi[0]}") if lo[1] == 1 and hi[1] == 12 else f(lo) + " to " + f(hi) if lo != hi else f(lo)
+
+
+def pay(d):
+    """'$40-45/hr' when the posting gives a believable hourly rate."""
+    n = r"\$\s?(\d{2,3}(?:\.\d{1,2})?)"
+    for m in re.finditer(n + r"(?:\s*(?:USD)?\s*(?:/|per )?\s*(?:hr|hour)?)?\s*(?:-|–|—|to)\s*" + n + r"(?![,\d]|\s?(?:k|billion|million|b\b|m\b))", d, re.I):
+        a, b = float(m[1]), float(m[2])
+        if 12 <= a <= b <= 150 and re.search(r"hour|/\s?hr|hourly", d[max(0, m.start() - 160):m.end() + 60], re.I):
+            return f"${a:g}-{b:g}/hr"
+    m = re.search(n + r"\s*(?:USD)?\s*(?:/|per |an )\s*(?:hr|hour)", d, re.I)
+    return f"${float(m[1]):g}/hr" if m and 12 <= float(m[1]) <= 150 else None
+
+
+def closes(d):
+    """A stated closing date, as written."""
+    m = re.search(r"(?:deadline(?: to apply)?|apply by|applications? (?:window )?(?:will )?(?:close[sd]?|due|accepted (?:through|until)))[^.;]{0,40}?"
+                  r"((?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.? \d{1,2}(?:st|nd|rd|th)?,? 202[67]|\d{1,2}/\d{1,2}/(?:20)?2[67])", d, re.I)
+    return m[1] if m else None
+
+
+def requirements(d):
+    """Reads the posting itself. Returns (points, notes, doesn't_fit)."""
+    notes, pts, out = [], 0, False
+    w = grad_window(d)
+    if w:
+        fits = w[0] <= ME <= w[1]
+        pref = re.search(r"prefer[^.;•]{0,60}graduat|graduat[^.;•]{0,120}prefer|desired[^.;•]{0,40}graduat", d, re.I)
+        notes.append(("GRAD DATE FITS: " if fits else "GRAD DATE PREFERENCE: " if pref else "GRAD DATE DOESN'T FIT: ") + show_when(w))
+        pts += 5 if fits else -10 if pref else 0
+        out = not fits and not pref
+    gpa = re.search(r"(?:\b([23]\.\d{1,2})\b[^.;•]{0,40}(?:GPA|grade point)|(?:GPA|grade point average)[^;•]{0,45}?\b([23]\.\d{1,2})\b)", d)
+    if gpa:
+        near = d[max(0, gpa.start() - 40):gpa.end() + 40]
+        notes.append(f"{gpa[1] or gpa[2]} GPA " + ("preferred" if re.search(r"prefer|desire", near, re.I) else "required"))
+    years = re.search(r"\b([2-9])\+?\s*(?:or more )?years?(?:'|’)?(?: of)?(?: \w+){0,3} experience", d, re.I)
+    if years and not re.search(r"\b(we|our|company|team)\b", d[max(0, years.start() - 60):years.start()], re.I):
+        notes.append(f"asks for {years[1]}+ years of experience")
+        pts -= 10
+    if re.search(r"must be (?:at least )?21\b|21 years (?:of age|or older)", d, re.I):
+        notes.append("must be 21")
+        pts -= 10
+    p, c = pay(d), closes(d)
+    if c:
+        notes.insert(0, "CLOSES " + c)
+    if p:
+        notes.append(p)
+    return pts, notes, out
+
+
 def judge(r, now=None):
     """Returns ('skip', reason) or ('keep', info)."""
     now = now or datetime.now(timezone.utc)
@@ -148,6 +240,13 @@ def judge(r, now=None):
 
     flags = [term_flag(r)] if term_flag(r) else []
     hits = [k for k, rx in SKILLS.items() if rx.search(d)]
+    extra, notes, doesnt_fit = requirements(d)
+    pts += extra
+    flags = notes[:1] * notes[0].startswith("CLOSES") + flags + notes[notes[0].startswith("CLOSES"):] if notes else flags
+    if len(d) > 200:
+        flags.append("wants: " + ", ".join(hits[:6]) if hits else "none of your main tools mentioned")
+    else:
+        flags.append("COULDN'T READ POSTING, scored on title")
     pts += min(len(hits), 5) * 2
     if any(HOME.search(x) for x in r["locations"]):
         pts += 3
@@ -162,9 +261,6 @@ def judge(r, now=None):
         flags.append("US citizens only (you qualify)")
     if re.search(r"clearance", d, re.I):
         flags.append("clearance mentioned")
-    gpa = [float(a or b) for a, b in re.findall(r"\b([23]\.\d{1,2})\b[^.]{0,40}\bGPA\b|\bGPA\b.{0,45}?\b([23]\.\d{1,2})\b", d)]
-    if gpa and max(gpa) > 3.0:
-        flags.append(f"mentions {max(gpa)} GPA")
     if "2027" not in title + d + " ".join(r["terms"]):
         flags.append("check it's for 2027")
     age = None
@@ -177,6 +273,8 @@ def judge(r, now=None):
             flags.append("posted a while ago")
     if not r["verified"]:
         flags.append("date from a list, not confirmed")
+    if doesnt_fit:
+        pts = min(pts, 45)
     tier = "Strong" if pts >= 83 else "Medium" if pts >= 55 else "Weak"
     return "keep", dict(category=name, score=min(pts, 100), tier=tier, flags=flags, matched=hits, age_days=age)
 
