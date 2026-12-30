@@ -1,12 +1,12 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"de8cb2127787023db5d9d043d989f0c94b91b4bad262428706bae27550598e55\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"ba3348e82c72aa7c57213d7582acad4ca4b70240bc96e1b87ed408e1f07988bd\"",
 "https://raw.githubusercontent.com/officialjackliu/zero2sudo-jobs/main/jobs.json": "\"864881819ce154c1a0b8bc72539ebc872561ac41e1735c4049b11f932fbd7544\"",
-"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"484bf10982446b3e4eefacb8549636cc20a1d62ed36764626fc900d27e4b96a4\"",
-"https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"35dfba65e531cf8275a4fe349febe5a47ff17fac0fd36fc61e7aafcb5298cd2c\""
+"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"e57b7ed85114f352ab9473685ae1970480d3f75956ee13a7146ac66be116cd88\"",
+"https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"15fc97ba40e85ab8d200ececc5010014e1205c1a75b0033f3106dfa6f6b8076f\""
 },
 "outbox": [],
-"run": 126,
+"run": 127,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abbott|itcancerdiagnosticsintern": "2026-12-25",
@@ -34,6 +34,8 @@
 "americanequityinvestmentlifeinsurancecompany|itinterninformationsecurity": "2026-12-22",
 "americanequityinvestmentlifeinsurancecompany|itinternsapsecurity": "2026-12-22",
 "americanfamilyinsurancegroup|cybersecurityintern": "2026-12-22",
+"americanhomes4rent|identityandaccessmanagementintern": "2026-12-30",
+"americanhomes4rent|itsecurityintern": "2026-12-30",
 "americowereinthisforlife|cybersecurityintern": "2026-12-22",
 "analogdevices|devopsop": "2026-12-22",
 "analogdevices|informationtechnologyintern": "2026-12-22",
@@ -184,6 +186,7 @@
 "danaher|itdataanalystintern": "2026-12-22",
 "danaher|itsecurityintern": "2026-12-22",
 "datasystemsanalysts|criticalinfrastructureprotectionengineerop": "2026-12-22",
+"dcwater|geoaiinfrastructureresilienceintern": "2026-12-30",
 "dcwater|internitdataandanalytics": "2026-12-30",
 "dcwater|itdataandanalyticsintern": "2026-12-30",
 "dedaluslabs|platformengineerinternop": "2026-12-22",
@@ -511,6 +514,7 @@
 "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/intern/job/2092": "2026-12-22",
 "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/intern/job/2093": "2026-12-22",
 "https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2390": "2026-12-30",
+"https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2411": "2026-12-30",
 "https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2274": "2026-12-22",
 "https://extantaero.bamboohr.com/careers/209": "2026-12-30",
 "https://fa-eotc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/66346": "2026-12-22",
@@ -1348,6 +1352,8 @@
 "workday:/job/Kalamazoo---Kilgore-Road/IT-OT-Security-Intern_JR00021980-1": "2026-12-25",
 "workday:/job/Lansing-MI/IT-Document-Automation-Developer-Internship---Summer-2027_R_14471": "2026-12-22",
 "workday:/job/Lansing-MI/IT-Security-Engineer-Internship---Summer-2027_R_14477": "2026-12-22",
+"workday:/job/Las-Vegas-NV/IT-Security-Intern_JR102534": "2026-12-30",
+"workday:/job/Las-Vegas-NV/Identity-and-Access-Management--IAM--Intern_JR102554": "2026-12-30",
 "workday:/job/Lehi/XMLNAME-2027-Intern---Security-Engineer_R173000": "2026-12-22",
 "workday:/job/Lemont-IL-USA/Business-Systems-Administration-Internship_413528": "2026-12-22",
 "workday:/job/Lincoln-Missouri-United-States/Information-Technology-Co-Op_R26_06650": "2026-12-22",
