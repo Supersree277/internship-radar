@@ -1,12 +1,12 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"45453f19016d7e81586b6f419b34c1ec508e936cfa786f7089bbeb0c62203451\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"36fc8d51ac63478b06a7a48cd16266b310b2944425826f034addf28a0a543bff\"",
 "https://raw.githubusercontent.com/officialjackliu/zero2sudo-jobs/main/jobs.json": "\"864881819ce154c1a0b8bc72539ebc872561ac41e1735c4049b11f932fbd7544\"",
 "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"53ad4d9b0aaabb9d3ffb2a037d1d64428237e0a5818ffc446c13b5f9bd1d3ec5\"",
 "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"35dfba65e531cf8275a4fe349febe5a47ff17fac0fd36fc61e7aafcb5298cd2c\""
 },
 "outbox": [],
-"run": 122,
+"run": 123,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abbott|itcancerdiagnosticsintern": "2026-12-25",
@@ -86,6 +86,7 @@
 "borgwarner|ittechnicianintern": "2026-12-27",
 "bracco|productsecurityengineeringintern": "2026-12-22",
 "braze|applicationsecurityintern": "2026-12-22",
+"burlingtonstores|securityoperationsintern": "2026-12-30",
 "bytedance|aiinfrastructureengineerinterncomputeefficiencyscheduling": "2026-12-22",
 "bytedance|backenddeveloperinterninfrastructureplatformdelivery": "2026-12-22",
 "bytedance|backenddevelopmentengineerinterninfrastructureplatformdelivery": "2026-12-22",
@@ -1208,6 +1209,7 @@
 "westmonroe|cybersecuritycloudandinfrastructureconsultingintern": "2026-12-24",
 "whitecapsupplyholdings|informationsecurityinterncorporate": "2026-12-22",
 "wjdeutschsons|cybersecurityintern": "2026-12-22",
+"workday:/job/00000---Burlington-Corporate-Office/Security-Operations-Intern---Summer-2027_R104533-1": "2026-12-30",
 "workday:/job/6314-RemoteTeleworker-US/Cloud-Engineering-Intern_R-00194668": "2026-12-22",
 "workday:/job/6314-RemoteTeleworker-US/Metrics-Analyst_R-00197653": "2026-12-22",
 "workday:/job/Acton-Massachusetts/Co-op--DevOps-Engineer--January---June-2027--Hybrid-_REQ-2026-18027": "2026-12-22",
