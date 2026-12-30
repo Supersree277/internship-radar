@@ -174,7 +174,7 @@ def pay(d):
     for m in re.finditer(n + r"(?:\s*(?:USD)?\s*(?:/|per )?\s*(?:hr|hour)?)?\s*(?:-|–|—|to)\s*" + n + r"(?![,\d]|\s?(?:k|billion|million|b\b|m\b))", d, re.I):
         a, b = float(m[1]), float(m[2])
         if 12 <= a <= b <= 150 and re.search(r"hour|/\s?hr|hourly", d[max(0, m.start() - 160):m.end() + 60], re.I):
-            return f"${a:g}-{b:g}/hr"
+            return f"${a:g}-{b:g}/hr" if a < b else f"${a:g}/hr"
     m = re.search(n + r"\s*(?:USD)?\s*(?:/|per |an )\s*(?:hr|hour)", d, re.I)
     return f"${float(m[1]):g}/hr" if m and 12 <= float(m[1]) <= 150 else None
 
