@@ -1,12 +1,12 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"ba3348e82c72aa7c57213d7582acad4ca4b70240bc96e1b87ed408e1f07988bd\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"84c9a9881ed68ae027dcc59de31acc3e59c901261e47df7c7bbdc126a9ccf084\"",
 "https://raw.githubusercontent.com/officialjackliu/zero2sudo-jobs/main/jobs.json": "\"864881819ce154c1a0b8bc72539ebc872561ac41e1735c4049b11f932fbd7544\"",
-"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"e57b7ed85114f352ab9473685ae1970480d3f75956ee13a7146ac66be116cd88\"",
+"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"b1ae53331faf0ab3cf34556b0ba2640bf66304c32ad5fd40c81c8a9331c82c38\"",
 "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"15fc97ba40e85ab8d200ececc5010014e1205c1a75b0033f3106dfa6f6b8076f\""
 },
 "outbox": [],
-"run": 127,
+"run": 128,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abbott|itcancerdiagnosticsintern": "2026-12-25",
@@ -143,6 +143,7 @@
 "cisco|securityengineerinternship": "2026-12-24",
 "cisco|sitereliabilityengineeriintern": "2026-12-22",
 "cityofmountainview|informationtechnologyinterngis": "2026-12-26",
+"cityutilitiesofspringfield|itdatabaseadminintern": "2026-12-30",
 "clarios|itdigitalaiintern": "2026-12-22",
 "clearinghouse|identityandaccessmanagementintern": "2026-12-22",
 "clearinghouse|infrastructureinternwindowsunixsecurityvulnerabilitymanagement": "2026-12-22",
@@ -395,6 +396,7 @@
 "grittrobotics|mlcloudinfrastructureengineerintern": "2026-12-22",
 "gritt|mlcloudinfrastructureengineerintern": "2026-12-22",
 "group1automotive|itintern": "2026-12-22",
+"haemonetics|devopsintern": "2026-12-30",
 "halff|gisinterninfrastructuremanagementdataanalytics": "2026-12-25",
 "hasbro|itsoftwareintern": "2026-12-22",
 "hasbro|itsoftwareinternships": "2026-12-22",
@@ -1247,6 +1249,7 @@
 "workday:/job/Boston-MA-USA/Creo-Software-Engineering-Intern--Summer-2027-_JR113015": "2026-12-22",
 "workday:/job/Boston-MA-USA/Onshape-Security-Engineering-Intern--Summer-2027-_JR113303": "2026-12-22",
 "workday:/job/Boston-MA-USA/Onshape-Site-Reliability-Engineering-Intern--Summer-2027-_JR112926": "2026-12-22",
+"workday:/job/Boston-MA/Internship---DevOps--Hybrid--Boston-_R11353": "2026-12-30",
 "workday:/job/Brea-California-United-States/IT-Data-Analyst-Intern_R1316675": "2026-12-22",
 "workday:/job/Buffalo-NY/Intern--IT-Computer-Science_R-26-19378": "2026-12-22",
 "workday:/job/CINCINNATI-GENERAL-OFFICES/IT-Engineering-Internship--Software--Platform----Network-_R000157503": "2026-12-22",
@@ -1458,6 +1461,7 @@
 "workday:/job/Spring-Texas-United-States-of-America/Cloud-Security-Engagement-Intern_1216079": "2026-12-22",
 "workday:/job/Springfield-MO-Bass-Pro-Shops-Base-Camp/IT-Developer-Intern-Summer-2027_R267441-1": "2026-12-22",
 "workday:/job/Springfield-MO/General-Intern---IT-Software-Engineer_R21293-1": "2026-12-28",
+"workday:/job/Springfield-MO/IT-Database-Admin-Intern_R26_480": "2026-12-30",
 "workday:/job/St-PetersburgTampa-FL/Cybersecurity-Incident-Response--CIRT----Internship_J2473107-1": "2026-12-22",
 "workday:/job/Sunnyvale-CA/AI-Platform-Engineer-Intern---Enterprise-AI-Enablement_R15092": "2026-12-22",
 "workday:/job/Sunnyvale-CA/Software-Engineering-Intern--Agentic-Security_R15072": "2026-12-22",
