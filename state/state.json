@@ -1,12 +1,12 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"84c9a9881ed68ae027dcc59de31acc3e59c901261e47df7c7bbdc126a9ccf084\"",
-"https://raw.githubusercontent.com/officialjackliu/zero2sudo-jobs/main/jobs.json": "\"864881819ce154c1a0b8bc72539ebc872561ac41e1735c4049b11f932fbd7544\"",
-"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"b1ae53331faf0ab3cf34556b0ba2640bf66304c32ad5fd40c81c8a9331c82c38\"",
-"https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"15fc97ba40e85ab8d200ececc5010014e1205c1a75b0033f3106dfa6f6b8076f\""
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"d10f59a3a443f6221dbea577dfbcf2720bfe6b784775b0bfa1106b5c9405d312\"",
+"https://raw.githubusercontent.com/officialjackliu/zero2sudo-jobs/main/jobs.json": "\"eecbc3a028a9cf664ac3a24b938d7f171a9e659f6e1e13c272ed4e3c3d3a7f48\"",
+"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"e3f525d32efa4e1e7a4edd779fc77cef3ceae433d030758dcda320665f6df6a5\"",
+"https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"3a205555de0106bd142ba97b534b3adbe74105ab2d1e57da6d39a3527e311903\""
 },
 "outbox": [],
-"run": 128,
+"run": 129,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abbott|itcancerdiagnosticsintern": "2026-12-25",
@@ -789,6 +789,7 @@
 "kiewit|cloudsecurityinterntechnologygroup": "2026-12-22",
 "kimballinternational|informationtechnologyintegrationengineerintern": "2026-12-26",
 "kindermorgan|informationtechnologyinternapplicationdevelopment": "2026-12-22",
+"kineticvision|webandcloudop": "2026-12-31",
 "koniagcybersolutions|cybersecurityintern": "2026-12-24",
 "koniagcyber|cybersecurityintern": "2026-12-23",
 "kontoorbrands|informationsecurityintern": "2026-12-23",
