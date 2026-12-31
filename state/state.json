@@ -1,12 +1,12 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"7aed873e743f7e9d813e256ed135255594751da9f10fd758fc0a091e6a56f3f2\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"2744dd3993b9767d6a365c7ddb740325ccded53a5dcc045145e8b6a7e01099da\"",
 "https://raw.githubusercontent.com/officialjackliu/zero2sudo-jobs/main/jobs.json": "\"eecbc3a028a9cf664ac3a24b938d7f171a9e659f6e1e13c272ed4e3c3d3a7f48\"",
-"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"86f4963dfb820b980a954bc56eafe8b2ab3321a38bdef3ba9ffe47ea1aa35f60\"",
-"https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"3a205555de0106bd142ba97b534b3adbe74105ab2d1e57da6d39a3527e311903\""
+"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"8ff1d083e61df3f490a3650a83ef6a780235ad5d5e8fcbb603665c82f58e657d\"",
+"https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"d1eb9cc2c3234aaa4a6ee91582c2d91493d386b566cb23424eb18c9cc817a606\""
 },
 "outbox": [],
-"run": 130,
+"run": 131,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abbott|itcancerdiagnosticsintern": "2026-12-25",
@@ -299,6 +299,7 @@
 "globalpartners|itretaillevel2supportintern": "2026-12-22",
 "globalpayments|cybersecurityintern": "2026-12-22",
 "gofundme|infrastructuresecurityintern": "2026-12-22",
+"greatamericafinancialservices|servicedeskanalystintern": "2026-12-31",
 "greatamericaninsurancecompany|clouddataplatformintern": "2026-12-22",
 "greatamericaninsurancecompany|devopsdeveloperintern": "2026-12-22",
 "greatamericaninsurancecompany|itassetmanagementanalystintern": "2026-12-22",
@@ -1266,6 +1267,7 @@
 "workday:/job/Cambridge-MA/Classified-Cybersecurity-IT-Internship--Summer-2027-_JR003021": "2026-12-22",
 "workday:/job/Cambridge-MA/Cyber-Effects-Engineering-Intern--Summer-2027-_JR003189": "2026-12-22",
 "workday:/job/Camp-Hill-PA-17011-Center-Street-Building-1B/Summer-2027-Cyber-Risk-Management-Analyst-Undergraduate-Intern_J286841": "2026-12-22",
+"workday:/job/Cedar-Rapids-IA/Service-Desk-Analyst-Intern_JR1239": "2026-12-31",
 "workday:/job/Chandler-AZ/Security-Verification-Validation-Engineer-Intern--BS---Summer-2027_2604148": "2026-12-22",
 "workday:/job/Charlotte-NC/College-to-Corporate-IT-Internship---Risk---Security---Analyst---NC-_181764": "2026-12-22",
 "workday:/job/Charlotte-NC/College-to-Corporate-IT-Internship-Application-Development--NC-_182781": "2026-12-22",
