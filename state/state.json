@@ -1,12 +1,12 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"44ac43fa2593354b3eabb2ea8e9b0bed640123b9482ceaff00dea80f0f842fe6\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"1294effb71abc84157ba668424171c68e87141ff7a91a691a8b1ede3ba7ab555\"",
 "https://raw.githubusercontent.com/officialjackliu/zero2sudo-jobs/main/jobs.json": "\"eecbc3a028a9cf664ac3a24b938d7f171a9e659f6e1e13c272ed4e3c3d3a7f48\"",
-"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"3c73e50fd338c2431a0d832c57ac3c90aa8ef5a95ce1b176e13978a7db66848a\"",
-"https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"d1eb9cc2c3234aaa4a6ee91582c2d91493d386b566cb23424eb18c9cc817a606\""
+"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"82b11432e96c7b1a03d7b28e800435159d8f6c6ff3c4efff858a158581bf3e1a\"",
+"https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"f0114e7866c9f66edd813363ac4b4163ae8cdf1fc3c8aa55f8fa1b2c4264ba71\""
 },
 "outbox": [],
-"run": 132,
+"run": 133,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abbott|itcancerdiagnosticsintern": "2026-12-25",
@@ -1173,6 +1173,7 @@
 "trustage|informationtechnologytechnologycomplianceinternship": "2026-12-23",
 "trustage|itinnovationaitechnologyinternship": "2026-12-22",
 "trustage|itinterninnovationaitechnology": "2026-12-22",
+"tryphotels|informationtechnologyintern": "2026-12-31",
 "twosixtechnologies|securityoperationsintern": "2026-12-22",
 "tylertechnologies|devopsengineerintern": "2026-12-28",
 "ulsolutions|cybersecurityintern": "2026-12-22",
@@ -1411,6 +1412,7 @@
 "workday:/job/OFallon-Missouri/Platform-Engineering-Intern--Summer-2027---St-Louis--MO--US_R-284880": "2026-12-22",
 "workday:/job/OH---Cincinnati---5th-St/Intern--Information-Security_R9469": "2026-12-23",
 "workday:/job/Oak-Park-Heights-MN/IT-Intern_R-8116": "2026-12-22",
+"workday:/job/Orlando-Corporate-Headquarters/Information-Technology-Intern_R-133679": "2026-12-31",
 "workday:/job/Overland-Park-OPX/Trade-Desk-Intern_R-4659": "2026-12-22",
 "workday:/job/PA-West-Chester---Dunwoody-Dr/IT-Internship---Summer-2027_REQ778": "2026-12-22",
 "workday:/job/PA-Working-at-Home---Pennsylvania/Summer-2027-Infrastructure-Compute-Operations-enGen-Undergraduate-Intern_J289816": "2026-12-25",
