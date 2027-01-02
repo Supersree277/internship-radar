@@ -1,12 +1,12 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"d87d820c266a76748d681a3b4900c4ee90d9a6261d5007ab8ac7f2bf301a4293\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"f7c40b9a0faeba516b8071fe7bca2dd4f0f9145b34317254ea4e66584273503f\"",
 "https://raw.githubusercontent.com/officialjackliu/zero2sudo-jobs/main/jobs.json": "\"eecbc3a028a9cf664ac3a24b938d7f171a9e659f6e1e13c272ed4e3c3d3a7f48\"",
 "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"5805c239d4ecfee020ebe0901e5e3ed67b337a4df8037ff0a1d017d290d55494\"",
 "https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"b3754271f623f4ba7455fe6f147f9a12a40df74ad1d5ab18b9e7183b95a64270\""
 },
 "outbox": [],
-"run": 136,
+"run": 137,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abbott|itcancerdiagnosticsintern": "2026-12-25",
@@ -110,6 +110,7 @@
 "bytedance|studentresearcherinternseedmodelaifoundationmodelinfrastructure": "2026-12-22",
 "bytedance|studentresearcherinternseedmodelaifoundationmodelsinfrastructure": "2026-12-22",
 "caci|cybersecurityintern": "2026-12-22",
+"cadencedesignsystems|itinternship": "2027-01-02",
 "caesarsentertainment|iamcybersecurityintern": "2026-12-22",
 "caesarsentertainment|soccybersecurityintern": "2026-12-22",
 "calamosinvestments|cloudengineerintern": "2026-12-22",
@@ -1449,6 +1450,7 @@
 "workday:/job/Rosemont-IL/IT-Intern_JR-025323": "2026-12-22",
 "workday:/job/Round-Rock-TX/IT-Digital-Ops---Supply-Chain-Data-Co-Op_REQ-14413": "2026-12-24",
 "workday:/job/Ruston-LA/Cybersecurity-Intern_R-2564-2": "2026-12-22",
+"workday:/job/SAN-JOSE/IT-Internship--Techstop-Support-_R57021-2": "2027-01-02",
 "workday:/job/SC102-10-Patewood-Drive-Suite-200-Greenville-SC/Cyber-Engineering-Intern_JR102293": "2026-12-22",
 "workday:/job/San-Antonio-TX---One-Frost/College-Intern---Security-Analyst_R262434": "2026-12-22",
 "workday:/job/San-Antonio-TX/DevOps-Intern_R0015484-2": "2026-12-22",
