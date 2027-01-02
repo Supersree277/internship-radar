@@ -1,12 +1,12 @@
 {
 "etags": {
-"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"05829c6922a4aa451fc67b2bb4a4a5930eeb14efe43cad787f898adf9f8a8cdd\"",
+"https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json": "\"d87d820c266a76748d681a3b4900c4ee90d9a6261d5007ab8ac7f2bf301a4293\"",
 "https://raw.githubusercontent.com/officialjackliu/zero2sudo-jobs/main/jobs.json": "\"eecbc3a028a9cf664ac3a24b938d7f171a9e659f6e1e13c272ed4e3c3d3a7f48\"",
-"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"d1e0bfc5d04c4f9b6f47bcedb306353e0ee19e0252b99baabe6ce8a7e2a96667\"",
-"https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"c73973e2028d0e492574825990994f833320d8e080bcac04aebab9d1e6c456f0\""
+"https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json": "\"5805c239d4ecfee020ebe0901e5e3ed67b337a4df8037ff0a1d017d290d55494\"",
+"https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/HEAD/README.md": "\"b3754271f623f4ba7455fe6f147f9a12a40df74ad1d5ab18b9e7183b95a64270\""
 },
 "outbox": [],
-"run": 135,
+"run": 136,
 "seen": {
 "1stsource|informationsecurityintern": "2026-12-22",
 "abbott|itcancerdiagnosticsintern": "2026-12-25",
@@ -1171,6 +1171,7 @@
 "trace3|cloudfinopsconsultingintern": "2026-12-22",
 "trace3|securityintern": "2026-12-22",
 "transmarketgroup|devopssreintern": "2026-12-22",
+"trimble|technicalsupportintern": "2027-01-02",
 "troon|informationtechnologyinternsecurity": "2026-12-22",
 "trustage|informationtechnologydevelopmentandinfrastructureintern": "2026-12-22",
 "trustage|informationtechnologytechnologycomplianceinternship": "2026-12-23",
@@ -1492,6 +1493,7 @@
 "workday:/job/Topeka/Cyber-security-IAM-intern_R2026439": "2026-12-22",
 "workday:/job/Toronto---Bay-St/Co-op-or-Intern--Technical-Consulting--Data-Engineering--DevOps-Engineering--Full-Stack-Development----May-2027_JR7558": "2026-12-24",
 "workday:/job/US---Ashburn-VA/Associate-Cybersecurity-Engineer--Intern---2027-Ashburn-VA_REF091284W": "2026-12-22",
+"workday:/job/US---CA-San-Diego/Intern-Undergraduate---Non-Technical_R58224": "2027-01-02",
 "workday:/job/US---UPS-CORPORATE-OFFICES-GACOR/UPS-Information-Security-Summer-2027-Internship---GA_R26029762": "2026-12-22",
 "workday:/job/US---WI---Milwaukee-HQ/Service-Desk-Intern_4704": "2026-12-24",
 "workday:/job/US-CA-San-Diego/R-D-IT-Analyst---Applied-AI-Intern_R7599": "2026-12-23",
